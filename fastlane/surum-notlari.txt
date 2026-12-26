@@ -1,0 +1,30 @@
+<tr-TR>
+Yepyeni TodoApp: baştan tasarlandı, on dil konuşuyor ve artık Miskin var.
+</tr-TR>
+<en-US>
+The all-new TodoApp: redesigned from the ground up, in ten languages, and now with Dozy.
+</en-US>
+<de-DE>
+Die ganz neue TodoApp: von Grund auf neu gestaltet, in zehn Sprachen und jetzt mit Dösi.
+</de-DE>
+<es-ES>
+La nueva TodoApp: rediseñada desde cero, en diez idiomas y ahora con Siesto.
+</es-ES>
+<fr-FR>
+La toute nouvelle TodoApp : entièrement repensée, en dix langues, avec Roupillon.
+</fr-FR>
+<it-IT>
+La nuova TodoApp: ridisegnata da zero, in dieci lingue e ora con Ronfo.
+</it-IT>
+<pt-BR>
+A nova TodoApp: redesenhada do zero, em dez idiomas e agora com o Cochilo.
+</pt-BR>
+<ru-RU>
+Новое приложение TodoApp: переделано с нуля, на десяти языках и теперь с Лёней.
+</ru-RU>
+<pl-PL>
+Zupełnie nowa TodoApp: zaprojektowana od zera, w dziesięciu językach i z Drzemkiem.
+</pl-PL>
+<id>
+TodoApp yang serba baru: dirancang ulang dari nol, dalam sepuluh bahasa, kini bersama Mager.
+</id>

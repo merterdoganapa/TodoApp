@@ -1,0 +1,1328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accent_amber">Янтарь</string>
+    <string name="accent_coral">Коралл</string>
+    <string name="accent_graphite">Графит</string>
+    <string name="accent_ocean">Океан</string>
+    <string name="accent_pine">Сосна</string>
+    <string name="accent_plum">Слива</string>
+    <string name="achievements">Достижения</string>
+    <string name="action_done">Готово</string>
+    <string name="action_snooze_10">Через 10 мин</string>
+    <string name="action_snooze_60">Через 1 час</string>
+    <string name="activity">Активность за 6 месяцев</string>
+    <string name="add">Добавить</string>
+    <string name="add_notes">Добавить заметку</string>
+    <string name="add_section">Добавить раздел</string>
+    <string name="add_subtask">Добавить подзадачу</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="all">Все</string>
+    <string name="all_badges">Смотреть все</string>
+    <string name="all_day_time">Напоминать о задачах без времени в</string>
+    <string name="all_done">Всё сделано</string>
+    <string name="all_tasks">Все задачи</string>
+    <string name="ambience">Звук для фокуса</string>
+    <string name="ambience_fire">Камин</string>
+    <string name="ambience_forest">Лес</string>
+    <string name="ambience_none">Тишина</string>
+    <string name="ambience_rain">Дождь</string>
+    <string name="ambience_snore">Спящий Лёня</string>
+    <string name="ambience_waves">Волны</string>
+    <string name="any_date">Любая дата</string>
+    <string name="appearance">Оформление</string>
+    <string name="apply">Применить</string>
+    <string name="auto_backup">Автокопирование</string>
+    <string name="auto_backup_every">Как часто</string>
+    <string name="auto_backup_failed">Папка недоступна. Выбери её заново в настройках.</string>
+    <string name="auto_backup_failed_title">Автокопирование не сработало</string>
+    <string name="auto_backup_folder">Папка</string>
+    <string name="auto_backup_last">Последняя копия: %1$s</string>
+    <string name="auto_backup_started">Автокопирование включено. Первая копия сохранена.</string>
+    <string name="auto_backup_text">Сохраняет копию в выбранную папку и больше ни о чём не спрашивает</string>
+    <string name="auto_start_next">Начинать следующий этап автоматически</string>
+    <string name="back">Назад</string>
+    <string name="backup_failed">Не удалось сохранить файл</string>
+    <string name="backup_saved">Файл сохранён</string>
+    <string name="badge_busy_day">Сверхурочные</string>
+    <string name="badge_busy_day_goal">Заверши 10 задач за один день</string>
+    <string name="badge_busy_day_remark">Десять за день. Кто-нибудь, остановите это. Не я, я лежу.</string>
+    <string name="badge_decor_5">Дизайн интерьера</string>
+    <string name="badge_decor_5_goal">Купи 5 вещей для дома Лёни</string>
+    <string name="badge_decor_5_remark">Всё обставлено. Теперь я отсюда ни ногой.</string>
+    <string name="badge_early_5">Раньше петухов</string>
+    <string name="badge_early_5_goal">Заверши 5 задач до 8 утра</string>
+    <string name="badge_early_5_remark">В это время я переворачиваюсь на другой бок.</string>
+    <string name="badge_favor_days_7">Правая рука</string>
+    <string name="badge_favor_days_7_goal">Выполни все три просьбы в течение 7 дней</string>
+    <string name="badge_favor_days_7_remark">Кто бы работал, если не ты? Точно не я.</string>
+    <string name="badge_favors_10">Безотказность</string>
+    <string name="badge_favors_10_goal">Выполни 10 просьб Лёни</string>
+    <string name="badge_favors_10_remark">Десять просьб. Я уже думаю об одиннадцатой.</string>
+    <string name="badge_first_task">Первое движение</string>
+    <string name="badge_first_task_goal">Заверши свою первую задачу</string>
+    <string name="badge_first_task_remark">Одно дело сделано! Я устал, просто глядя на это.</string>
+    <string name="badge_focus_1">И глазом не моргнуть</string>
+    <string name="badge_focus_10_hours">Десять часов в упор</string>
+    <string name="badge_focus_10_hours_goal">Проведи в фокусе 10 часов</string>
+    <string name="badge_focus_10_hours_remark">Десять часов! Это один мой тихий час.</string>
+    <string name="badge_focus_1_goal">Запусти таймер фокуса один раз</string>
+    <string name="badge_focus_1_remark">Тебе — раунд фокуса. Мне — раунд храпа.</string>
+    <string name="badge_goal_days_10">Охота за целями</string>
+    <string name="badge_goal_days_10_goal">Выполни дневную цель 10 раз</string>
+    <string name="badge_goal_days_10_remark">Десять раз у цели. А я всё ещё в пути.</string>
+    <string name="badge_great">Отлично</string>
+    <string name="badge_habit_30">Вторая натура</string>
+    <string name="badge_habit_30_goal">Выполни привычку 30 раз подряд</string>
+    <string name="badge_habit_30_remark">Тридцать подряд! Я так постоянен только во сне.</string>
+    <string name="badge_habit_7">Пускаем корни</string>
+    <string name="badge_habit_7_goal">Выполни привычку 7 раз подряд</string>
+    <string name="badge_habit_7_remark">Ни одного пропуска. Деревья завидуют.</string>
+    <string name="badge_late_5">Совиная смена</string>
+    <string name="badge_late_5_goal">Заверши 5 задач после 23:00</string>
+    <string name="badge_late_5_remark">Ты по ночам работаешь. Я по ночам сплю. И днём тоже.</string>
+    <string name="badge_meals_10">Полный пансион</string>
+    <string name="badge_meals_10_goal">Покорми Лёню 10 раз</string>
+    <string name="badge_meals_10_remark">Десять листиков. Буду переваривать до весны.</string>
+    <string name="badge_outfits_5">Консультации по стилю</string>
+    <string name="badge_outfits_5_goal">Купи Лёне 5 вещей для гардероба</string>
+    <string name="badge_outfits_5_remark">Никогда ещё я не бездельничал в таком наряде.</string>
+    <string name="badge_overdue_10">Лучше поздно, чем никогда</string>
+    <string name="badge_overdue_10_goal">Заверши 10 просроченных задач</string>
+    <string name="badge_overdue_10_remark">Поздно, но сделано. В этом вся моя философия.</string>
+    <string name="badge_plans_5">Плановая лень</string>
+    <string name="badge_plans_5_goal">Составь план дня 5 раз</string>
+    <string name="badge_plans_5_remark">Пять планов. Ни в одном меня нет. Идеально.</string>
+    <string name="badge_pokes_20">Мастерство тычка</string>
+    <string name="badge_pokes_20_goal">Ткни Лёню 20 раз</string>
+    <string name="badge_pokes_20_remark">Двадцать тычков, а я всё лежу. Пусть будет ничья.</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="badge_rest_1">Официальная лень</string>
+    <string name="badge_rest_1_goal">Возьми отгул</string>
+    <string name="badge_rest_1_remark">Добро пожаловать в клуб. Подушки слева.</string>
+    <string name="badge_stops_5">Дружба по переписке</string>
+    <string name="badge_stops_5_goal">Работай в фокусе, пока Лёня не дойдёт до маяка</string>
+    <string name="badge_stops_5_remark">От такой переписки болит лапа.</string>
+    <string name="badge_stops_all">На край света</string>
+    <string name="badge_stops_all_goal">Доведи Лёню до дальнего острова</string>
+    <string name="badge_stops_all_remark">48 километров. Только не говори другим ленивцам.</string>
+    <string name="badge_streak_3">Три дня без сна</string>
+    <string name="badge_streak_30">Что такое отдых?</string>
+    <string name="badge_streak_30_goal">Завершай по задаче 30 дней подряд</string>
+    <string name="badge_streak_30_remark">Месяц без перерыва. Мне такое врач запретил.</string>
+    <string name="badge_streak_3_goal">Завершай по задаче 3 дня подряд</string>
+    <string name="badge_streak_3_remark">Три дня без перерыва? Я просыпаюсь раз в три дня.</string>
+    <string name="badge_streak_7">Полная неделя</string>
+    <string name="badge_streak_7_goal">Завершай по задаче 7 дней подряд</string>
+    <string name="badge_streak_7_remark">Семь дней! Даже в воскресенье? Даже в воскресенье.</string>
+    <string name="badge_tasks_10">Новая ветка</string>
+    <string name="badge_tasks_100">Клуб ста</string>
+    <string name="badge_tasks_100_goal">Заверши 100 задач</string>
+    <string name="badge_tasks_100_remark">Сотня! Мои лапы не успевают аплодировать.</string>
+    <string name="badge_tasks_10_goal">Заверши 10 задач</string>
+    <string name="badge_tasks_10_remark">Десять задач. Это мой план на десять лет.</string>
+    <string name="badge_tasks_50">Это что, пот?</string>
+    <string name="badge_tasks_500">Измена лени</string>
+    <string name="badge_tasks_500_goal">Заверши 500 задач</string>
+    <string name="badge_tasks_500_remark">Пятьсот. Мы больше не один биологический вид.</string>
+    <string name="badge_tasks_50_goal">Заверши 50 задач</string>
+    <string name="badge_tasks_50_remark">Пятьдесят. Я уснул, досчитав до тридцати.</string>
+    <string name="badge_unlocked">Новое достижение!</string>
+    <string name="badges_all">Все до одного! Больше ничего не осталось. Иди сюда, ложись.</string>
+    <string name="badges_count">%1$d из %2$d</string>
+    <string name="badges_many">Больше половины. У тебя точно всё в порядке?</string>
+    <string name="badges_none">Пока ни одного. Не торопись, я тоже не спешу.</string>
+    <string name="badges_some">Неплохо. Я устал их считать.</string>
+    <string name="best_day">Твой лучший день</string>
+    <string name="best_streak">Лучшая серия</string>
+    <string name="best_time">Твоё лучшее время</string>
+    <string name="board_hint">Каждый раздел становится колонкой. Начать можно с этих:</string>
+    <string name="break_over_text">Начнём следующий раунд?</string>
+    <string name="break_over_title">Перерыв окончен</string>
+    <string name="buy">Купить</string>
+    <string name="by_list">Завершено по спискам за 30 дней</string>
+    <string name="calendar">Календарь</string>
+    <string name="calendars_count">%1$d из %2$d</string>
+    <string name="calendars_shown">Показывать календари</string>
+    <string name="cancel">Отмена</string>
+    <string name="card_address">Рабочий стол, всё там же</string>
+    <string name="card_balloons">Хотел вздремнуть на мягком. Оно взлетело. Говорят, вид чудесный. Я не открывал глаз.</string>
+    <string name="card_bridge">Половина моста позади. Улитка мигнула мне фарами. Ну и молодёжь.</string>
+    <string name="card_bus">Подъехал автобус. Я поднял лапу. Пока поднимал, автобус вышел на пенсию.</string>
+    <string name="card_camp">Пробовал считать звёзды. На третьей уснул. Лучшая ночь в моей жизни.</string>
+    <string name="card_coast">Море! Туда-сюда целый день. Откуда в нём столько сил?</string>
+    <string name="card_gate">Я вышел из дома! Отсюда ещё видно мою кровать. Ну и день. Беру неделю отпуска.</string>
+    <string name="card_hint">Коснись открытки, чтобы перевернуть</string>
+    <string name="card_island">Я на месте. 48 километров, и каждый метр — твой труд. С меня было только лежание.</string>
+    <string name="card_mountain">Я на вершине! Ну, на одной из. Остальные выглядели утомительно.</string>
+    <string name="card_park">Мы с этой скамейкой понимаем друг друга. Оба не двигались со вторника.</string>
+    <string name="card_pond">Меня обогнали четыре утки. Самая маленькая сказала «извините». Я не обиделся.</string>
+    <string name="card_read">Прочитать</string>
+    <string name="card_signature">Лёня</string>
+    <string name="card_stamp">НЕСПЕШНАЯ ПОЧТА</string>
+    <string name="card_to">Кому: самому занятому другу</string>
+    <string name="card_turn">Перевернуть</string>
+    <string name="card_unread">Тебе письмо</string>
+    <string name="channel_digest">Утренняя сводка</string>
+    <string name="channel_focus_done">Таймер фокуса завершён</string>
+    <string name="channel_focus_running">Таймер фокуса идёт</string>
+    <string name="channel_habits">Напоминания о привычках</string>
+    <string name="channel_tasks">Напоминания о задачах</string>
+    <string name="chatter_never">Пусть спит</string>
+    <string name="chatter_often">Не умолкает</string>
+    <string name="chatter_sometimes">Время от времени</string>
+    <string name="clear">Очистить</string>
+    <string name="close">Закрыть</string>
+    <string name="collapse">Свернуть</string>
+    <string name="color_number">Цвет %1$d</string>
+    <string name="complete">Завершить</string>
+    <string name="complete_task">Завершить «%1$s»</string>
+    <string name="completed">Завершено</string>
+    <string name="completed_empty_text">Здесь хранятся завершённые задачи.</string>
+    <string name="completed_empty_title">Пока ничего не завершено</string>
+    <string name="completed_tasks">Завершённые задачи</string>
+    <string name="contains_text">Содержит текст</string>
+    <string name="create_backup">Создать резервную копию</string>
+    <string name="created_on">Создано: %1$s</string>
+    <string name="current_streak">Текущая серия</string>
+    <string name="daily">Каждый день</string>
+    <string name="daily_digest">Утренняя сводка</string>
+    <string name="daily_digest_text">Одно уведомление о том, что запланировано на день</string>
+    <string name="daily_goal">Дневная цель (задачи)</string>
+    <string name="data">Твои данные</string>
+    <string name="data_text">Всё хранится только на этом устройстве. Чтобы перейти на другой телефон, создай резервную копию.</string>
+    <string name="date">Дата</string>
+    <string name="day_empty_text">Нажми +, чтобы добавить задачу на этот день.</string>
+    <string name="day_empty_title">Ничего не запланировано</string>
+    <string name="day_streak">Дней подряд</string>
+    <string name="decor_balloon">Воздушный шар</string>
+    <string name="decor_balloon_remark">Чтобы махать тем, кто едет на работу.</string>
+    <string name="decor_bunting">Флажки</string>
+    <string name="decor_bunting_remark">Никто не спросил, что мы празднуем. И хорошо.</string>
+    <string name="decor_clock">Остановившиеся часы</string>
+    <string name="decor_clock_remark">Дважды в сутки показывают верно. Работы хватает.</string>
+    <string name="decor_cushion">Подушка</string>
+    <string name="decor_cushion_remark">Основа моей карьеры.</string>
+    <string name="decor_kite">Воздушный змей</string>
+    <string name="decor_kite_remark">Работает ветер, а хвалят меня.</string>
+    <string name="decor_lantern">Фонарь</string>
+    <string name="decor_lantern_remark">Вдруг кто-то захочет поработать ночью. Не я.</string>
+    <string name="decor_lights">Гирлянда</string>
+    <string name="decor_lights_remark">Вешал три недели. Не благодари.</string>
+    <string name="decor_mug">Кружка</string>
+    <string name="decor_mug_remark">Это кофе. На меня не действует.</string>
+    <string name="decor_plant">Растение в горшке</string>
+    <string name="decor_plant_remark">Растёт быстрее меня. Я не соревнуюсь.</string>
+    <string name="decor_radio">Радио</string>
+    <string name="decor_radio_remark">Ловит одну станцию: дождь.</string>
+    <string name="decor_shown">На виду</string>
+    <string name="decor_snail">Улитка</string>
+    <string name="decor_snail_remark">Моя помощница. Слишком спешит, но мы справляемся.</string>
+    <string name="decor_statue">Моя статуя</string>
+    <string name="decor_statue_remark">Поймали моё лучшее движение: никакое.</string>
+    <string name="decor_stored">На чердаке</string>
+    <string name="decrease">Уменьшить</string>
+    <string name="default_reminder">Напоминание для задач со временем</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_forever">Удалить навсегда</string>
+    <string name="delete_habit_text">История тоже будет удалена. Отменить это нельзя.</string>
+    <string name="delete_habit_title">Удалить «%1$s»?</string>
+    <string name="delete_list_empty_text">Завершённые задачи из него переместятся во входящие.</string>
+    <string name="delete_list_title">Удалить «%1$s»?</string>
+    <string name="delete_section_text">Его задачи останутся в списке.</string>
+    <string name="delete_tag_text">Метка исчезнет со всех задач. Сами задачи останутся.</string>
+    <string name="delete_tag_title">Удалить «%1$s»?</string>
+    <string name="delete_tasks_too">Удалить вместе с задачами</string>
+    <string name="digest_time">Время сводки</string>
+    <string name="digest_title">Твой день</string>
+    <string name="distance_from_home">%1$s от дома</string>
+    <string name="distance_km">%1$s км</string>
+    <string name="distance_m">%1$d м</string>
+    <string name="done_of_total">Сделано %1$d из %2$d</string>
+    <string name="duplicate">Дублировать</string>
+    <string name="duration">Длительность</string>
+    <string name="duration_hours">%1$d ч</string>
+    <string name="duration_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="duration_less">Меньше</string>
+    <string name="duration_minutes">%1$d мин</string>
+    <string name="duration_more">Больше</string>
+    <string name="dynamic_color">Цвета обоев</string>
+    <string name="dynamic_color_text">Material You</string>
+    <string name="edit">Изменить</string>
+    <string name="edit_filter">Изменить фильтр</string>
+    <string name="edit_habit">Изменить привычку</string>
+    <string name="edit_list">Изменить список</string>
+    <string name="edit_tag">Изменить метку</string>
+    <string name="empty_trash">Очистить</string>
+    <string name="event">Событие календаря</string>
+    <string name="event_all_day">Весь день</string>
+    <string name="event_untitled">Событие без названия</string>
+    <string name="events_connect">Показать мой календарь</string>
+    <string name="events_denied">Без доступа к календарю показывать нечего. Разрешить его можно в настройках системы.</string>
+    <string name="events_offer">Здесь могут появляться и события из календаря телефона.</string>
+    <string name="events_offer_mascot">Могу показывать здесь и календарь телефона. Но сам я никуда не пойду.</string>
+    <string name="expand">Развернуть</string>
+    <string name="export_csv">Экспорт задач в CSV</string>
+    <string name="favor_before_noon">Заверши задачу до полудня</string>
+    <string name="favor_before_noon_remark">Я в это время сплю. Ты за меня.</string>
+    <string name="favor_feed">Дай Лёне листик</string>
+    <string name="favor_feed_remark">Очевидно, самый важный пункт.</string>
+    <string name="favor_finish_3">Заверши три задачи</string>
+    <string name="favor_finish_3_remark">Попросил бы четыре, но это невежливо.</string>
+    <string name="favor_focus">Проведи в фокусе 25 минут</string>
+    <string name="favor_focus_remark">Буду поддерживать с закрытыми глазами.</string>
+    <string name="favor_habit">Выполни одну привычку</string>
+    <string name="favor_habit_remark">Моя единственная привычка — сон. Уже выполнена.</string>
+    <string name="favor_important">Заверши что-нибудь важное</string>
+    <string name="favor_important_remark">Тебе — важное. Мне — ничего.</string>
+    <string name="favor_late">Заверши просроченную задачу</string>
+    <string name="favor_late_remark">Поздно — моё любимое время суток.</string>
+    <string name="favor_none">Сегодня без просьб. Просить — тоже работа.</string>
+    <string name="favor_plan">Составь план дня</string>
+    <string name="favor_plan_remark">Главное, чтобы меня в нём не было.</string>
+    <string name="favors">Просьбы Лёни</string>
+    <string name="feed">Покормить</string>
+    <string name="filters">Фильтры</string>
+    <string name="filters_hint">Сохрани поиск, который часто нужен, например «высокий приоритет на этой неделе».</string>
+    <string name="fix">Исправить</string>
+    <string name="flow">По часам</string>
+    <string name="flow_earlier">На 15 минут раньше</string>
+    <string name="flow_fit">Найти время</string>
+    <string name="flow_fit_mascot">Пусть Лёня решит</string>
+    <string name="flow_full">В этом дне больше нет места</string>
+    <string name="flow_later">На 15 минут позже</string>
+    <string name="flow_list">Список</string>
+    <string name="flow_load">%1$s занято · %2$s свободно</string>
+    <string name="focus">Фокус</string>
+    <string name="focus_choose_task">Выбрать задачу</string>
+    <string name="focus_length">Фокус (мин)</string>
+    <string name="focus_no_task">Без задачи</string>
+    <string name="focus_over_text">Пора сделать перерыв.</string>
+    <string name="focus_over_title">Раунд фокуса завершён</string>
+    <string name="focus_pause">Пауза</string>
+    <string name="focus_reset">Сбросить</string>
+    <string name="focus_skip">Пропустить</string>
+    <string name="focus_start">Начать</string>
+    <string name="focus_this_week">Фокус за 7 дней</string>
+    <string name="focus_time">Время в фокусе</string>
+    <string name="focused_today">В фокусе сегодня</string>
+    <string name="furniture">Обстановка</string>
+    <string name="habit_days">В эти дни</string>
+    <string name="habit_name">Привычка</string>
+    <string name="habit_notification">Пора сделать сегодняшний шаг.</string>
+    <string name="habit_target">Раз в день</string>
+    <string name="habits">Привычки</string>
+    <string name="habits_empty_text">Отмечай то, что хочешь делать регулярно, и смотри, как растёт серия.</string>
+    <string name="habits_empty_title">Начни с малого</string>
+    <string name="has_notes">С заметкой</string>
+    <string name="has_reminder">С напоминанием</string>
+    <string name="heatmap_description">Выполнено дней за последние 15 недель: %1$d</string>
+    <string name="ignore_token">Оставить как текст</string>
+    <string name="inbox">Входящие</string>
+    <string name="increase">Увеличить</string>
+    <string name="journey">Путешествие Лёни</string>
+    <string name="journey_done">Он дошёл и возвращаться не собирается.</string>
+    <string name="journey_home">Дом</string>
+    <string name="journey_next">%1$s: осталось %2$s</string>
+    <string name="journey_none">Он идёт, пока ты в фокусе. Пока что собрал рюкзак.</string>
+    <string name="journey_text">Столько он прошёл за время твоего фокуса. Четыре метра в минуту — максимальная скорость.</string>
+    <string name="language">Язык</string>
+    <string name="last_30_days">Последние 30 дней</string>
+    <string name="later">Позже</string>
+    <string name="leaves_badge">Каждый значок</string>
+    <string name="leaves_favor">Каждая просьба</string>
+    <string name="leaves_focus">Каждые %1$d минут фокуса</string>
+    <string name="leaves_habit">Привычка, выполненная за день</string>
+    <string name="leaves_task">Каждая завершённая задача</string>
+    <string name="leaves_title">Откуда берутся листики?</string>
+    <string name="leaves_won">+ %1$s</string>
+    <string name="less">Меньше</string>
+    <string name="list">Список</string>
+    <string name="list_empty_text">Нажми +, чтобы добавить первую задачу.</string>
+    <string name="list_empty_title">Открытых задач нет</string>
+    <string name="lists">Списки</string>
+    <string name="lists_hint">Группируй задачи по проектам или сферам, например работа или дом.</string>
+    <string name="long_break_length">Длинный перерыв (мин)</string>
+    <string name="mascot_add_widget">Добавить виджет</string>
+    <string name="mascot_and_sounds">Талисман и звуки</string>
+    <string name="mascot_chatter">Как часто подаёт голос</string>
+    <string name="mascot_deal">По рукам</string>
+    <string name="mascot_intro_1">Привет, я Лёня, твой тренер по продуктивности. Да, ленивец. Больше никто не откликнулся.</string>
+    <string name="mascot_intro_2">Работу делим так: тебе задачи, мне сон. Если я болтаю слишком много, меня можно утихомирить в настройках.</string>
+    <string name="mascot_name">Лёня</string>
+    <string name="mascot_nice_to_meet_you">Приятно познакомиться</string>
+    <string name="mascot_poke">Ткнуть</string>
+    <string name="mascot_promoted">Работа твоя, а повысили меня. Теперь я — «%1$s». Поздравляю себя.</string>
+    <string name="mascot_quote">«%1$s»</string>
+    <string name="mascot_text">Самый непродуктивный тренер по продуктивности в мире</string>
+    <string name="mascot_to_home">Посели Лёню на главном экране</string>
+    <string name="mascot_to_home_text">Не придётся ждать, пока откроется приложение.</string>
+    <string name="mascot_try">Попробовать</string>
+    <string name="mascot_visit">Взглянуть</string>
+    <string name="mascot_widget_description">Лёня одним глазом следит за твоим днём. Второй закрыт.</string>
+    <string name="mascot_widget_preview">С тебя первый шаг, с меня аплодисменты.</string>
+    <string name="matrix">Матрица</string>
+    <string name="matrix_empty">Пусто</string>
+    <string name="matrix_hint">Важное: средний или высокий приоритет. Срочное: срок в ближайшие два дня.</string>
+    <string name="message_completed">Задача завершена</string>
+    <string name="message_duration">Длительность изменена</string>
+    <string name="monthly">Каждый месяц</string>
+    <string name="more">Другие действия</string>
+    <string name="more_activity">Больше</string>
+    <string name="move_down">Вниз</string>
+    <string name="move_left">Влево</string>
+    <string name="move_right">Вправо</string>
+    <string name="move_to_inbox">Во входящие</string>
+    <string name="move_to_list">Переместить в список</string>
+    <string name="move_to_section">Переместить в «%1$s»</string>
+    <string name="move_to_today">Перенести на сегодня</string>
+    <string name="move_up">Вверх</string>
+    <string name="my_lists">Мои списки</string>
+    <string name="name">Название</string>
+    <string name="name_taken">Это название уже занято</string>
+    <string name="new_filter">Новый фильтр</string>
+    <string name="new_habit">Новая привычка</string>
+    <string name="new_list">Новый список</string>
+    <string name="new_list_named">Новый список: %1$s</string>
+    <string name="new_tag">Новая метка</string>
+    <string name="next">Далее</string>
+    <string name="next_month_range">Ближайшие 30 дней</string>
+    <string name="next_seven_days">Ближайшие 7 дней</string>
+    <string name="next_week">Через неделю</string>
+    <string name="no_date">Без даты</string>
+    <string name="no_section">Без раздела</string>
+    <string name="no_thanks">Нет, спасибо</string>
+    <string name="none">Нет</string>
+    <string name="notifications_off">Уведомления выключены, поэтому напоминания не появятся.</string>
+    <string name="ok">ОК</string>
+    <string name="outfit_beanie">Шапка</string>
+    <string name="outfit_beanie_remark">Ночной колпак, который можно носить в офисе.</string>
+    <string name="outfit_bow_tie">Бабочка</string>
+    <string name="outfit_bow_tie_remark">Наряд для важного события: ужин, потом сон.</string>
+    <string name="outfit_cap">Кепка</string>
+    <string name="outfit_cap_remark">Защищает глаза от солнца, пока они закрыты.</string>
+    <string name="outfit_crown">Корона</string>
+    <string name="outfit_crown_remark">Тяжела ты, шапка… положу-ка голову на подушку.</string>
+    <string name="outfit_flower">Цветок</string>
+    <string name="outfit_flower_remark">Я его не срывал. Сидел тихо, он и вырос.</string>
+    <string name="outfit_glasses">Очки</string>
+    <string name="outfit_glasses_remark">Теперь мне виден твой список задач. Раньше было лучше.</string>
+    <string name="outfit_headband">Повязка</string>
+    <string name="outfit_headband_remark">Для спорта. Никогда его не видел.</string>
+    <string name="outfit_headphones">Наушники</string>
+    <string name="outfit_headphones_remark">В них ничего не играет. Просто никто не пристаёт с вопросами.</string>
+    <string name="outfit_heart_glasses">Очки-сердечки</string>
+    <string name="outfit_heart_glasses_remark">Через них я смотрю на подушку.</string>
+    <string name="outfit_medal">Медаль</string>
+    <string name="outfit_medal_remark">Первое место по сну. Остальные проспали награждение.</string>
+    <string name="outfit_monocle">Монокль</string>
+    <string name="outfit_monocle_remark">Половина стекла — половина усилий.</string>
+    <string name="outfit_owned">В шкафу</string>
+    <string name="outfit_scarf">Шарф</string>
+    <string name="outfit_scarf_remark">По сути, одеяло, которое можно носить на улице.</string>
+    <string name="outfit_top_hat">Цилиндр</string>
+    <string name="outfit_top_hat_remark">Я ничего не делаю, но теперь со вкусом.</string>
+    <string name="outfit_whistle">Свисток</string>
+    <string name="outfit_whistle_remark">Тренеру положен. Но дуть в него утомительно.</string>
+    <string name="outfit_worn">Надето</string>
+    <string name="overdue">Просрочено</string>
+    <string name="part_afternoon">День</string>
+    <string name="part_evening">Вечер</string>
+    <string name="part_morning">Утро</string>
+    <string name="part_night">Ночь</string>
+    <string name="percent">%1$d %%</string>
+    <string name="phase_focus">Фокус</string>
+    <string name="phase_long_break">Длинный перерыв</string>
+    <string name="phase_short_break">Короткий перерыв</string>
+    <string name="phone_calendar">Календарь телефона</string>
+    <string name="phone_calendar_text">Показывает события рядом с задачами. Они только читаются и никогда не меняются.</string>
+    <string name="pin">Закрепить</string>
+    <string name="pinned">Закреплено</string>
+    <string name="plan_already_done">Уже сделано</string>
+    <string name="plan_day">Спланировать день</string>
+    <string name="plan_done_none">На сегодня задач нет</string>
+    <string name="plan_done_title">День спланирован</string>
+    <string name="plan_empty_text">Нет просроченных задач и задач без даты.</string>
+    <string name="plan_empty_title">Разбирать нечего</string>
+    <string name="plan_next_turn">В следующий раз: %1$s</string>
+    <string name="plan_other_day">Другой день</string>
+    <string name="plan_someday">Когда-нибудь</string>
+    <string name="plan_start_day">Поехали</string>
+    <string name="plan_to_flow">Назначить время</string>
+    <string name="previous">Назад</string>
+    <string name="priority">Приоритет</string>
+    <string name="priority_high">Высокий приоритет</string>
+    <string name="priority_low">Низкий приоритет</string>
+    <string name="priority_medium">Средний приоритет</string>
+    <string name="priority_none">Без приоритета</string>
+    <string name="put_back">Вернуть</string>
+    <string name="quadrant_delegate">Сбыть с рук</string>
+    <string name="quadrant_delegate_text">Срочно, но не важно</string>
+    <string name="quadrant_do">Сделать сейчас</string>
+    <string name="quadrant_do_text">Срочно и важно</string>
+    <string name="quadrant_drop">Подумать ещё раз</string>
+    <string name="quadrant_drop_text">Ни то, ни другое</string>
+    <string name="quadrant_schedule">Запланировать</string>
+    <string name="quadrant_schedule_text">Важно, но не срочно</string>
+    <string name="quick_add_hint">Оплатить аренду завтра 9:00 #дом !1</string>
+    <string name="rank_branch">Управляющий веткой</string>
+    <string name="rank_breaks">Начальник перерывов</string>
+    <string name="rank_chief">Главный по дрёме</string>
+    <string name="rank_consultant">Консультант по сну</string>
+    <string name="rank_delays">Директор по задержкам</string>
+    <string name="rank_label">Должность Лёни</string>
+    <string name="rank_napper">Старший соня</string>
+    <string name="rank_top">Самый верх. Карабкаться пришлось тебе.</string>
+    <string name="rank_trainee">Стажёр-лежебока</string>
+    <string name="rank_vice">Вице-президент ничего</string>
+    <string name="reminder">Напоминание</string>
+    <string name="reminder_on_time">Вовремя</string>
+    <string name="reminders">Напоминания</string>
+    <string name="reminders_may_be_late">Напоминания могут опаздывать. Разреши точные будильники, чтобы они приходили вовремя.</string>
+    <string name="rename">Переименовать</string>
+    <string name="reorder">Перетащи, чтобы изменить порядок</string>
+    <string name="repeat">Повтор</string>
+    <string name="repeat_after_count">После нескольких раз</string>
+    <string name="repeat_count">Раз</string>
+    <string name="repeat_daily">Каждый день</string>
+    <string name="repeat_ends">Окончание</string>
+    <string name="repeat_from_completion">Считать со дня завершения</string>
+    <string name="repeat_interval">Каждые</string>
+    <string name="repeat_monthly">Каждый месяц</string>
+    <string name="repeat_never">Никогда</string>
+    <string name="repeat_on_date">В определённый день</string>
+    <string name="repeat_on_days">Еженедельно: %1$s</string>
+    <string name="repeat_once">один раз</string>
+    <string name="repeat_until">до %1$s</string>
+    <string name="repeat_weekly">Каждую неделю</string>
+    <string name="repeat_workdays">По будням</string>
+    <string name="repeat_yearly">Каждый год</string>
+    <string name="repeats">Повторяется</string>
+    <string name="reschedule">Перенести</string>
+    <string name="rest_buy">Взять</string>
+    <string name="rest_cancel">Отменить отгул</string>
+    <string name="rest_last">Последний отгул: %1$s</string>
+    <string name="rest_none">Отгулы закончились</string>
+    <string name="rest_text">День без дел не прервёт серию. Бумаги я подпишу.</string>
+    <string name="rest_title">Справка на отгул</string>
+    <string name="rest_today">Взять отгул сегодня</string>
+    <string name="rest_today_on">Сегодня у тебя отгул. Никогда я ещё так не гордился.</string>
+    <string name="restore">Восстановить</string>
+    <string name="restore_backup">Восстановить копию</string>
+    <string name="restore_confirm">Заменить</string>
+    <string name="restore_done">Копия восстановлена</string>
+    <string name="restore_failed">Не удалось восстановить копию. Текущие данные не изменились.</string>
+    <string name="restore_unreadable">Этот файл не является копией TodoApp</string>
+    <string name="room">Дом Лёни</string>
+    <string name="rounds">Раундов до длинного перерыва</string>
+    <string name="rounds_today">Раундов сегодня</string>
+    <string name="save">Сохранить</string>
+    <string name="save_as_filter">Сохранить как фильтр</string>
+    <string name="save_as_template">Сохранить как шаблон</string>
+    <string name="search">Поиск</string>
+    <string name="search_empty_text">Попробуй меньше слов или убери фильтр.</string>
+    <string name="search_empty_title">Ничего не найдено</string>
+    <string name="search_hint">Поиск задач</string>
+    <string name="search_start_text">Поиск идёт по названиям, заметкам, подзадачам, меткам и спискам.</string>
+    <string name="search_start_title">Найдётся всё</string>
+    <string name="section">Раздел</string>
+    <string name="settings">Настройки</string>
+    <string name="share">Поделиться</string>
+    <string name="short_break_length">Короткий перерыв (мин)</string>
+    <string name="shortcut_focus">Начать фокус</string>
+    <string name="show_board">Показать доской</string>
+    <string name="show_completed_today">Показывать завершённые задачи в «Сегодня»</string>
+    <string name="show_list">Показать списком</string>
+    <string name="show_month">Показать месяц</string>
+    <string name="show_week">Показать неделю</string>
+    <string name="sort">Сортировка</string>
+    <string name="sort_created">Сначала новые</string>
+    <string name="sort_due">Дата</string>
+    <string name="sort_manual">Мой порядок</string>
+    <string name="sort_priority">Приоритет</string>
+    <string name="sort_title">Название</string>
+    <string name="sounds">Звуки</string>
+    <string name="sounds_text">Выключены, если телефон в беззвучном режиме</string>
+    <string name="start_focus">Запустить таймер фокуса</string>
+    <string name="stats">Статистика</string>
+    <string name="stats_report">Итоги недели</string>
+    <string name="stop_balloons">Долина воздушных шаров</string>
+    <string name="stop_bridge">Мост</string>
+    <string name="stop_bus">Автобусная остановка</string>
+    <string name="stop_camp">Под звёздами</string>
+    <string name="stop_coast">Маяк</string>
+    <string name="stop_gate">Садовая калитка</string>
+    <string name="stop_island">Дальний остров</string>
+    <string name="stop_mountain">Вершина</string>
+    <string name="stop_park">Скамейка в парке</string>
+    <string name="stop_pond">Утиный пруд</string>
+    <string name="story">История недели</string>
+    <string name="story_best_day">Твой лучший день</string>
+    <string name="story_intro">Вспомним твою прошлую неделю.</string>
+    <string name="story_intro_now">Посмотрим, как идёт твоя неделя.</string>
+    <string name="story_next">Следующая страница</string>
+    <string name="story_open">Расскажи</string>
+    <string name="story_same">Ровно столько же, сколько неделей раньше</string>
+    <string name="story_title">Титул недели</string>
+    <string name="story_top_list">Больше всего — для списка</string>
+    <string name="story_walked">За это время Лёня прошёл %1$s</string>
+    <string name="streak_alert">Напоминание о серии</string>
+    <string name="streak_alert_text">Вечером, если ещё ничего не сделано и серия может прерваться</string>
+    <string name="streak_at_risk_text">Заверши одну задачу, и она продолжится.</string>
+    <string name="subtask">Подзадача</string>
+    <string name="subtasks">Подзадачи</string>
+    <string name="system_default">Как в системе</string>
+    <string name="tags">Метки</string>
+    <string name="tags_hint">Набери # при добавлении задачи, чтобы создать метку.</string>
+    <string name="task_name">Название задачи</string>
+    <string name="tasks">Задачи</string>
+    <string name="template_delete_text">Задачи, созданные по нему, останутся.</string>
+    <string name="template_deleted">Шаблон удалён</string>
+    <string name="template_save_text">Задачи сохраняются с подзадачами, длительностью и разделами. Даты сдвигаются под день, когда ты его используешь.</string>
+    <string name="template_saved">Шаблон сохранён</string>
+    <string name="template_start">Первый день</string>
+    <string name="template_target">Добавить в</string>
+    <string name="template_with_completed">Включить завершённые задачи</string>
+    <string name="templates">Шаблоны</string>
+    <string name="templates_empty_text">Открой меню списка и выбери «Сохранить как шаблон».</string>
+    <string name="templates_empty_title">Своих пока нет</string>
+    <string name="templates_own">Мои шаблоны</string>
+    <string name="templates_ready">Готовые</string>
+    <string name="theme">Тема</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="this_week">Последние 7 дней</string>
+    <string name="time">Время</string>
+    <string name="time_range">%1$s–%2$s</string>
+    <string name="tip_achievements">Знаешь, что ты собираешь значки? У меня тоже есть один, за посещаемость.</string>
+    <string name="tip_backup">Вряд ли хочется делать всё это заново. Включи автокопирование в настройках. Оно работает, пока я сплю.</string>
+    <string name="tip_day_off">Ты работаешь уже несколько дней. Я устал смотреть. У меня дома лежит для тебя справка на отгул.</string>
+    <string name="tip_digest">Включи утреннюю сводку, и план придёт к тебе сам. Читать можно не вставая. Я проверил.</string>
+    <string name="tip_events">Встречи могут стоять прямо между задачами, они берутся из календаря телефона. Прочитать их — мой предел.</string>
+    <string name="tip_flow">Могу расставить сегодняшние задачи по часам. С меня порядок, с тебя дела.</string>
+    <string name="tip_focus">Запусти таймер фокуса: ты работаешь, я сплю. Отличная команда.</string>
+    <string name="tip_habits">Есть что-то, что ты делаешь каждый день? Добавь привычку и собирай серию. Моя — сон: 4380 дней.</string>
+    <string name="tip_plan">Тут валяется несколько задач. Я показываю по одной, а ты говоришь «сегодня» или «завтра». Менее утомительного способа я не знаю.</string>
+    <string name="tip_room">С каждой завершённой задачей растут листики. Ты работаешь, я наряжаюсь. По-моему, честно. Заходи в гости.</string>
+    <string name="tip_select_many">Удерживай задачу, чтобы выбрать сразу несколько. По одной — слишком много движений.</string>
+    <string name="tip_stats">Есть графики того, сколько уже сделано. Мой — прямая линия. Очень успокаивает.</string>
+    <string name="tip_swipe">Смахни задачу вправо, чтобы завершить, влево — чтобы отложить. Угадай, чем пользуюсь я.</string>
+    <string name="tip_type_dates">Забудь про выбор даты. Напиши «стоматолог завтра в 9:00», и приложение поймёт. Меньше касаний, больше сна.</string>
+    <string name="tip_widget">Есть виджет для тех, кому лень открывать приложение. Наконец-то меня понимают.</string>
+    <string name="today">Сегодня</string>
+    <string name="today_day_off">У тебя отгул. Это подождёт.</string>
+    <string name="today_empty_text">Нажми +, чтобы что-нибудь запланировать, или наслаждайся свободным временем.</string>
+    <string name="today_empty_title">На сегодня ничего нет</string>
+    <string name="tomorrow">Завтра</string>
+    <string name="trash">Корзина</string>
+    <string name="trash_empty_title">Корзина пуста</string>
+    <string name="trash_hint">Удалённые задачи хранятся 30 дней.</string>
+    <string name="undo">Отменить</string>
+    <string name="unlocked">Открыто</string>
+    <string name="unlocked_on">Открыто: %1$s</string>
+    <string name="unpin">Открепить</string>
+    <string name="upcoming_repeats">Следующие повторы</string>
+    <string name="version">Версия %1$s</string>
+    <string name="voice_input">Голосовой ввод</string>
+    <string name="voice_unavailable">Голосовой ввод недоступен на этом устройстве</string>
+    <string name="wardrobe">Гардероб</string>
+    <string name="week_bird">Ранняя пташка</string>
+    <string name="week_bird_text">Больше всего сделано до полудня.</string>
+    <string name="week_calm">Само спокойствие</string>
+    <string name="week_calm_text">Без спешки и драм, а дела сделаны.</string>
+    <string name="week_focused">Глубокое погружение</string>
+    <string name="week_focused_text">Больше пяти часов настоящего фокуса.</string>
+    <string name="week_habits">Сила привычки</string>
+    <string name="week_habits_text">Почти ни одна привычка не пропущена.</string>
+    <string name="week_owl">Ночная сова</string>
+    <string name="week_owl_text">Больше всего сделано, пока другие спят.</string>
+    <string name="week_rested">Полный отдых</string>
+    <string name="week_rested_text">Не сделано ничего. Такие недели разрешены.</string>
+    <string name="week_rising">На подъёме</string>
+    <string name="week_rising_text">Больше, чем неделей раньше.</string>
+    <string name="week_same">Как неделей раньше</string>
+    <string name="week_sprinter">Чудо одного дня</string>
+    <string name="week_sprinter_text">Половина недельной работы за один день.</string>
+    <string name="week_start">Начало недели</string>
+    <string name="week_steady">Точно по часам</string>
+    <string name="week_steady_text">Каждый день что-то да сделано.</string>
+    <string name="weekend">Выходные</string>
+    <string name="weekly">Каждую неделю</string>
+    <string name="widget_description">Сегодняшние задачи на главном экране</string>
+    <string name="widget_sample_1">Полить цветы</string>
+    <string name="widget_sample_2">Позвонить маме</string>
+    <string name="widget_sample_3">Пойти погулять</string>
+    <string name="yearly">Каждый год</string>
+    <string name="yesterday">Вчера</string>
+    <plurals name="active_days">
+        <item quantity="one">%1$d активный день</item>
+        <item quantity="few">%1$d активных дня</item>
+        <item quantity="many">%1$d активных дней</item>
+        <item quantity="other">%1$d активных дня</item>
+    </plurals>
+    <plurals name="add_tasks">
+        <item quantity="one">Добавить %1$d задачу</item>
+        <item quantity="few">Добавить %1$d задачи</item>
+        <item quantity="many">Добавить %1$d задач</item>
+        <item quantity="other">Добавить %1$d задачи</item>
+    </plurals>
+    <plurals name="cards_new">
+        <item quantity="one">%1$d новая</item>
+        <item quantity="few">%1$d новые</item>
+        <item quantity="many">%1$d новых</item>
+        <item quantity="other">%1$d новые</item>
+    </plurals>
+    <plurals name="daily_goal_text">
+        <item quantity="one">Дневная цель: %1$d задача</item>
+        <item quantity="few">Дневная цель: %1$d задачи</item>
+        <item quantity="many">Дневная цель: %1$d задач</item>
+        <item quantity="other">Дневная цель: %1$d задачи</item>
+    </plurals>
+    <plurals name="delete_forever_text">
+        <item quantity="one">Будет удалена %1$d задача. Отменить это нельзя.</item>
+        <item quantity="few">Будут удалены %1$d задачи. Отменить это нельзя.</item>
+        <item quantity="many">Будет удалено %1$d задач. Отменить это нельзя.</item>
+        <item quantity="other">Будут удалены %1$d задачи. Отменить это нельзя.</item>
+    </plurals>
+    <plurals name="delete_list_text">
+        <item quantity="one">В нём %1$d открытая задача. Что с ней сделать?</item>
+        <item quantity="few">В нём %1$d открытые задачи. Что с ними сделать?</item>
+        <item quantity="many">В нём %1$d открытых задач. Что с ними сделать?</item>
+        <item quantity="other">В нём %1$d открытые задачи. Что с ними сделать?</item>
+    </plurals>
+    <plurals name="digest_overdue">
+        <item quantity="one">%1$d просрочена</item>
+        <item quantity="few">%1$d просрочены</item>
+        <item quantity="many">%1$d просрочено</item>
+        <item quantity="other">%1$d просрочены</item>
+    </plurals>
+    <plurals name="digest_today">
+        <item quantity="one">%1$d задача сегодня</item>
+        <item quantity="few">%1$d задачи сегодня</item>
+        <item quantity="many">%1$d задач сегодня</item>
+        <item quantity="other">%1$d задачи сегодня</item>
+    </plurals>
+    <plurals name="done_today">
+        <item quantity="one">Сегодня завершена %1$d задача</item>
+        <item quantity="few">Сегодня завершены %1$d задачи</item>
+        <item quantity="many">Сегодня завершено %1$d задач</item>
+        <item quantity="other">Сегодня завершены %1$d задачи</item>
+    </plurals>
+    <plurals name="flow_left">
+        <item quantity="one">%1$d не поместилась в день. Я считаю, это знак.</item>
+        <item quantity="few">%1$d не поместились в день. Я считаю, это знак.</item>
+        <item quantity="many">%1$d не поместилось в день. Я считаю, это знак.</item>
+        <item quantity="other">%1$d не поместились в день. Я считаю, это знак.</item>
+    </plurals>
+    <plurals name="flow_untimed">
+        <item quantity="one">%1$d задача без времени</item>
+        <item quantity="few">%1$d задачи без времени</item>
+        <item quantity="many">%1$d задач без времени</item>
+        <item quantity="other">%1$d задачи без времени</item>
+    </plurals>
+    <plurals name="focus_rounds">
+        <item quantity="one">примерно %1$d раунд</item>
+        <item quantity="few">примерно %1$d раунда</item>
+        <item quantity="many">примерно %1$d раундов</item>
+        <item quantity="other">примерно %1$d раунда</item>
+    </plurals>
+    <plurals name="journey_focus">
+        <item quantity="one">%1$d минута фокуса</item>
+        <item quantity="few">%1$d минуты фокуса</item>
+        <item quantity="many">%1$d минут фокуса</item>
+        <item quantity="other">%1$d минуты фокуса</item>
+    </plurals>
+    <plurals name="last_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <plurals name="leaves">
+        <item quantity="one">%1$d листик</item>
+        <item quantity="few">%1$d листика</item>
+        <item quantity="many">%1$d листиков</item>
+        <item quantity="other">%1$d листика</item>
+    </plurals>
+    <plurals name="leaves_missing">
+        <item quantity="one">Не хватает %1$d листика</item>
+        <item quantity="few">Не хватает %1$d листиков</item>
+        <item quantity="many">Не хватает %1$d листиков</item>
+        <item quantity="other">Не хватает %1$d листиков</item>
+    </plurals>
+    <plurals name="mascot_mail">
+        <item quantity="one">Пока ты в фокусе, я ходил гулять. Тебе %1$d открытка.</item>
+        <item quantity="few">Пока ты в фокусе, я ходил гулять. Тебе %1$d открытки.</item>
+        <item quantity="many">Пока ты в фокусе, я ходил гулять. Тебе %1$d открыток.</item>
+        <item quantity="other">Пока ты в фокусе, я ходил гулять. Тебе %1$d открытки.</item>
+    </plurals>
+    <plurals name="mascot_many">
+        <item quantity="one">%1$d задача на сегодня? Я задремал, пока читал список. Перенеси часть на завтра, я никому не скажу.</item>
+        <item quantity="few">%1$d задачи на сегодня? Я задремал, пока читал список. Перенеси часть на завтра, я никому не скажу.</item>
+        <item quantity="many">%1$d задач на сегодня? Я задремал, пока читал список. Перенеси часть на завтра, я никому не скажу.</item>
+        <item quantity="other">%1$d задачи на сегодня? Я задремал, пока читал список. Перенеси часть на завтра, я никому не скажу.</item>
+    </plurals>
+    <plurals name="mascot_overdue">
+        <item quantity="one">%1$d задача просрочена. Я бы сделал вид, что не вижу, но ты лучше меня.</item>
+        <item quantity="few">%1$d задачи просрочены. Я бы сделал вид, что не вижу, но ты лучше меня.</item>
+        <item quantity="many">%1$d задач просрочено. Я бы сделал вид, что не вижу, но ты лучше меня.</item>
+        <item quantity="other">%1$d задачи просрочены. Я бы сделал вид, что не вижу, но ты лучше меня.</item>
+    </plurals>
+    <plurals name="mascot_rested">
+        <item quantity="one">%1$d день без единого дела. Я горжусь. Справку подписал, серия в безопасности.</item>
+        <item quantity="few">%1$d дня без единого дела. Я горжусь. Справки подписал, серия в безопасности.</item>
+        <item quantity="many">%1$d дней без единого дела. Я горжусь. Справки подписал, серия в безопасности.</item>
+        <item quantity="other">%1$d дня без единого дела. Я горжусь. Справки подписал, серия в безопасности.</item>
+    </plurals>
+    <plurals name="mascot_week">
+        <item quantity="one">На прошлой неделе у тебя %1$d завершённая задача. У меня 112 часов сна. Оба выполнили план.</item>
+        <item quantity="few">На прошлой неделе у тебя %1$d завершённые задачи. У меня 112 часов сна. Оба выполнили план.</item>
+        <item quantity="many">На прошлой неделе у тебя %1$d завершённых задач. У меня 112 часов сна. Оба выполнили план.</item>
+        <item quantity="other">На прошлой неделе у тебя %1$d завершённые задачи. У меня 112 часов сна. Оба выполнили план.</item>
+    </plurals>
+    <plurals name="message_completed">
+        <item quantity="one">%1$d задача завершена</item>
+        <item quantity="few">%1$d задачи завершены</item>
+        <item quantity="many">%1$d задач завершено</item>
+        <item quantity="other">%1$d задачи завершены</item>
+    </plurals>
+    <plurals name="message_deleted">
+        <item quantity="one">%1$d задача в корзине</item>
+        <item quantity="few">%1$d задачи в корзине</item>
+        <item quantity="many">%1$d задач в корзине</item>
+        <item quantity="other">%1$d задачи в корзине</item>
+    </plurals>
+    <plurals name="message_moved">
+        <item quantity="one">%1$d задача перемещена</item>
+        <item quantity="few">%1$d задачи перемещены</item>
+        <item quantity="many">%1$d задач перемещено</item>
+        <item quantity="other">%1$d задачи перемещены</item>
+    </plurals>
+    <plurals name="message_rescheduled">
+        <item quantity="one">%1$d задача перенесена</item>
+        <item quantity="few">%1$d задачи перенесены</item>
+        <item quantity="many">%1$d задач перенесено</item>
+        <item quantity="other">%1$d задачи перенесены</item>
+    </plurals>
+    <plurals name="message_timed">
+        <item quantity="one">Время назначено: %1$d задача</item>
+        <item quantity="few">Время назначено: %1$d задачи</item>
+        <item quantity="many">Время назначено: %1$d задач</item>
+        <item quantity="other">Время назначено: %1$d задачи</item>
+    </plurals>
+    <plurals name="plan_done_text">
+        <item quantity="one">%1$d задача на сегодня</item>
+        <item quantity="few">%1$d задачи на сегодня</item>
+        <item quantity="many">%1$d задач на сегодня</item>
+        <item quantity="other">%1$d задачи на сегодня</item>
+    </plurals>
+    <plurals name="rank_next">
+        <item quantity="one">Ещё %1$d листик от тебя, и меня повысят</item>
+        <item quantity="few">Ещё %1$d листика от тебя, и меня повысят</item>
+        <item quantity="many">Ещё %1$d листиков от тебя, и меня повысят</item>
+        <item quantity="other">Ещё %1$d листика от тебя, и меня повысят</item>
+    </plurals>
+    <plurals name="reminder_days">
+        <item quantity="one">За %1$d день</item>
+        <item quantity="few">За %1$d дня</item>
+        <item quantity="many">За %1$d дней</item>
+        <item quantity="other">За %1$d дня</item>
+    </plurals>
+    <plurals name="reminder_hours">
+        <item quantity="one">За %1$d час</item>
+        <item quantity="few">За %1$d часа</item>
+        <item quantity="many">За %1$d часов</item>
+        <item quantity="other">За %1$d часа</item>
+    </plurals>
+    <plurals name="reminder_minutes">
+        <item quantity="one">За %1$d минуту</item>
+        <item quantity="few">За %1$d минуты</item>
+        <item quantity="many">За %1$d минут</item>
+        <item quantity="other">За %1$d минуты</item>
+    </plurals>
+    <plurals name="repeat_days">
+        <item quantity="one">Каждый %1$d день</item>
+        <item quantity="few">Каждые %1$d дня</item>
+        <item quantity="many">Каждые %1$d дней</item>
+        <item quantity="other">Каждые %1$d дня</item>
+    </plurals>
+    <plurals name="repeat_months">
+        <item quantity="one">Каждый %1$d месяц</item>
+        <item quantity="few">Каждые %1$d месяца</item>
+        <item quantity="many">Каждые %1$d месяцев</item>
+        <item quantity="other">Каждые %1$d месяца</item>
+    </plurals>
+    <plurals name="repeat_times">
+        <item quantity="one">%1$d раз</item>
+        <item quantity="few">%1$d раза</item>
+        <item quantity="many">%1$d раз</item>
+        <item quantity="other">%1$d раза</item>
+    </plurals>
+    <plurals name="repeat_weeks">
+        <item quantity="one">Каждую %1$d неделю</item>
+        <item quantity="few">Каждые %1$d недели</item>
+        <item quantity="many">Каждые %1$d недель</item>
+        <item quantity="other">Каждые %1$d недели</item>
+    </plurals>
+    <plurals name="repeat_years">
+        <item quantity="one">Каждый %1$d год</item>
+        <item quantity="few">Каждые %1$d года</item>
+        <item quantity="many">Каждые %1$d лет</item>
+        <item quantity="other">Каждые %1$d года</item>
+    </plurals>
+    <plurals name="rest_left">
+        <item quantity="one">Остался %1$d отгул</item>
+        <item quantity="few">Осталось %1$d отгула</item>
+        <item quantity="many">Осталось %1$d отгулов</item>
+        <item quantity="other">Осталось %1$d отгула</item>
+    </plurals>
+    <plurals name="restore_text">
+        <item quantity="one">В копии (%1$s) %2$d задача. Она заменит всё, что сейчас в приложении.</item>
+        <item quantity="few">В копии (%1$s) %2$d задачи. Она заменит всё, что сейчас в приложении.</item>
+        <item quantity="many">В копии (%1$s) %2$d задач. Она заменит всё, что сейчас в приложении.</item>
+        <item quantity="other">В копии (%1$s) %2$d задачи. Она заменит всё, что сейчас в приложении.</item>
+    </plurals>
+    <plurals name="story_habits">
+        <item quantity="one">выполнено из %1$d</item>
+        <item quantity="few">выполнено из %1$d</item>
+        <item quantity="many">выполнено из %1$d</item>
+        <item quantity="other">выполнено из %1$d</item>
+    </plurals>
+    <plurals name="story_less">
+        <item quantity="one">На %1$d меньше, чем неделей раньше</item>
+        <item quantity="few">На %1$d меньше, чем неделей раньше</item>
+        <item quantity="many">На %1$d меньше, чем неделей раньше</item>
+        <item quantity="other">На %1$d меньше, чем неделей раньше</item>
+    </plurals>
+    <plurals name="story_more">
+        <item quantity="one">На %1$d больше, чем неделей раньше</item>
+        <item quantity="few">На %1$d больше, чем неделей раньше</item>
+        <item quantity="many">На %1$d больше, чем неделей раньше</item>
+        <item quantity="other">На %1$d больше, чем неделей раньше</item>
+    </plurals>
+    <plurals name="story_that_day">
+        <item quantity="one">%1$d задача завершена</item>
+        <item quantity="few">%1$d задачи завершены</item>
+        <item quantity="many">%1$d задач завершено</item>
+        <item quantity="other">%1$d задачи завершены</item>
+    </plurals>
+    <plurals name="streak_at_risk">
+        <item quantity="one">Серия в %1$d день прервётся сегодня</item>
+        <item quantity="few">Серия в %1$d дня прервётся сегодня</item>
+        <item quantity="many">Серия в %1$d дней прервётся сегодня</item>
+        <item quantity="other">Серия в %1$d дня прервётся сегодня</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d день подряд</item>
+        <item quantity="few">%1$d дня подряд</item>
+        <item quantity="many">%1$d дней подряд</item>
+        <item quantity="other">%1$d дня подряд</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%1$d задача</item>
+        <item quantity="few">%1$d задачи</item>
+        <item quantity="many">%1$d задач</item>
+        <item quantity="other">%1$d задачи</item>
+    </plurals>
+    <plurals name="tasks_left">
+        <item quantity="one">Осталась %1$d</item>
+        <item quantity="few">Осталось %1$d</item>
+        <item quantity="many">Осталось %1$d</item>
+        <item quantity="other">Осталось %1$d</item>
+    </plurals>
+    <plurals name="template_used">
+        <item quantity="one">Добавлена %1$d задача</item>
+        <item quantity="few">Добавлены %1$d задачи</item>
+        <item quantity="many">Добавлено %1$d задач</item>
+        <item quantity="other">Добавлены %1$d задачи</item>
+    </plurals>
+    <plurals name="week_less">
+        <item quantity="one">На %1$d задачу меньше, чем неделей раньше</item>
+        <item quantity="few">На %1$d задачи меньше, чем неделей раньше</item>
+        <item quantity="many">На %1$d задач меньше, чем неделей раньше</item>
+        <item quantity="other">На %1$d задачи меньше, чем неделей раньше</item>
+    </plurals>
+    <plurals name="week_more">
+        <item quantity="one">На %1$d задачу больше, чем неделей раньше</item>
+        <item quantity="few">На %1$d задачи больше, чем неделей раньше</item>
+        <item quantity="many">На %1$d задач больше, чем неделей раньше</item>
+        <item quantity="other">На %1$d задачи больше, чем неделей раньше</item>
+    </plurals>
+    <string-array name="board_done_empty">
+        <item>Складывай сюда готовые задачи. Я был готов ещё до начала.</item>
+        <item>Готовые задачи — сюда.</item>
+    </string-array>
+    <string-array name="board_empty">
+        <item>Пусто. Мой любимый вид колонок.</item>
+        <item>Удерживай карточку и перетащи её сюда.</item>
+    </string-array>
+    <string-array name="favor_done">
+        <item>Просьба выполнена! За мной должок. К завтрашнему дню забуду.</item>
+        <item>Одной просьбой меньше. Встал бы и поблагодарил, но я так удобно сижу.</item>
+    </string-array>
+    <string-array name="favors_all_done">
+        <item>Все три? Я и не думал, что ты примешь меня всерьёз.</item>
+        <item>Три из трёх. Мне больше нечего желать. На сегодня.</item>
+    </string-array>
+    <string-array name="flow_nap">
+        <item>Свободно: %1$s. Сюда отлично поместится сон.</item>
+        <item>Без дел: %1$s. Не трогай их.</item>
+        <item>Я забронировал это время: %1$s. Чтобы полежать.</item>
+    </string-array>
+    <string-array name="flow_placed">
+        <item>Всё на местах. Между делами я оставил перерывы, это мой почерк.</item>
+        <item>Твой день полон, мой пуст. Идеальное равновесие.</item>
+        <item>Я передвинул всё, кроме себя.</item>
+    </string-array>
+    <string-array name="mascot_all_done">
+        <item>Список пуст! Теперь моя специальность: ничегонеделание.</item>
+        <item>Всё сделано! Иди сюда, я подвинулся на ветке.</item>
+        <item>Дел больше нет. Я ждал этого всю жизнь.</item>
+    </string-array>
+    <string-array name="mascot_before_focus">
+        <item>Начинай, когда захочешь. Я не спешу и никогда не спешил.</item>
+        <item>Ещё раунд? Подушку беру я.</item>
+    </string-array>
+    <string-array name="mascot_break">
+        <item>Перерыв! Наконец-то то, что я умею.</item>
+        <item>Раунд окончен. За перерыв отвечаю я: ложись.</item>
+    </string-array>
+    <string-array name="mascot_break_over">
+        <item>Говорят, перерыв окончен. Я возражал, но никто не слушал.</item>
+        <item>За работу. В смысле, ты. А я тут побуду.</item>
+    </string-array>
+    <string-array name="mascot_day_off">
+        <item>У тебя отгул. Что ты здесь делаешь?</item>
+        <item>Сегодня никто из нас не работает. Вот это команда.</item>
+    </string-array>
+    <string-array name="mascot_digest">
+        <item>Я прочитал твой список и сразу лёг обратно.</item>
+        <item>Начинай, а я проконтролирую с подушки.</item>
+        <item>Выглядит выполнимо. Для тебя, конечно.</item>
+    </string-array>
+    <string-array name="mascot_done">
+        <item>Уже всё? Я ещё название читал.</item>
+        <item>Ещё одной меньше. Похлопал бы, но лапы заняты — висят.</item>
+        <item>Чем больше ты делаешь, тем сильнее я устаю. Продолжай.</item>
+        <item>Такими темпами мне ничего не останется. Чудесно.</item>
+        <item>Только что что-то произошло, но для меня слишком быстро.</item>
+        <item>Я бы растянул это на неделю.</item>
+    </string-array>
+    <string-array name="mascot_due">
+        <item>Я тоже забыл. Не переживай.</item>
+        <item>Говорят, пора. Я в это не вмешиваюсь.</item>
+        <item>Сделай сейчас, и никто не заметит, какой я ленивый.</item>
+    </string-array>
+    <string-array name="mascot_during_break">
+        <item>По этой части спрашивай меня о чём угодно.</item>
+        <item>Не делай ничего. Нет, ещё меньше.</item>
+    </string-array>
+    <string-array name="mascot_during_focus">
+        <item>Ты в фокусе, а я сплю за двоих.</item>
+        <item>Тсс. Один из нас работает.</item>
+    </string-array>
+    <string-array name="mascot_evening">
+        <item>Вечер. Доделай, что осталось, и приходи бездельничать со мной.</item>
+        <item>Лучшая часть дня: он почти закончился.</item>
+        <item>Я сегодня вообще ничего не сделал. А ты?</item>
+    </string-array>
+    <string-array name="mascot_first">
+        <item>Первая за день готова. Я бы тут сделал перерыв.</item>
+        <item>Одна уже есть? Я ещё второй глаз не открыл.</item>
+    </string-array>
+    <string-array name="mascot_focus_over">
+        <item>Ты на славу работаешь, я на славу сплю. Мы оба заслужили перерыв.</item>
+        <item>Раунд окончен. Найди, на чём полежать.</item>
+    </string-array>
+    <string-array name="mascot_goal">
+        <item>Дневная цель достигнута! Я свою тоже достиг. Она была ноль.</item>
+        <item>Ты у цели. Я следил по карте.</item>
+    </string-array>
+    <string-array name="mascot_habit_due">
+        <item>Сегодняшний шаг ждёт тебя. Мой подождёт до завтра.</item>
+        <item>Один маленький шаг. Мне бы на полпути понадобился перерыв.</item>
+    </string-array>
+    <string-array name="mascot_habits_done">
+        <item>Все привычки выполнены. У меня одна, спать, и я её не пропускаю.</item>
+        <item>Все привычки отмечены. Прилягу в твою честь.</item>
+    </string-array>
+    <string-array name="mascot_idle">
+        <item>Ты спишь? А то я уже.</item>
+        <item>Минута без движения. Отличная техника.</item>
+        <item>Смотреть в экран — тоже работа. Моя, на полную ставку.</item>
+    </string-array>
+    <string-array name="mascot_long_gone">
+        <item>Тебя не было несколько дней. Лени больше, чем у меня. Горжусь.</item>
+        <item>С возвращением! Я тут ничего не трогал. Как и обещал.</item>
+    </string-array>
+    <string-array name="mascot_morning">
+        <item>Доброе утро! Я ещё не встал, но ты начинай. Я догоню. Нет, не догоню.</item>
+        <item>Рано ты. Я встаю к завтраку, то есть около полудня.</item>
+        <item>Новый день, новый список. А я ещё вчерашний сон досматриваю.</item>
+    </string-array>
+    <string-array name="mascot_night">
+        <item>Задачи в такое время? Иди спать. Это мнение эксперта.</item>
+        <item>Уже поздно. Оставь на завтра, тут мне можно верить.</item>
+        <item>Я в ночную смену. Оказалось, её можно проспать.</item>
+    </string-array>
+    <string-array name="mascot_noon">
+        <item>Самое время вздремнуть. Ты работай, я посплю за двоих.</item>
+        <item>Чем мы сегодня займёмся? «Мы» — это ты.</item>
+        <item>Какое быстрое появление. Я аж устал.</item>
+    </string-array>
+    <string-array name="mascot_paused">
+        <item>Остановка? Хорошая мысль. Я как раз хотел предложить.</item>
+    </string-array>
+    <string-array name="mascot_poked">
+        <item>А? Я не спал, я давал глазам отдохнуть.</item>
+        <item>Ещё пять минут…</item>
+        <item>Не тыкай, я работаю. Во сне.</item>
+        <item>Задачи внизу. Я тут для красоты.</item>
+        <item>Добавь в список: оставить ленивца в покое.</item>
+        <item>Щекотно. Посмеюсь завтра.</item>
+    </string-array>
+    <string-array name="mascot_postponed">
+        <item>Откладываешь? Вот теперь мы говорим на одном языке.</item>
+        <item>Завтра… Мой любимый день.</item>
+        <item>Я мог бы вести курс по откладыванию. Но завтра.</item>
+    </string-array>
+    <string-array name="mascot_round_ahead">
+        <item>Перерыв окончен. Ты вставай, я догоню.</item>
+        <item>На следующий раунд? А я на подушку.</item>
+    </string-array>
+    <string-array name="mascot_small_talk">
+        <item>Я сплю пятнадцать часов в сутки. Остальное время отдыхаю.</item>
+        <item>Моя скорость — четыре метра в минуту. Пять, если срочно.</item>
+        <item>Я перевариваю листик целый месяц. То письмо подождёт до вечера.</item>
+        <item>В моём списке одно дело: проснуться. Займусь на следующей неделе.</item>
+        <item>Перерыв на воду? Я бы с тобой, но это так далеко.</item>
+    </string-array>
+    <string-array name="mascot_streak">
+        <item>Сегодня ничего не завершено. Я горжусь. А вот серия — нет.</item>
+        <item>Хватит одной задачи. Возьми маленькую, я никому не скажу.</item>
+    </string-array>
+    <string-array name="mascot_trashed">
+        <item>Удалить — тоже способ справиться. Запомню.</item>
+        <item>Избавиться от задачи, не делая её! Это талант.</item>
+    </string-array>
+    <string-array name="mascot_weekend">
+        <item>Выходные! У меня они каждый день, но твои ценнее.</item>
+        <item>Глубоко уважаю тех, кто работает в выходные. Пробовать не собираюсь.</item>
+    </string-array>
+    <string-array name="plan_comment_fine">
+        <item>Разумно. Для меня это полгода, но разумно.</item>
+        <item>Хороший план. Меня в нём нет, и от этого он ещё лучше.</item>
+    </string-array>
+    <string-array name="plan_comment_many">
+        <item>Я устал, пока читал этот список. Перенеси часть на завтра, я никому не скажу.</item>
+        <item>Всё это за день? Я как-то планировал повернуть голову. До сих пор в процессе.</item>
+    </string-array>
+    <string-array name="plan_comment_none">
+        <item>Пустой день. Наконец-то мы говорим на одном языке.</item>
+        <item>Совсем ничего? Подвинься, я с тобой.</item>
+    </string-array>
+    <string-array name="plan_said_done">
+        <item>Уже сделано? Пока я спал?</item>
+        <item>Работа за моей спиной. Как некрасиво.</item>
+    </string-array>
+    <string-array name="plan_said_later">
+        <item>Позже? Я так горжусь.</item>
+        <item>Разберётся завтрашняя версия тебя. Говорят, она великолепна.</item>
+        <item>Моя школа.</item>
+    </string-array>
+    <string-array name="plan_said_someday">
+        <item>«Когда-нибудь» — мой любимый день.</item>
+        <item>Повесил на самую высокую ветку. Неделю не увидишь.</item>
+    </string-array>
+    <string-array name="plan_said_today">
+        <item>Сегодня? Как смело.</item>
+        <item>Сегодня так сегодня. Я посмотрю.</item>
+        <item>Записал на сегодня. Удачи тебе.</item>
+    </string-array>
+    <string-array name="plan_said_trash">
+        <item>Одним делом меньше. Лучший ход за день.</item>
+        <item>Удалить — тоже решение. Моё любимое.</item>
+    </string-array>
+    <string-array name="plan_start">
+        <item>По одной. Без спешки, я никогда не спешу.</item>
+        <item>Ты решаешь, я киваю.</item>
+        <item>Найдём им место, и я пойду спать дальше.</item>
+    </string-array>
+    <string-array name="report_less">
+        <item>Спокойная неделя. Наконец-то ты берёшь с меня пример.</item>
+        <item>Медленнее прошлой. Я называю это зрелостью.</item>
+    </string-array>
+    <string-array name="report_more">
+        <item>Ты ускоряешься. Прошу отметить, что я ни при чём.</item>
+        <item>Больше, чем на прошлой неделе? Не смотри на меня, я нарочно подаю плохой пример.</item>
+    </string-array>
+    <string-array name="report_same">
+        <item>Ровно столько же. У меня тоже: ноль и ноль.</item>
+        <item>Стабильно, как ветка. Молодец.</item>
+    </string-array>
+    <string-array name="room_bought">
+        <item>Я выгляжу занятым? Отлично, так и задумано.</item>
+        <item>Ты зарабатываешь, я ношу. Система работает.</item>
+        <item>Я бы повернулся показать, но это десять минут.</item>
+    </string-array>
+    <string-array name="room_fed">
+        <item>Вкусно. Увидимся через месяц, столько я перевариваю.</item>
+        <item>Ммм. На вкус как чужая работа.</item>
+        <item>Один листик — два часа сна. Выгодно.</item>
+    </string-array>
+    <string-array name="room_furnished">
+        <item>Поставь куда угодно, лишь бы мне не вставать.</item>
+        <item>Вот теперь похоже на дом. Полюбуюсь лёжа.</item>
+    </string-array>
+    <string-array name="room_hello">
+        <item>Добро пожаловать. Бери ветку, присаживайся.</item>
+        <item>Какие гости! Я бы прибрался. В теории.</item>
+        <item>Обувь снимай, пожалуйста. И без резких движений.</item>
+    </string-array>
+    <string-array name="room_night">
+        <item>Хррр…</item>
+        <item>Тсс. У меня сейчас самый напряжённый час.</item>
+    </string-array>
+    <string-array name="story_best_lines">
+        <item>В свой лучший день я перевернулся. Дважды.</item>
+        <item>Что у тебя было на завтрак в тот день?</item>
+        <item>Отныне объявим его праздником.</item>
+    </string-array>
+    <string-array name="story_focus_lines">
+        <item>Хррр… я всё время был рядом… хррр</item>
+        <item>Тсс… я ещё в фокусе… на подушке…</item>
+    </string-array>
+    <string-array name="story_habits_good">
+        <item>Моя привычка — спать. Я тоже ни дня не пропустил.</item>
+        <item>Ты надёжнее моего будильника. У меня его нет.</item>
+    </string-array>
+    <string-array name="story_habits_poor">
+        <item>Несколько сбежали. Завтра вернутся, не спеша.</item>
+        <item>Пропускать — тоже привычка. Моя любимая.</item>
+    </string-array>
+    <string-array name="story_intro_lines">
+        <item>Устраивайся поудобнее. Я так устроился ещё пару дней назад.</item>
+        <item>Я делал заметки. Потом на них уснул.</item>
+        <item>Попкорн готов? Свой я уже съел.</item>
+    </string-array>
+    <string-array name="template_cleaning">
+        <item>Уборка на неделю</item>
+        <item>#Кухня</item>
+        <item>Протереть столешницу|10|0</item>
+        <item>Разобрать холодильник|15|0</item>
+        <item>#Ванная</item>
+        <item>Помыть раковину и зеркало|15|0</item>
+        <item>#Гостиная</item>
+        <item>Вытереть пыль с полок|15|0</item>
+        <item>Пропылесосить|20|0</item>
+        <item>#Везде</item>
+        <item>Сменить постельное бельё|10|0</item>
+        <item>Вынести мусор|5|0</item>
+    </string-array>
+    <string-array name="template_exam">
+        <item>Неделя экзаменов</item>
+        <item>#Подготовка</item>
+        <item>Составить список тем|20|0</item>
+        <item>Собрать конспекты|30|0</item>
+        <item>#Учёба</item>
+        <item>Выучить первую тему|50|1</item>
+        <item>Выучить вторую тему|50|2</item>
+        <item>Решить старые варианты|60|3</item>
+        <item>#Последний день</item>
+        <item>Закрыть пробелы|45|4</item>
+        <item>Собрать сумку|10|4</item>
+        <item>Лечь пораньше||4</item>
+    </string-array>
+    <string-array name="template_guests">
+        <item>Ждём гостей</item>
+        <item>#Заранее</item>
+        <item>Продумать меню|15|0</item>
+        <item>Написать список покупок|10|0</item>
+        <item>Сходить в магазин|60|1</item>
+        <item>#В этот день</item>
+        <item>Прибраться|45|2</item>
+        <item>Приготовить еду|90|2</item>
+        <item>Накрыть на стол|15|2</item>
+        <item>Выбрать музыку|10|2</item>
+    </string-array>
+    <string-array name="template_holiday">
+        <item>Сборы в отпуск</item>
+        <item>#Документы</item>
+        <item>Паспорт</item>
+        <item>Билеты и бронь</item>
+        <item>Страховка</item>
+        <item>#Одежда</item>
+        <item>Бельё и носки</item>
+        <item>Футболки</item>
+        <item>Что-нибудь тёплое</item>
+        <item>Удобная обувь</item>
+        <item>#Мелочи</item>
+        <item>Зарядка и кабель</item>
+        <item>Зубная щётка</item>
+        <item>Лекарства</item>
+        <item>Книга</item>
+        <item>#Перед выходом</item>
+        <item>Полить цветы|10|0</item>
+        <item>Закрыть окна|5|0</item>
+        <item>Вынести мусор|5|0</item>
+    </string-array>
+    <string-array name="template_lazy">
+        <item>Ленивое воскресенье Лёни</item>
+        <item>#Утро</item>
+        <item>Проснуться, или нет</item>
+        <item>Завтрак в пижаме|60|0</item>
+        <item>#День</item>
+        <item>Посмотреть сериал на диване|90|0</item>
+        <item>Вздремнуть|45|0</item>
+        <item>#Вечер</item>
+        <item>Не думать о понедельнике|30|0</item>
+        <item>Лечь спать, это заслужено||0</item>
+    </string-array>
+    <string-array name="template_talk">
+        <item>Презентация</item>
+        <item>#Идея</item>
+        <item>Записать главную мысль одним предложением|15|0</item>
+        <item>Набросать структуру|20|0</item>
+        <item>#Создание</item>
+        <item>Сделать слайды|90|1</item>
+        <item>Подобрать картинки|30|1</item>
+        <item>#Репетиция</item>
+        <item>Один раз рассказать вслух|30|2</item>
+        <item>Предугадать вопросы|20|2</item>
+        <item>Сделать копию файла|5|2</item>
+    </string-array>
+    <string-array name="usual_sections">
+        <item>Сделать</item>
+        <item>В работе</item>
+        <item>Ждёт</item>
+    </string-array>
+    <string-array name="widget_day_off">
+        <item>У тебя отгул. Положи телефон.</item>
+        <item>У нас выходной. Не двигайся.</item>
+    </string-array>
+    <string-array name="widget_done">
+        <item>Всё сделано. Теперь моя специальность: ничего.</item>
+        <item>Готово? Невероятно. Ложись, место есть.</item>
+    </string-array>
+    <string-array name="widget_free">
+        <item>Сегодня ничего. Мой любимый вид дней.</item>
+        <item>Делать нечего. Какая красивая фраза.</item>
+    </string-array>
+    <string-array name="widget_going">
+        <item>Хорошо идёт. Продолжай, я смотрю.</item>
+        <item>Я устал. Это от наблюдения за тобой.</item>
+        <item>Ещё одну? Ну, если настаиваешь.</item>
+    </string-array>
+    <string-array name="widget_idle">
+        <item>С тебя первый шаг, с меня аплодисменты.</item>
+        <item>Список готов. Ты почти. Я — никогда.</item>
+        <item>Жду, когда начнёшь. Не спеши.</item>
+    </string-array>
+    <string-array name="widget_late">
+        <item>Некоторые задачи опаздывают. Это я их научил.</item>
+        <item>Просроченные спрашивали тебя. Я сказал, что ты спишь.</item>
+    </string-array>
+    <string-array name="widget_night">
+        <item>Хррр…</item>
+        <item>Поговорим завтра. После обеда.</item>
+    </string-array>
+</resources>

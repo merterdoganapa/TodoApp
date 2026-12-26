@@ -1,0 +1,1181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accent_amber">Kuning sawo</string>
+    <string name="accent_coral">Koral</string>
+    <string name="accent_graphite">Grafit</string>
+    <string name="accent_ocean">Samudra</string>
+    <string name="accent_pine">Pinus</string>
+    <string name="accent_plum">Plum</string>
+    <string name="achievements">Pencapaian</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_snooze_10">Dalam 10 mnt</string>
+    <string name="action_snooze_60">Dalam 1 jam</string>
+    <string name="activity">Aktivitas, 6 bulan terakhir</string>
+    <string name="add">Tambah</string>
+    <string name="add_notes">Tambah catatan</string>
+    <string name="add_section">Tambah bagian</string>
+    <string name="add_subtask">Tambah subtugas</string>
+    <string name="add_task">Tambah tugas</string>
+    <string name="all">Semua</string>
+    <string name="all_badges">Lihat semua</string>
+    <string name="all_day_time">Ingatkan tugas tanpa jam pada</string>
+    <string name="all_done">Semua beres</string>
+    <string name="all_tasks">Semua tugas</string>
+    <string name="ambience">Suara fokus</string>
+    <string name="ambience_fire">Perapian</string>
+    <string name="ambience_forest">Hutan</string>
+    <string name="ambience_none">Hening</string>
+    <string name="ambience_rain">Hujan</string>
+    <string name="ambience_snore">Mager tidur</string>
+    <string name="ambience_waves">Ombak</string>
+    <string name="any_date">Tanggal apa saja</string>
+    <string name="appearance">Tampilan</string>
+    <string name="apply">Terapkan</string>
+    <string name="auto_backup">Cadangan otomatis</string>
+    <string name="auto_backup_every">Seberapa sering</string>
+    <string name="auto_backup_failed">Folder tidak bisa dibuka. Pilih lagi di pengaturan.</string>
+    <string name="auto_backup_failed_title">Cadangan otomatis gagal</string>
+    <string name="auto_backup_folder">Folder</string>
+    <string name="auto_backup_last">Cadangan terakhir: %1$s</string>
+    <string name="auto_backup_started">Cadangan otomatis aktif. Yang pertama sudah disimpan.</string>
+    <string name="auto_backup_text">Menyimpan salinan di folder pilihanmu, tanpa bertanya lagi</string>
+    <string name="auto_start_next">Mulai tahap berikutnya otomatis</string>
+    <string name="back">Kembali</string>
+    <string name="backup_failed">File tidak bisa disimpan</string>
+    <string name="backup_saved">File disimpan</string>
+    <string name="badge_busy_day">Lembur</string>
+    <string name="badge_busy_day_goal">Selesaikan 10 tugas dalam sehari</string>
+    <string name="badge_busy_day_remark">Sepuluh dalam sehari. Tolong ada yang hentikan kamu. Bukan aku, aku lagi rebahan.</string>
+    <string name="badge_decor_5">Desain interior</string>
+    <string name="badge_decor_5_goal">Dapatkan 5 barang untuk rumah Mager</string>
+    <string name="badge_decor_5_remark">Rumah sudah lengkap. Sekarang aku tidak akan pernah keluar.</string>
+    <string name="badge_early_5">Sebelum ayam berkokok</string>
+    <string name="badge_early_5_goal">Selesaikan 5 tugas sebelum jam 8 pagi</string>
+    <string name="badge_early_5_remark">Jam segitu aku baru ganti posisi tidur.</string>
+    <string name="badge_favor_days_7">Tangan kanan</string>
+    <string name="badge_favor_days_7_goal">Penuhi ketiga permintaan dalam 7 hari</string>
+    <string name="badge_favor_days_7_remark">Kalau bukan kamu, siapa yang kerja? Yang jelas bukan aku.</string>
+    <string name="badge_favors_10">Tidak bisa menolak</string>
+    <string name="badge_favors_10_goal">Penuhi 10 permintaan Mager</string>
+    <string name="badge_favors_10_remark">Sepuluh permintaan. Aku sudah memikirkan yang kesebelas.</string>
+    <string name="badge_first_task">Gerakan pertama</string>
+    <string name="badge_first_task_goal">Selesaikan tugas pertamamu</string>
+    <string name="badge_first_task_remark">Kamu menyelesaikan sesuatu! Lihatnya saja aku capek.</string>
+    <string name="badge_focus_1">Tanpa berkedip</string>
+    <string name="badge_focus_10_hours">Sepuluh jam menatap</string>
+    <string name="badge_focus_10_hours_goal">Fokus total 10 jam</string>
+    <string name="badge_focus_10_hours_remark">Sepuluh jam! Itu sekali tidur siangku.</string>
+    <string name="badge_focus_1_goal">Pakai timer fokus sekali</string>
+    <string name="badge_focus_1_remark">Kamu fokus satu ronde. Aku mendengkur satu ronde.</string>
+    <string name="badge_goal_days_10">Pemburu target</string>
+    <string name="badge_goal_days_10_goal">Capai target harian 10 kali</string>
+    <string name="badge_goal_days_10_remark">Sepuluh kali sampai tujuan. Aku masih di jalan.</string>
+    <string name="badge_great">Mantap</string>
+    <string name="badge_habit_30">Sudah mendarah daging</string>
+    <string name="badge_habit_30_goal">Jalankan satu kebiasaan 30 kali berturut-turut</string>
+    <string name="badge_habit_30_remark">Tiga puluh berturut-turut! Aku cuma bisa konsisten waktu tidur.</string>
+    <string name="badge_habit_7">Mulai berakar</string>
+    <string name="badge_habit_7_goal">Jalankan satu kebiasaan 7 kali berturut-turut</string>
+    <string name="badge_habit_7_remark">Tidak ada yang terlewat. Pohon-pohon sampai iri.</string>
+    <string name="badge_late_5">Giliran burung hantu</string>
+    <string name="badge_late_5_goal">Selesaikan 5 tugas setelah jam 23.00</string>
+    <string name="badge_late_5_remark">Malam hari kamu kerja. Malam hari aku tidur. Siang juga.</string>
+    <string name="badge_meals_10">Makan ditanggung</string>
+    <string name="badge_meals_10_goal">Beri makan Mager 10 kali</string>
+    <string name="badge_meals_10_remark">Sepuluh daun. Mencernanya baru selesai tahun depan.</string>
+    <string name="badge_outfits_5">Konsultan gaya</string>
+    <string name="badge_outfits_5_goal">Belikan Mager 5 barang untuk dipakai</string>
+    <string name="badge_outfits_5_remark">Belum pernah aku sekeren ini tanpa melakukan apa-apa.</string>
+    <string name="badge_overdue_10">Lebih baik telat daripada tidak</string>
+    <string name="badge_overdue_10_goal">Selesaikan 10 tugas yang terlambat</string>
+    <string name="badge_overdue_10_remark">Telat, tapi selesai. Itulah filosofi hidupku.</string>
+    <string name="badge_plans_5">Kemalasan terencana</string>
+    <string name="badge_plans_5_goal">Rencanakan harimu 5 kali</string>
+    <string name="badge_plans_5_remark">Lima rencana. Aku tidak ada di satu pun. Sempurna.</string>
+    <string name="badge_pokes_20">Colekan profesional</string>
+    <string name="badge_pokes_20_goal">Colek Mager 20 kali</string>
+    <string name="badge_pokes_20_remark">Dua puluh colekan dan aku belum bangun juga. Kita anggap seri.</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="badge_rest_1">Malas resmi</string>
+    <string name="badge_rest_1_goal">Pakai surat libur</string>
+    <string name="badge_rest_1_remark">Selamat datang di klub. Bantal ada di sebelah kiri.</string>
+    <string name="badge_stops_5">Sahabat pena</string>
+    <string name="badge_stops_5_goal">Fokus sampai Mager tiba di mercusuar</string>
+    <string name="badge_stops_5_remark">Tanganku pegal menulis sebanyak ini.</string>
+    <string name="badge_stops_all">Sampai ujung dunia</string>
+    <string name="badge_stops_all_goal">Antar Mager ke pulau yang jauh</string>
+    <string name="badge_stops_all_remark">48 kilometer. Tolong jangan bilang ke kungkang lain.</string>
+    <string name="badge_streak_3">Tiga hari melek</string>
+    <string name="badge_streak_30">Apa itu istirahat?</string>
+    <string name="badge_streak_30_goal">Selesaikan satu tugas selama 30 hari berturut-turut</string>
+    <string name="badge_streak_30_remark">Sebulan tanpa jeda. Dokterku melarang hal begini.</string>
+    <string name="badge_streak_3_goal">Selesaikan satu tugas selama 3 hari berturut-turut</string>
+    <string name="badge_streak_3_remark">Tiga hari tanpa jeda? Aku saja bangun tiga hari sekali.</string>
+    <string name="badge_streak_7">Seminggu penuh</string>
+    <string name="badge_streak_7_goal">Selesaikan satu tugas selama 7 hari berturut-turut</string>
+    <string name="badge_streak_7_remark">Tujuh hari! Hari Minggu juga? Hari Minggu juga.</string>
+    <string name="badge_tasks_10">Dahan baru</string>
+    <string name="badge_tasks_100">Klub seratus</string>
+    <string name="badge_tasks_100_goal">Selesaikan 100 tugas</string>
+    <string name="badge_tasks_100_remark">Seratus! Tanganku tidak sanggup tepuk tangan sebanyak itu.</string>
+    <string name="badge_tasks_10_goal">Selesaikan 10 tugas</string>
+    <string name="badge_tasks_10_remark">Sepuluh tugas. Itu rencanaku untuk sepuluh tahun.</string>
+    <string name="badge_tasks_50">Itu keringat?</string>
+    <string name="badge_tasks_500">Pengkhianat kemalasan</string>
+    <string name="badge_tasks_500_goal">Selesaikan 500 tugas</string>
+    <string name="badge_tasks_500_remark">Lima ratus. Kita sudah bukan satu spesies lagi.</string>
+    <string name="badge_tasks_50_goal">Selesaikan 50 tugas</string>
+    <string name="badge_tasks_50_remark">Lima puluh. Aku ketiduran waktu menghitung sampai tiga puluh.</string>
+    <string name="badge_unlocked">Pencapaian terbuka!</string>
+    <string name="badges_all">Semuanya! Tidak ada lagi yang tersisa. Sini, rebahan.</string>
+    <string name="badges_count">%1$d dari %2$d</string>
+    <string name="badges_many">Lebih dari separuh. Kamu yakin baik-baik saja?</string>
+    <string name="badges_none">Belum ada. Santai, aku juga tidak buru-buru.</string>
+    <string name="badges_some">Lumayan. Aku capek menghitungnya.</string>
+    <string name="best_day">Hari terbaikmu</string>
+    <string name="best_streak">Beruntun terpanjang</string>
+    <string name="best_time">Waktu terbaikmu</string>
+    <string name="board_hint">Setiap bagian menjadi kolom. Ini cocok untuk memulai:</string>
+    <string name="break_over_text">Mulai ronde berikutnya?</string>
+    <string name="break_over_title">Istirahat selesai</string>
+    <string name="buy">Beli</string>
+    <string name="by_list">Selesai per daftar, 30 hari terakhir</string>
+    <string name="calendar">Kalender</string>
+    <string name="calendars_count">%1$d dari %2$d</string>
+    <string name="calendars_shown">Kalender yang ditampilkan</string>
+    <string name="cancel">Batal</string>
+    <string name="card_address">Meja kerja, masih di tempat yang sama</string>
+    <string name="card_balloons">Aku mau tidur di atas sesuatu yang empuk. Eh, terbang. Katanya pemandangannya indah. Mataku tertutup terus.</string>
+    <string name="card_bridge">Setengah jembatan. Seekor siput menyalakan lampu jauh ke arahku. Dasar anak muda.</string>
+    <string name="card_bus">Busnya datang. Aku mengangkat tangan. Begitu tanganku terangkat, busnya sudah pensiun.</string>
+    <string name="card_camp">Aku mencoba menghitung bintang. Baru tiga, sudah tidur. Malam terbaik dalam hidupku.</string>
+    <string name="card_coast">Laut! Bolak-balik seharian. Siapa sih yang punya tenaga sebanyak itu?</string>
+    <string name="card_gate">Aku keluar rumah! Dari sini tempat tidurku masih kelihatan. Hari yang luar biasa. Sekarang aku cuti seminggu.</string>
+    <string name="card_hint">Ketuk kartu untuk membaliknya</string>
+    <string name="card_island">Aku sampai. 48 kilometer, dan setiap meternya hasil kerjamu. Bagianku cuma rebahan.</string>
+    <string name="card_mountain">Aku sampai di puncak! Ya, salah satu puncak. Yang lain kelihatannya melelahkan.</string>
+    <string name="card_park">Aku dan bangku ini saling mengerti. Kami berdua belum bergerak sejak Selasa.</string>
+    <string name="card_pond">Empat bebek menyalipku. Yang paling kecil bilang “permisi”. Aku tidak tersinggung.</string>
+    <string name="card_read">Baca</string>
+    <string name="card_signature">Mager</string>
+    <string name="card_stamp">POS LAMBAT</string>
+    <string name="card_to">Untuk: orang tersibuk yang kukenal</string>
+    <string name="card_turn">Balik</string>
+    <string name="card_unread">Ada surat untukmu</string>
+    <string name="channel_digest">Ringkasan pagi</string>
+    <string name="channel_focus_done">Timer fokus selesai</string>
+    <string name="channel_focus_running">Timer fokus berjalan</string>
+    <string name="channel_habits">Pengingat kebiasaan</string>
+    <string name="channel_tasks">Pengingat tugas</string>
+    <string name="chatter_never">Biarkan tidur</string>
+    <string name="chatter_often">Tidak bisa diam</string>
+    <string name="chatter_sometimes">Sesekali</string>
+    <string name="clear">Hapus</string>
+    <string name="close">Tutup</string>
+    <string name="collapse">Ciutkan</string>
+    <string name="color_number">Warna %1$d</string>
+    <string name="complete">Selesaikan</string>
+    <string name="complete_task">Selesaikan “%1$s”</string>
+    <string name="completed">Selesai</string>
+    <string name="completed_empty_text">Tugas yang kamu selesaikan disimpan di sini.</string>
+    <string name="completed_empty_title">Belum ada yang selesai</string>
+    <string name="completed_tasks">Tugas selesai</string>
+    <string name="contains_text">Mengandung teks</string>
+    <string name="create_backup">Buat cadangan</string>
+    <string name="created_on">Dibuat: %1$s</string>
+    <string name="current_streak">Beruntun saat ini</string>
+    <string name="daily">Setiap hari</string>
+    <string name="daily_digest">Ringkasan pagi</string>
+    <string name="daily_digest_text">Satu notifikasi tentang rencana hari itu</string>
+    <string name="daily_goal">Target harian (tugas)</string>
+    <string name="data">Datamu</string>
+    <string name="data_text">Semuanya hanya disimpan di perangkat ini. Buat cadangan untuk pindah ke ponsel lain.</string>
+    <string name="date">Tanggal</string>
+    <string name="day_empty_text">Ketuk + untuk menambahkan tugas di hari ini.</string>
+    <string name="day_empty_title">Tidak ada rencana</string>
+    <string name="day_streak">Hari berturut-turut</string>
+    <string name="decor_balloon">Balon udara</string>
+    <string name="decor_balloon_remark">Untuk melambai ke orang yang berangkat kerja.</string>
+    <string name="decor_bunting">Bendera hias</string>
+    <string name="decor_bunting_remark">Tidak ada yang tanya kita merayakan apa. Baguslah.</string>
+    <string name="decor_clock">Jam mati</string>
+    <string name="decor_clock_remark">Sehari dua kali benar. Itu saja sudah capek.</string>
+    <string name="decor_cushion">Bantal</string>
+    <string name="decor_cushion_remark">Fondasi karierku.</string>
+    <string name="decor_kite">Layang-layang</string>
+    <string name="decor_kite_remark">Angin yang kerja, aku yang dipuji.</string>
+    <string name="decor_lantern">Lentera</string>
+    <string name="decor_lantern_remark">Siapa tahu ada yang mau kerja malam. Bukan aku.</string>
+    <string name="decor_lights">Lampu hias</string>
+    <string name="decor_lights_remark">Butuh tiga minggu untuk memasangnya. Sama-sama.</string>
+    <string name="decor_mug">Cangkir</string>
+    <string name="decor_mug_remark">Isinya kopi. Tidak mempan buatku.</string>
+    <string name="decor_plant">Tanaman pot</string>
+    <string name="decor_plant_remark">Tumbuhnya lebih cepat dariku. Aku tidak ikut lomba.</string>
+    <string name="decor_radio">Radio</string>
+    <string name="decor_radio_remark">Cuma dapat satu siaran: hujan.</string>
+    <string name="decor_shown">Dipajang</string>
+    <string name="decor_snail">Siput</string>
+    <string name="decor_snail_remark">Asistenku. Agak terburu-buru, tapi kami cocok.</string>
+    <string name="decor_statue">Patungku</string>
+    <string name="decor_statue_remark">Mereka menangkap gerakan terbaikku: tidak ada.</string>
+    <string name="decor_stored">Di gudang</string>
+    <string name="decrease">Kurangi</string>
+    <string name="default_reminder">Pengingat untuk tugas yang ada jamnya</string>
+    <string name="delete">Hapus</string>
+    <string name="delete_forever">Hapus selamanya</string>
+    <string name="delete_habit_text">Riwayatnya ikut terhapus. Ini tidak bisa diurungkan.</string>
+    <string name="delete_habit_title">Hapus “%1$s”?</string>
+    <string name="delete_list_empty_text">Tugas selesai di dalamnya dipindahkan ke kotak masuk.</string>
+    <string name="delete_list_title">Hapus “%1$s”?</string>
+    <string name="delete_section_text">Tugas-tugasnya tetap ada di daftar.</string>
+    <string name="delete_tag_text">Tag ini hilang dari semua tugas. Tugasnya tetap ada.</string>
+    <string name="delete_tag_title">Hapus “%1$s”?</string>
+    <string name="delete_tasks_too">Hapus tugasnya juga</string>
+    <string name="digest_time">Jam ringkasan</string>
+    <string name="digest_title">Harimu</string>
+    <string name="distance_from_home">%1$s dari rumah</string>
+    <string name="distance_km">%1$s km</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="done_of_total">%1$d dari %2$d selesai</string>
+    <string name="duplicate">Duplikat</string>
+    <string name="duration">Durasi</string>
+    <string name="duration_hours">%1$d jam</string>
+    <string name="duration_hours_minutes">%1$d jam %2$d mnt</string>
+    <string name="duration_less">Lebih singkat</string>
+    <string name="duration_minutes">%1$d mnt</string>
+    <string name="duration_more">Lebih lama</string>
+    <string name="dynamic_color">Pakai warna wallpaper</string>
+    <string name="dynamic_color_text">Material You</string>
+    <string name="edit">Edit</string>
+    <string name="edit_filter">Edit filter</string>
+    <string name="edit_habit">Edit kebiasaan</string>
+    <string name="edit_list">Edit daftar</string>
+    <string name="edit_tag">Edit tag</string>
+    <string name="empty_trash">Kosongkan</string>
+    <string name="event">Acara kalender</string>
+    <string name="event_all_day">Sepanjang hari</string>
+    <string name="event_untitled">Acara tanpa judul</string>
+    <string name="events_connect">Tampilkan kalenderku</string>
+    <string name="events_denied">Tanpa akses kalender, tidak ada yang bisa ditampilkan. Kamu bisa mengizinkannya di pengaturan sistem.</string>
+    <string name="events_offer">Acara dari kalender ponsel juga bisa muncul di sini.</string>
+    <string name="events_offer_mascot">Kalender ponselmu juga bisa kutampilkan di sini. Tapi aku tidak akan hadir di acara mana pun.</string>
+    <string name="expand">Bentangkan</string>
+    <string name="export_csv">Ekspor tugas ke CSV</string>
+    <string name="favor_before_noon">Selesaikan satu tugas sebelum tengah hari</string>
+    <string name="favor_before_noon_remark">Jam segitu aku tidur. Wakili aku, ya.</string>
+    <string name="favor_feed">Beri Mager sehelai daun</string>
+    <string name="favor_feed_remark">Jelas ini yang paling penting.</string>
+    <string name="favor_finish_3">Selesaikan tiga tugas</string>
+    <string name="favor_finish_3_remark">Maunya empat, tapi itu tidak sopan.</string>
+    <string name="favor_focus">Fokus selama 25 menit</string>
+    <string name="favor_focus_remark">Kudukung kamu dengan mata tertutup.</string>
+    <string name="favor_habit">Jalankan satu kebiasaan</string>
+    <string name="favor_habit_remark">Kebiasaanku cuma tidur. Sudah beres.</string>
+    <string name="favor_important">Selesaikan sesuatu yang penting</string>
+    <string name="favor_important_remark">Kamu ambil yang penting. Aku tidak ambil apa-apa.</string>
+    <string name="favor_late">Selesaikan satu tugas yang terlambat</string>
+    <string name="favor_late_remark">Telat adalah waktu favoritku.</string>
+    <string name="favor_none">Hari ini tidak ada permintaan. Meminta juga kerja.</string>
+    <string name="favor_plan">Rencanakan harimu</string>
+    <string name="favor_plan_remark">Asal aku tidak ada di dalamnya.</string>
+    <string name="favors">Permintaan Mager</string>
+    <string name="feed">Beri makan</string>
+    <string name="filters">Filter</string>
+    <string name="filters_hint">Simpan pencarian yang sering kamu pakai, misalnya “prioritas tinggi minggu ini”.</string>
+    <string name="fix">Perbaiki</string>
+    <string name="flow">Per jam</string>
+    <string name="flow_earlier">15 menit lebih awal</string>
+    <string name="flow_fit">Cari waktu</string>
+    <string name="flow_fit_mascot">Serahkan ke Mager</string>
+    <string name="flow_full">Hari ini sudah tidak ada tempat</string>
+    <string name="flow_later">15 menit lebih lambat</string>
+    <string name="flow_list">Daftar</string>
+    <string name="flow_load">%1$s terencana · %2$s luang</string>
+    <string name="focus">Fokus</string>
+    <string name="focus_choose_task">Pilih tugas</string>
+    <string name="focus_length">Fokus (mnt)</string>
+    <string name="focus_no_task">Tanpa tugas</string>
+    <string name="focus_over_text">Waktunya istirahat.</string>
+    <string name="focus_over_title">Ronde fokus selesai</string>
+    <string name="focus_pause">Jeda</string>
+    <string name="focus_reset">Atur ulang</string>
+    <string name="focus_skip">Lewati</string>
+    <string name="focus_start">Mulai</string>
+    <string name="focus_this_week">Fokus, 7 hari</string>
+    <string name="focus_time">Waktu fokus</string>
+    <string name="focused_today">Fokus hari ini</string>
+    <string name="furniture">Perabot</string>
+    <string name="habit_days">Pada hari ini</string>
+    <string name="habit_name">Kebiasaan</string>
+    <string name="habit_notification">Waktunya langkah hari ini.</string>
+    <string name="habit_target">Kali per hari</string>
+    <string name="habits">Kebiasaan</string>
+    <string name="habits_empty_text">Catat hal yang ingin kamu lakukan rutin dan lihat catatan beruntunmu bertambah.</string>
+    <string name="habits_empty_title">Mulai dari yang kecil</string>
+    <string name="has_notes">Ada catatan</string>
+    <string name="has_reminder">Ada pengingat</string>
+    <string name="heatmap_description">Dijalankan %1$d hari dalam 15 minggu terakhir</string>
+    <string name="ignore_token">Biarkan sebagai teks</string>
+    <string name="inbox">Kotak masuk</string>
+    <string name="increase">Tambah</string>
+    <string name="journey">Perjalanan Mager</string>
+    <string name="journey_done">Dia sudah sampai dan tidak berniat pulang.</string>
+    <string name="journey_home">Rumah</string>
+    <string name="journey_next">%1$s: %2$s lagi</string>
+    <string name="journey_none">Dia berjalan selama kamu fokus. Sejauh ini baru mengemas ransel.</string>
+    <string name="journey_text">Sejauh ini dia berjalan selama kamu fokus. Empat meter per menit: kecepatan penuh.</string>
+    <string name="language">Bahasa</string>
+    <string name="last_30_days">30 hari terakhir</string>
+    <string name="later">Nanti</string>
+    <string name="leaves_badge">Setiap lencana</string>
+    <string name="leaves_favor">Setiap permintaan</string>
+    <string name="leaves_focus">Setiap %1$d menit fokus</string>
+    <string name="leaves_habit">Satu kebiasaan yang dijalankan hari itu</string>
+    <string name="leaves_task">Setiap tugas yang selesai</string>
+    <string name="leaves_title">Dari mana datangnya daun?</string>
+    <string name="leaves_won">+ %1$s</string>
+    <string name="less">Lebih sedikit</string>
+    <string name="list">Daftar</string>
+    <string name="list_empty_text">Ketuk + untuk menambahkan tugas pertama.</string>
+    <string name="list_empty_title">Tidak ada tugas terbuka</string>
+    <string name="lists">Daftar</string>
+    <string name="lists_hint">Kelompokkan tugas per proyek atau bidang, misalnya kerja atau rumah.</string>
+    <string name="long_break_length">Istirahat panjang (mnt)</string>
+    <string name="mascot_add_widget">Tambah widget</string>
+    <string name="mascot_and_sounds">Maskot dan suara</string>
+    <string name="mascot_chatter">Seberapa sering dia bicara</string>
+    <string name="mascot_deal">Sepakat</string>
+    <string name="mascot_intro_1">Hai, aku Mager, pelatih produktivitasmu. Ya, seekor kungkang. Tidak ada pelamar lain.</string>
+    <string name="mascot_intro_2">Pembagian kerjanya begini: kamu urus tugas, aku urus tidur siang. Kalau aku terlalu cerewet, kamu bisa menenangkanku di pengaturan.</string>
+    <string name="mascot_name">Mager</string>
+    <string name="mascot_nice_to_meet_you">Senang berkenalan</string>
+    <string name="mascot_poke">Colek</string>
+    <string name="mascot_promoted">Kamu yang kerja, aku yang naik jabatan. Mulai sekarang aku “%1$s”. Selamat untukku.</string>
+    <string name="mascot_quote">“%1$s”</string>
+    <string name="mascot_text">Pelatih produktivitas paling tidak produktif di dunia</string>
+    <string name="mascot_to_home">Taruh Mager di layar utama</string>
+    <string name="mascot_to_home_text">Tidak perlu lagi menunggu aplikasi terbuka.</string>
+    <string name="mascot_try">Coba</string>
+    <string name="mascot_visit">Intip</string>
+    <string name="mascot_widget_description">Mager mengawasi harimu dengan satu mata. Yang satu lagi tertutup.</string>
+    <string name="mascot_widget_preview">Kamu langkah pertama, aku tepuk tangan.</string>
+    <string name="matrix">Matriks</string>
+    <string name="matrix_empty">Kosong</string>
+    <string name="matrix_hint">Penting: prioritas sedang atau tinggi. Mendesak: jatuh tempo dalam dua hari.</string>
+    <string name="message_completed">Tugas selesai</string>
+    <string name="message_duration">Durasi diubah</string>
+    <string name="monthly">Setiap bulan</string>
+    <string name="more">Opsi lainnya</string>
+    <string name="more_activity">Lebih banyak</string>
+    <string name="move_down">Pindah ke bawah</string>
+    <string name="move_left">Pindah ke kiri</string>
+    <string name="move_right">Pindah ke kanan</string>
+    <string name="move_to_inbox">Pindahkan ke kotak masuk</string>
+    <string name="move_to_list">Pindahkan ke daftar</string>
+    <string name="move_to_section">Pindahkan ke %1$s</string>
+    <string name="move_to_today">Pindahkan ke hari ini</string>
+    <string name="move_up">Pindah ke atas</string>
+    <string name="my_lists">Daftarku</string>
+    <string name="name">Nama</string>
+    <string name="name_taken">Nama ini sudah dipakai</string>
+    <string name="new_filter">Filter baru</string>
+    <string name="new_habit">Kebiasaan baru</string>
+    <string name="new_list">Daftar baru</string>
+    <string name="new_list_named">Daftar baru: %1$s</string>
+    <string name="new_tag">Tag baru</string>
+    <string name="next">Berikutnya</string>
+    <string name="next_month_range">30 hari ke depan</string>
+    <string name="next_seven_days">7 hari ke depan</string>
+    <string name="next_week">Minggu depan</string>
+    <string name="no_date">Tanpa tanggal</string>
+    <string name="no_section">Tanpa bagian</string>
+    <string name="no_thanks">Tidak, makasih</string>
+    <string name="none">Tidak ada</string>
+    <string name="notifications_off">Notifikasi mati, jadi pengingat tidak bisa muncul.</string>
+    <string name="ok">OK</string>
+    <string name="outfit_beanie">Kupluk</string>
+    <string name="outfit_beanie_remark">Topi tidur yang bisa dipakai ke kantor.</string>
+    <string name="outfit_bow_tie">Dasi kupu-kupu</string>
+    <string name="outfit_bow_tie_remark">Rapi untuk acara besar: makan malam, lalu tidur.</string>
+    <string name="outfit_cap">Topi</string>
+    <string name="outfit_cap_remark">Melindungi mataku dari matahari selagi tertutup.</string>
+    <string name="outfit_crown">Mahkota</string>
+    <string name="outfit_crown_remark">Mahkota ini berat… jadi kepalaku kutaruh di bantal saja.</string>
+    <string name="outfit_flower">Bunga</string>
+    <string name="outfit_flower_remark">Aku tidak memetiknya. Aku diam saja, dia tumbuh sendiri.</string>
+    <string name="outfit_glasses">Kacamata</string>
+    <string name="outfit_glasses_remark">Sekarang daftar tugasmu kelihatan. Enakan sebelumnya.</string>
+    <string name="outfit_headband">Ikat kepala</string>
+    <string name="outfit_headband_remark">Buat olahraga. Aku belum pernah melihatnya.</string>
+    <string name="outfit_headphones">Headphone</string>
+    <string name="outfit_headphones_remark">Tidak ada lagunya. Cuma supaya tidak ada yang bertanya.</string>
+    <string name="outfit_heart_glasses">Kacamata hati</string>
+    <string name="outfit_heart_glasses_remark">Dengan ini aku memandangi bantalku.</string>
+    <string name="outfit_medal">Medali</string>
+    <string name="outfit_medal_remark">Juara satu tidur. Yang lain tidak bangun waktu upacaranya.</string>
+    <string name="outfit_monocle">Monokel</string>
+    <string name="outfit_monocle_remark">Separuh kaca, separuh usaha.</string>
+    <string name="outfit_owned">Di lemari</string>
+    <string name="outfit_scarf">Syal</string>
+    <string name="outfit_scarf_remark">Pada dasarnya selimut yang bisa dibawa keluar.</string>
+    <string name="outfit_top_hat">Topi tinggi</string>
+    <string name="outfit_top_hat_remark">Aku tetap tidak ngapa-ngapain, tapi sekarang berkelas.</string>
+    <string name="outfit_whistle">Peluit</string>
+    <string name="outfit_whistle_remark">Pelatih harus punya. Cuma meniupnya melelahkan.</string>
+    <string name="outfit_worn">Dipakai</string>
+    <string name="overdue">Terlambat</string>
+    <string name="part_afternoon">Siang</string>
+    <string name="part_evening">Petang</string>
+    <string name="part_morning">Pagi</string>
+    <string name="part_night">Malam</string>
+    <string name="percent">%1$d%%</string>
+    <string name="phase_focus">Fokus</string>
+    <string name="phase_long_break">Istirahat panjang</string>
+    <string name="phase_short_break">Istirahat pendek</string>
+    <string name="phone_calendar">Kalender ponsel</string>
+    <string name="phone_calendar_text">Menampilkan acaramu di samping tugas. Hanya dibaca, tidak pernah diubah.</string>
+    <string name="pin">Sematkan</string>
+    <string name="pinned">Disematkan</string>
+    <string name="plan_already_done">Sudah selesai</string>
+    <string name="plan_day">Rencanakan hari</string>
+    <string name="plan_done_none">Tidak ada tugas untuk hari ini</string>
+    <string name="plan_done_title">Harimu sudah direncanakan</string>
+    <string name="plan_empty_text">Tidak ada tugas yang terlambat atau menunggu jadwal.</string>
+    <string name="plan_empty_title">Tidak ada yang perlu dirapikan</string>
+    <string name="plan_next_turn">Berikutnya: %1$s</string>
+    <string name="plan_other_day">Hari lain</string>
+    <string name="plan_someday">Kapan-kapan</string>
+    <string name="plan_start_day">Ayo mulai</string>
+    <string name="plan_to_flow">Beri jam</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="priority">Prioritas</string>
+    <string name="priority_high">Prioritas tinggi</string>
+    <string name="priority_low">Prioritas rendah</string>
+    <string name="priority_medium">Prioritas sedang</string>
+    <string name="priority_none">Tanpa prioritas</string>
+    <string name="put_back">Simpan kembali</string>
+    <string name="quadrant_delegate">Singkirkan</string>
+    <string name="quadrant_delegate_text">Mendesak, tidak penting</string>
+    <string name="quadrant_do">Kerjakan sekarang</string>
+    <string name="quadrant_do_text">Mendesak dan penting</string>
+    <string name="quadrant_drop">Pikirkan lagi</string>
+    <string name="quadrant_drop_text">Bukan keduanya</string>
+    <string name="quadrant_schedule">Rencanakan</string>
+    <string name="quadrant_schedule_text">Penting, tidak mendesak</string>
+    <string name="quick_add_hint">Bayar sewa besok 9:00 #rumah !1</string>
+    <string name="rank_branch">Manajer dahan</string>
+    <string name="rank_breaks">Kepala bagian istirahat</string>
+    <string name="rank_chief">Direktur utama tidur siang</string>
+    <string name="rank_consultant">Konsultan tidur siang</string>
+    <string name="rank_delays">Direktur keterlambatan</string>
+    <string name="rank_label">Jabatan Mager</string>
+    <string name="rank_napper">Tukang tidur senior</string>
+    <string name="rank_top">Sudah di puncak. Yang memanjat kamu semua.</string>
+    <string name="rank_trainee">Anak magang rebahan</string>
+    <string name="rank_vice">Wakil presiden urusan kosong</string>
+    <string name="reminder">Pengingat</string>
+    <string name="reminder_on_time">Tepat waktu</string>
+    <string name="reminders">Pengingat</string>
+    <string name="reminders_may_be_late">Pengingat bisa terlambat. Izinkan alarm presisi supaya datang tepat waktu.</string>
+    <string name="rename">Ganti nama</string>
+    <string name="reorder">Seret untuk mengubah urutan</string>
+    <string name="repeat">Ulangi</string>
+    <string name="repeat_after_count">Setelah beberapa kali</string>
+    <string name="repeat_count">Kali</string>
+    <string name="repeat_daily">Setiap hari</string>
+    <string name="repeat_ends">Berakhir</string>
+    <string name="repeat_from_completion">Hitung dari hari diselesaikan</string>
+    <string name="repeat_interval">Setiap</string>
+    <string name="repeat_monthly">Setiap bulan</string>
+    <string name="repeat_never">Tidak pernah</string>
+    <string name="repeat_on_date">Pada tanggal tertentu</string>
+    <string name="repeat_on_days">Setiap %1$s</string>
+    <string name="repeat_once">satu kali</string>
+    <string name="repeat_until">sampai %1$s</string>
+    <string name="repeat_weekly">Setiap minggu</string>
+    <string name="repeat_workdays">Setiap hari kerja</string>
+    <string name="repeat_yearly">Setiap tahun</string>
+    <string name="repeats">Berulang</string>
+    <string name="reschedule">Jadwalkan ulang</string>
+    <string name="rest_buy">Ambil satu</string>
+    <string name="rest_cancel">Batalkan libur</string>
+    <string name="rest_last">Libur terakhir: %1$s</string>
+    <string name="rest_none">Surat libur habis</string>
+    <string name="rest_text">Sehari tanpa kegiatan tidak memutus catatan beruntunmu. Suratnya aku yang urus.</string>
+    <string name="rest_title">Surat libur</string>
+    <string name="rest_today">Libur hari ini</string>
+    <string name="rest_today_on">Hari ini kamu libur. Belum pernah aku sebangga ini.</string>
+    <string name="restore">Pulihkan</string>
+    <string name="restore_backup">Pulihkan cadangan</string>
+    <string name="restore_confirm">Ganti</string>
+    <string name="restore_done">Cadangan dipulihkan</string>
+    <string name="restore_failed">Cadangan tidak bisa dipulihkan. Datamu yang sekarang tidak berubah.</string>
+    <string name="restore_unreadable">File ini bukan cadangan TodoApp</string>
+    <string name="room">Rumah Mager</string>
+    <string name="rounds">Ronde sebelum istirahat panjang</string>
+    <string name="rounds_today">Ronde hari ini</string>
+    <string name="save">Simpan</string>
+    <string name="save_as_filter">Simpan sebagai filter</string>
+    <string name="save_as_template">Simpan sebagai templat</string>
+    <string name="search">Cari</string>
+    <string name="search_empty_text">Coba kata yang lebih sedikit atau hapus satu filter.</string>
+    <string name="search_empty_title">Tidak ada hasil</string>
+    <string name="search_hint">Cari tugas</string>
+    <string name="search_start_text">Pencarian mencakup judul, catatan, subtugas, tag, dan daftar.</string>
+    <string name="search_start_title">Temukan apa saja</string>
+    <string name="section">Bagian</string>
+    <string name="settings">Pengaturan</string>
+    <string name="share">Bagikan</string>
+    <string name="short_break_length">Istirahat pendek (mnt)</string>
+    <string name="shortcut_focus">Mulai fokus</string>
+    <string name="show_board">Tampilkan sebagai papan</string>
+    <string name="show_completed_today">Tampilkan tugas selesai di Hari ini</string>
+    <string name="show_list">Tampilkan sebagai daftar</string>
+    <string name="show_month">Tampilkan bulan</string>
+    <string name="show_week">Tampilkan minggu</string>
+    <string name="sort">Urutkan</string>
+    <string name="sort_created">Terbaru dulu</string>
+    <string name="sort_due">Tanggal</string>
+    <string name="sort_manual">Urutanku</string>
+    <string name="sort_priority">Prioritas</string>
+    <string name="sort_title">Nama</string>
+    <string name="sounds">Suara</string>
+    <string name="sounds_text">Mati saat ponsel dalam mode senyap</string>
+    <string name="start_focus">Mulai timer fokus</string>
+    <string name="stats">Statistik</string>
+    <string name="stats_report">Laporan mingguan</string>
+    <string name="stop_balloons">Lembah balon udara</string>
+    <string name="stop_bridge">Jembatan</string>
+    <string name="stop_bus">Halte bus</string>
+    <string name="stop_camp">Di bawah bintang</string>
+    <string name="stop_coast">Mercusuar</string>
+    <string name="stop_gate">Gerbang kebun</string>
+    <string name="stop_island">Pulau yang jauh</string>
+    <string name="stop_mountain">Puncak gunung</string>
+    <string name="stop_park">Bangku taman</string>
+    <string name="stop_pond">Kolam bebek</string>
+    <string name="story">Kisah minggu ini</string>
+    <string name="story_best_day">Hari terbaikmu</string>
+    <string name="story_intro">Mari kita kenang minggu lalumu.</string>
+    <string name="story_intro_now">Mari lihat bagaimana minggumu berjalan.</string>
+    <string name="story_next">Halaman berikutnya</string>
+    <string name="story_open">Ceritakan</string>
+    <string name="story_same">Persis sama dengan minggu sebelumnya</string>
+    <string name="story_title">Gelar minggu ini</string>
+    <string name="story_top_list">Paling banyak untuk</string>
+    <string name="story_walked">Sementara itu Mager berjalan %1$s</string>
+    <string name="streak_alert">Peringatan beruntun</string>
+    <string name="streak_alert_text">Malam hari, kalau belum ada yang selesai dan catatan beruntun hampir putus</string>
+    <string name="streak_at_risk_text">Selesaikan satu tugas supaya tetap berlanjut.</string>
+    <string name="subtask">Subtugas</string>
+    <string name="subtasks">Subtugas</string>
+    <string name="system_default">Ikuti sistem</string>
+    <string name="tags">Tag</string>
+    <string name="tags_hint">Ketik # saat menambahkan tugas untuk membuat tag.</string>
+    <string name="task_name">Nama tugas</string>
+    <string name="tasks">Tugas</string>
+    <string name="template_delete_text">Tugas yang dibuat dari templat ini tetap ada.</string>
+    <string name="template_deleted">Templat dihapus</string>
+    <string name="template_save_text">Tugas disimpan bersama subtugas, durasi, dan bagiannya. Tanggal menyesuaikan dengan hari kamu memakainya.</string>
+    <string name="template_saved">Templat disimpan</string>
+    <string name="template_start">Hari pertama</string>
+    <string name="template_target">Tambahkan ke</string>
+    <string name="template_with_completed">Sertakan tugas yang selesai</string>
+    <string name="templates">Templat</string>
+    <string name="templates_empty_text">Buka menu daftar dan pilih “Simpan sebagai templat”.</string>
+    <string name="templates_empty_title">Belum ada buatanmu</string>
+    <string name="templates_own">Templatku</string>
+    <string name="templates_ready">Siap pakai</string>
+    <string name="theme">Tema</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_light">Terang</string>
+    <string name="this_week">7 hari terakhir</string>
+    <string name="time">Jam</string>
+    <string name="time_range">%1$s–%2$s</string>
+    <string name="tip_achievements">Tahukah kamu, kamu sedang mengumpulkan lencana? Aku juga punya satu, untuk kehadiran.</string>
+    <string name="tip_backup">Kamu pasti tidak mau mengulang semua ini. Nyalakan cadangan otomatis di pengaturan. Dia bekerja selagi aku tidur.</string>
+    <string name="tip_day_off">Kamu sudah kerja berhari-hari. Aku capek melihatnya. Di rumahku ada surat libur atas namamu.</string>
+    <string name="tip_digest">Nyalakan ringkasan pagi, dan rencanamu datang sendiri. Bisa dibaca tanpa bangun. Sudah kucoba.</string>
+    <string name="tip_events">Janji temumu bisa muncul di antara tugas, langsung dari kalender ponsel. Membacanya saja sudah batas kemampuanku.</string>
+    <string name="tip_flow">Tugas hari ini bisa kususun menurut jam. Menyusun bagianku, mengerjakan bagianmu.</string>
+    <string name="tip_focus">Nyalakan timer fokus: kamu kerja, aku tidur. Kita tim yang hebat.</string>
+    <string name="tip_habits">Ada yang kamu lakukan setiap hari? Tambahkan sebagai kebiasaan dan kumpulkan catatan beruntun. Punyaku tidur: 4.380 hari.</string>
+    <string name="tip_plan">Ada beberapa tugas berserakan. Kutunjukkan satu per satu, kamu tinggal bilang “hari ini” atau “besok”. Aku tidak tahu cara yang lebih hemat tenaga.</string>
+    <string name="tip_room">Setiap tugas selesai menumbuhkan daun. Kamu kerja, aku berdandan. Menurutku adil. Mampirlah ke rumahku.</string>
+    <string name="tip_select_many">Tahan satu tugas untuk memilih beberapa sekaligus. Satu per satu itu terlalu banyak gerakan.</string>
+    <string name="tip_stats">Ada grafik dari semua yang sudah kamu selesaikan. Punyaku garis datar. Menenangkan sekali.</string>
+    <string name="tip_swipe">Geser tugas ke kanan untuk menyelesaikan, ke kiri untuk menunda. Tebak aku pakai yang mana.</string>
+    <string name="tip_type_dates">Lupakan pemilih tanggal. Ketik “dokter gigi besok jam 9” dan aplikasinya paham. Lebih sedikit ketukan, lebih banyak tidur.</string>
+    <string name="tip_widget">Ada widget untuk yang malas membuka aplikasi. Akhirnya ada yang mengerti aku.</string>
+    <string name="today">Hari ini</string>
+    <string name="today_day_off">Hari ini liburmu. Yang ini bisa menunggu.</string>
+    <string name="today_empty_text">Ketuk + untuk membuat rencana, atau nikmati waktu luangmu.</string>
+    <string name="today_empty_title">Tidak ada untuk hari ini</string>
+    <string name="tomorrow">Besok</string>
+    <string name="trash">Sampah</string>
+    <string name="trash_empty_title">Sampah kosong</string>
+    <string name="trash_hint">Tugas yang dihapus disimpan selama 30 hari.</string>
+    <string name="undo">Urungkan</string>
+    <string name="unlocked">Terbuka</string>
+    <string name="unlocked_on">Terbuka: %1$s</string>
+    <string name="unpin">Lepas sematan</string>
+    <string name="upcoming_repeats">Pengulangan berikutnya</string>
+    <string name="version">Versi %1$s</string>
+    <string name="voice_input">Input suara</string>
+    <string name="voice_unavailable">Input suara tidak tersedia di perangkat ini</string>
+    <string name="wardrobe">Lemari pakaian</string>
+    <string name="week_bird">Burung pagi</string>
+    <string name="week_bird_text">Paling banyak selesai sebelum tengah hari.</string>
+    <string name="week_calm">Tenang sekali</string>
+    <string name="week_calm_text">Tanpa buru-buru, tanpa drama, semua selesai.</string>
+    <string name="week_focused">Penyelam dalam</string>
+    <string name="week_focused_text">Lebih dari lima jam fokus sungguhan.</string>
+    <string name="week_habits">Setia pada kebiasaan</string>
+    <string name="week_habits_text">Hampir tidak ada kebiasaan yang terlewat.</string>
+    <string name="week_owl">Burung hantu</string>
+    <string name="week_owl_text">Paling banyak selesai saat yang lain tidur.</string>
+    <string name="week_rested">Istirahat total</string>
+    <string name="week_rested_text">Tidak ada yang selesai. Minggu seperti ini boleh saja.</string>
+    <string name="week_rising">Sedang naik</string>
+    <string name="week_rising_text">Lebih banyak dari minggu sebelumnya.</string>
+    <string name="week_same">Sama dengan minggu sebelumnya</string>
+    <string name="week_sprinter">Keajaiban sehari</string>
+    <string name="week_sprinter_text">Separuh kerja seminggu dalam satu hari.</string>
+    <string name="week_start">Minggu dimulai hari</string>
+    <string name="week_steady">Seperti jarum jam</string>
+    <string name="week_steady_text">Setiap hari ada yang selesai.</string>
+    <string name="weekend">Akhir pekan</string>
+    <string name="weekly">Setiap minggu</string>
+    <string name="widget_description">Tugas hari ini di layar utama</string>
+    <string name="widget_sample_1">Menyiram tanaman</string>
+    <string name="widget_sample_2">Menelepon Ibu</string>
+    <string name="widget_sample_3">Jalan-jalan sebentar</string>
+    <string name="yearly">Setiap tahun</string>
+    <string name="yesterday">Kemarin</string>
+    <plurals name="active_days">
+        <item quantity="other">%1$d hari aktif</item>
+    </plurals>
+    <plurals name="add_tasks">
+        <item quantity="other">Tambah %1$d tugas</item>
+    </plurals>
+    <plurals name="cards_new">
+        <item quantity="other">%1$d baru</item>
+    </plurals>
+    <plurals name="daily_goal_text">
+        <item quantity="other">Target harian: %1$d tugas</item>
+    </plurals>
+    <plurals name="delete_forever_text">
+        <item quantity="other">%1$d tugas akan dihapus. Ini tidak bisa diurungkan.</item>
+    </plurals>
+    <plurals name="delete_list_text">
+        <item quantity="other">Ada %1$d tugas terbuka di dalamnya. Mau diapakan?</item>
+    </plurals>
+    <plurals name="digest_overdue">
+        <item quantity="other">%1$d terlambat</item>
+    </plurals>
+    <plurals name="digest_today">
+        <item quantity="other">%1$d tugas hari ini</item>
+    </plurals>
+    <plurals name="done_today">
+        <item quantity="other">%1$d tugas selesai hari ini</item>
+    </plurals>
+    <plurals name="flow_left">
+        <item quantity="other">%1$d tidak muat di hari ini. Menurutku itu pertanda.</item>
+    </plurals>
+    <plurals name="flow_untimed">
+        <item quantity="other">%1$d tugas tanpa jam</item>
+    </plurals>
+    <plurals name="focus_rounds">
+        <item quantity="other">sekitar %1$d ronde</item>
+    </plurals>
+    <plurals name="journey_focus">
+        <item quantity="other">%1$d menit fokus</item>
+    </plurals>
+    <plurals name="last_days">
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="leaves">
+        <item quantity="other">%1$d daun</item>
+    </plurals>
+    <plurals name="leaves_missing">
+        <item quantity="other">Kurang %1$d daun</item>
+    </plurals>
+    <plurals name="mascot_mail">
+        <item quantity="other">Selagi kamu fokus, aku jalan-jalan. Kukirim %1$d kartu pos untukmu.</item>
+    </plurals>
+    <plurals name="mascot_many">
+        <item quantity="other">%1$d tugas hari ini? Aku ketiduran waktu membaca daftarnya. Pindahkan sebagian ke besok, aku tidak akan bilang siapa-siapa.</item>
+    </plurals>
+    <plurals name="mascot_overdue">
+        <item quantity="other">%1$d tugas terlambat. Kalau aku sih pura-pura tidak lihat, tapi kamu lebih baik dariku.</item>
+    </plurals>
+    <plurals name="mascot_rested">
+        <item quantity="other">%1$d hari kamu tidak menyelesaikan apa-apa. Aku bangga. Surat liburnya sudah kutandatangani, catatan beruntunmu aman.</item>
+    </plurals>
+    <plurals name="mascot_week">
+        <item quantity="other">Minggu lalu kamu menyelesaikan %1$d tugas. Aku tidur 112 jam. Target kita berdua tercapai.</item>
+    </plurals>
+    <plurals name="message_completed">
+        <item quantity="other">%1$d tugas diselesaikan</item>
+    </plurals>
+    <plurals name="message_deleted">
+        <item quantity="other">%1$d tugas dipindahkan ke sampah</item>
+    </plurals>
+    <plurals name="message_moved">
+        <item quantity="other">%1$d tugas dipindahkan</item>
+    </plurals>
+    <plurals name="message_rescheduled">
+        <item quantity="other">%1$d tugas dijadwalkan ulang</item>
+    </plurals>
+    <plurals name="message_timed">
+        <item quantity="other">%1$d tugas sudah punya jam</item>
+    </plurals>
+    <plurals name="plan_done_text">
+        <item quantity="other">%1$d tugas untuk hari ini</item>
+    </plurals>
+    <plurals name="rank_next">
+        <item quantity="other">%1$d daun lagi darimu, dan aku naik jabatan</item>
+    </plurals>
+    <plurals name="reminder_days">
+        <item quantity="other">%1$d hari sebelumnya</item>
+    </plurals>
+    <plurals name="reminder_hours">
+        <item quantity="other">%1$d jam sebelumnya</item>
+    </plurals>
+    <plurals name="reminder_minutes">
+        <item quantity="other">%1$d mnt sebelumnya</item>
+    </plurals>
+    <plurals name="repeat_days">
+        <item quantity="other">Setiap %1$d hari</item>
+    </plurals>
+    <plurals name="repeat_months">
+        <item quantity="other">Setiap %1$d bulan</item>
+    </plurals>
+    <plurals name="repeat_times">
+        <item quantity="other">%1$d kali</item>
+    </plurals>
+    <plurals name="repeat_weeks">
+        <item quantity="other">Setiap %1$d minggu</item>
+    </plurals>
+    <plurals name="repeat_years">
+        <item quantity="other">Setiap %1$d tahun</item>
+    </plurals>
+    <plurals name="rest_left">
+        <item quantity="other">Sisa %1$d surat libur</item>
+    </plurals>
+    <plurals name="restore_text">
+        <item quantity="other">Cadangan (%1$s) berisi %2$d tugas. Isinya menggantikan semua yang ada di aplikasi sekarang.</item>
+    </plurals>
+    <plurals name="story_habits">
+        <item quantity="other">dari %1$d yang direncanakan</item>
+    </plurals>
+    <plurals name="story_less">
+        <item quantity="other">%1$d lebih sedikit dari minggu sebelumnya</item>
+    </plurals>
+    <plurals name="story_more">
+        <item quantity="other">%1$d lebih banyak dari minggu sebelumnya</item>
+    </plurals>
+    <plurals name="story_that_day">
+        <item quantity="other">%1$d tugas selesai</item>
+    </plurals>
+    <plurals name="streak_at_risk">
+        <item quantity="other">Beruntun %1$d harimu berakhir hari ini</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="other">Beruntun %1$d hari</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="other">%1$d tugas</item>
+    </plurals>
+    <plurals name="tasks_left">
+        <item quantity="other">Sisa %1$d</item>
+    </plurals>
+    <plurals name="template_used">
+        <item quantity="other">%1$d tugas ditambahkan</item>
+    </plurals>
+    <plurals name="week_less">
+        <item quantity="other">%1$d tugas lebih sedikit dari minggu sebelumnya</item>
+    </plurals>
+    <plurals name="week_more">
+        <item quantity="other">%1$d tugas lebih banyak dari minggu sebelumnya</item>
+    </plurals>
+    <string-array name="board_done_empty">
+        <item>Taruh tugas selesai di sini. Aku sudah selesai sebelum mulai.</item>
+        <item>Tugas selesai masuk ke sini.</item>
+    </string-array>
+    <string-array name="board_empty">
+        <item>Kosong. Jenis kolom favoritku.</item>
+        <item>Tahan kartu untuk menyeretnya ke sini.</item>
+    </string-array>
+    <string-array name="favor_done">
+        <item>Kamu melakukannya! Aku berutang budi. Besok juga sudah lupa.</item>
+        <item>Satu permintaan beres. Mau berterima kasih sambil berdiri, tapi dudukku sudah enak.</item>
+    </string-array>
+    <string-array name="favors_all_done">
+        <item>Ketiganya? Tidak kusangka kamu menganggapku serius.</item>
+        <item>Tiga dari tiga. Aku tidak punya keinginan lagi. Untuk hari ini.</item>
+    </string-array>
+    <string-array name="flow_nap">
+        <item>%1$s kosong. Pas sekali buat tidur siang.</item>
+        <item>%1$s tanpa kegiatan. Jangan diganggu.</item>
+        <item>%1$s ini sudah kupesan. Buat rebahan.</item>
+    </string-array>
+    <string-array name="flow_placed">
+        <item>Semua sudah di tempatnya. Kusisakan jeda di antaranya, itu ciri khasku.</item>
+        <item>Harimu penuh, hariku kosong. Keseimbangan sempurna.</item>
+        <item>Semuanya kupindahkan, kecuali diriku.</item>
+    </string-array>
+    <string-array name="mascot_all_done">
+        <item>Daftarnya kosong! Sekarang keahlianku: tidak ngapa-ngapain.</item>
+        <item>Semua beres! Sini, sudah kusiapkan tempat di dahan.</item>
+        <item>Tidak ada lagi yang harus dikerjakan. Seumur hidup kutunggu momen ini.</item>
+    </string-array>
+    <string-array name="mascot_before_focus">
+        <item>Mulai kapan saja kamu mau. Aku tidak buru-buru, tidak pernah.</item>
+        <item>Satu ronde lagi? Bantalnya buat aku.</item>
+    </string-array>
+    <string-array name="mascot_break">
+        <item>Istirahat! Akhirnya sesuatu yang kukuasai.</item>
+        <item>Ronde selesai. Istirahat aku yang urus: rebahan.</item>
+    </string-array>
+    <string-array name="mascot_break_over">
+        <item>Katanya istirahat sudah selesai. Aku protes, tapi tidak ada yang dengar.</item>
+        <item>Kembali kerja. Kamu, maksudku. Aku di sini saja.</item>
+    </string-array>
+    <string-array name="mascot_day_off">
+        <item>Hari ini kamu libur. Ngapain di sini?</item>
+        <item>Hari ini kita berdua tidak kerja. Tim yang hebat.</item>
+    </string-array>
+    <string-array name="mascot_digest">
+        <item>Kubaca daftarmu, lalu aku langsung balik ke kasur.</item>
+        <item>Kamu mulai duluan, aku mengawasi dari bantal.</item>
+        <item>Kelihatannya bisa. Untukmu, maksudku.</item>
+    </string-array>
+    <string-array name="mascot_done">
+        <item>Sudah selesai? Aku baru baca judulnya.</item>
+        <item>Berkurang satu. Mau tepuk tangan, tapi tanganku sibuk bergelantungan.</item>
+        <item>Makin banyak yang kamu selesaikan, makin capek aku. Lanjutkan.</item>
+        <item>Kalau begini terus, tidak ada yang tersisa buatku. Indahnya.</item>
+        <item>Barusan ada sesuatu yang terjadi, tapi terlalu cepat buatku.</item>
+        <item>Kalau aku, ini jadi kerjaan seminggu.</item>
+    </string-array>
+    <string-array name="mascot_due">
+        <item>Aku juga lupa. Tenang saja.</item>
+        <item>Katanya sudah waktunya. Aku tidak ikut campur.</item>
+        <item>Kerjakan sekarang, supaya tidak ada yang sadar betapa malasnya aku.</item>
+    </string-array>
+    <string-array name="mascot_during_break">
+        <item>Soal bagian ini, tanya saja aku.</item>
+        <item>Jangan lakukan apa-apa. Bukan, lebih sedikit lagi.</item>
+    </string-array>
+    <string-array name="mascot_during_focus">
+        <item>Kamu fokus, aku tidur untuk kita berdua.</item>
+        <item>Sst. Salah satu dari kita sedang bekerja.</item>
+    </string-array>
+    <string-array name="mascot_evening">
+        <item>Sudah malam. Selesaikan sisanya, lalu sini tidak ngapa-ngapain bareng aku.</item>
+        <item>Bagian terbaik hari ini: hampir selesai.</item>
+        <item>Hari ini aku sama sekali tidak ngapa-ngapain. Kamu?</item>
+    </string-array>
+    <string-array name="mascot_first">
+        <item>Yang pertama hari ini selesai. Kalau aku, sekarang istirahat.</item>
+        <item>Sudah satu? Mata keduaku saja belum terbuka.</item>
+    </string-array>
+    <string-array name="mascot_focus_over">
+        <item>Kamu kerja keras, aku tidur nyenyak. Kita berdua berhak istirahat.</item>
+        <item>Ronde selesai. Cari sesuatu untuk rebahan.</item>
+    </string-array>
+    <string-array name="mascot_goal">
+        <item>Target harian tercapai! Targetku juga. Targetku nol.</item>
+        <item>Kamu sampai di tujuan. Kuikuti lewat peta.</item>
+    </string-array>
+    <string-array name="mascot_habit_due">
+        <item>Langkah hari ini menunggumu. Langkahku bisa menunggu sampai besok.</item>
+        <item>Satu langkah kecil. Kalau aku, di tengahnya perlu istirahat.</item>
+    </string-array>
+    <string-array name="mascot_habits_done">
+        <item>Semua kebiasaan beres. Kebiasaanku cuma satu, tidur, dan tidak pernah terlewat.</item>
+        <item>Semua kebiasaan sudah dicentang. Aku rebahan untuk menghormatimu.</item>
+    </string-array>
+    <string-array name="mascot_idle">
+        <item>Kamu ketiduran? Soalnya aku iya.</item>
+        <item>Sudah semenit kamu tidak bergerak. Teknik yang luar biasa.</item>
+        <item>Menatap layar juga pekerjaan. Itu pekerjaanku, penuh waktu.</item>
+    </string-array>
+    <string-array name="mascot_long_gone">
+        <item>Berhari-hari kamu tidak muncul. Kamu mengalahkanku soal malas. Aku bangga.</item>
+        <item>Kamu kembali! Tidak ada yang kusentuh selama kamu pergi. Sesuai janji.</item>
+    </string-array>
+    <string-array name="mascot_morning">
+        <item>Selamat pagi! Aku belum bangun, tapi kamu duluan saja. Nanti kususul. Bohong.</item>
+        <item>Pagi sekali. Aku bangun untuk sarapan, jadi kira-kira tengah hari.</item>
+        <item>Hari baru, daftar baru. Aku masih menghabiskan tidur kemarin.</item>
+    </string-array>
+    <string-array name="mascot_night">
+        <item>Mengurus tugas jam segini? Tidur sana. Ini pendapat ahli.</item>
+        <item>Sudah larut. Tinggalkan buat besok, soal ini kamu bisa percaya aku.</item>
+        <item>Aku kebagian giliran malam. Ternyata bisa sambil tidur.</item>
+    </string-array>
+    <string-array name="mascot_noon">
+        <item>Jam emas tidur siang. Kamu kerja, aku tidur untuk kita berdua.</item>
+        <item>Hari ini kita mau apa? “Kita” maksudnya kamu.</item>
+        <item>Masuknya cepat sekali. Aku sampai capek.</item>
+    </string-array>
+    <string-array name="mascot_paused">
+        <item>Berhenti? Ide bagus. Baru saja mau kuusulkan.</item>
+    </string-array>
+    <string-array name="mascot_poked">
+        <item>Hah? Aku tidak tidur, cuma mengistirahatkan mata.</item>
+        <item>Lima menit lagi…</item>
+        <item>Jangan dicolek, aku lagi kerja. Di dalam mimpi.</item>
+        <item>Tugasnya di bawah sana. Aku cuma hiasan.</item>
+        <item>Tambahkan ke daftarmu: jangan ganggu kungkang.</item>
+        <item>Geli. Besok aku ketawa.</item>
+    </string-array>
+    <string-array name="mascot_postponed">
+        <item>Menunda? Nah, ini baru bahasaku.</item>
+        <item>Besok… Hari favoritku.</item>
+        <item>Aku bisa buka kelas menunda. Tapi besok.</item>
+    </string-array>
+    <string-array name="mascot_round_ahead">
+        <item>Istirahat selesai. Kamu bangun duluan, nanti kususul.</item>
+        <item>Siap ronde berikutnya? Aku siap ke bantal.</item>
+    </string-array>
+    <string-array name="mascot_small_talk">
+        <item>Aku tidur lima belas jam sehari. Sisanya santai.</item>
+        <item>Kecepatanku empat meter per menit. Lima kalau mendesak.</item>
+        <item>Mencerna sehelai daun butuh sebulan. Email itu bisa menunggu sampai habis makan siang.</item>
+        <item>Di daftarku cuma ada satu: bangun. Minggu depan kuurus.</item>
+        <item>Minum dulu? Aku mau ikut, tapi jauh sekali.</item>
+    </string-array>
+    <string-array name="mascot_streak">
+        <item>Hari ini belum ada yang selesai. Aku bangga. Catatan beruntunmu tidak.</item>
+        <item>Satu tugas saja cukup. Pilih yang kecil, aku tidak akan bilang siapa-siapa.</item>
+    </string-array>
+    <string-array name="mascot_trashed">
+        <item>Menghapus juga cara menyelesaikan. Kucatat.</item>
+        <item>Beres tanpa dikerjakan! Kamu berbakat.</item>
+    </string-array>
+    <string-array name="mascot_weekend">
+        <item>Akhir pekan! Buatku setiap hari, tapi punyamu lebih berharga.</item>
+        <item>Aku sangat menghormati orang yang kerja di akhir pekan. Aku tidak berniat mencoba.</item>
+    </string-array>
+    <string-array name="plan_comment_fine">
+        <item>Masuk akal. Buatku itu setengah tahun, tapi masuk akal.</item>
+        <item>Rencana bagus. Aku tidak ada di dalamnya, jadi makin bagus.</item>
+    </string-array>
+    <string-array name="plan_comment_many">
+        <item>Membaca daftar ini saja aku kehabisan tenaga. Pindahkan sebagian ke besok, aku tidak akan bilang siapa-siapa.</item>
+        <item>Semua dalam sehari? Aku pernah berencana menoleh. Sampai sekarang belum selesai.</item>
+    </string-array>
+    <string-array name="plan_comment_none">
+        <item>Hari yang kosong. Akhirnya kita sepaham.</item>
+        <item>Sama sekali tidak ada? Geser sedikit, aku ikut.</item>
+    </string-array>
+    <string-array name="plan_said_done">
+        <item>Sudah selesai? Waktu aku tidur?</item>
+        <item>Kerja diam-diam di belakangku. Tidak sopan.</item>
+    </string-array>
+    <string-array name="plan_said_later">
+        <item>Nanti? Aku bangga sekali.</item>
+        <item>Biar kamu yang besok yang urus. Katanya dia hebat.</item>
+        <item>Itu didikanku.</item>
+    </string-array>
+    <string-array name="plan_said_someday">
+        <item>“Kapan-kapan” adalah hari favoritku.</item>
+        <item>Kugantung di dahan paling tinggi. Seminggu tidak akan kamu lihat.</item>
+    </string-array>
+    <string-array name="plan_said_today">
+        <item>Hari ini? Berani sekali.</item>
+        <item>Oke, hari ini. Aku nonton.</item>
+        <item>Dicatat untuk hari ini. Semoga berhasil.</item>
+    </string-array>
+    <string-array name="plan_said_trash">
+        <item>Berkurang satu kerjaan. Langkah terbaik hari ini.</item>
+        <item>Menghapus juga solusi. Favoritku.</item>
+    </string-array>
+    <string-array name="plan_start">
+        <item>Satu per satu. Santai, aku tidak pernah buru-buru.</item>
+        <item>Kamu yang memutuskan, aku mengangguk.</item>
+        <item>Kita carikan tempat dulu, supaya aku bisa tidur lagi.</item>
+    </string-array>
+    <string-array name="report_less">
+        <item>Minggu yang tenang. Akhirnya kamu ketularan aku.</item>
+        <item>Lebih lambat dari minggu lalu. Kusebut itu kedewasaan.</item>
+    </string-array>
+    <string-array name="report_more">
+        <item>Kamu makin cepat. Tolong dicatat, ini bukan salahku.</item>
+        <item>Lebih banyak dari minggu lalu? Jangan lihat aku, aku sengaja memberi contoh buruk.</item>
+    </string-array>
+    <string-array name="report_same">
+        <item>Persis sama. Punyaku juga: nol dan nol.</item>
+        <item>Stabil seperti dahan. Bagus.</item>
+    </string-array>
+    <string-array name="room_bought">
+        <item>Aku kelihatan sibuk? Bagus, memang itu tujuannya.</item>
+        <item>Kamu yang cari, aku yang pakai. Sistemnya jalan.</item>
+        <item>Mau berputar supaya kamu lihat, tapi butuh sepuluh menit.</item>
+    </string-array>
+    <string-array name="room_fed">
+        <item>Enak sekali. Sampai jumpa sebulan lagi, selama itu mencernanya.</item>
+        <item>Hmm. Rasanya seperti hasil kerja orang lain.</item>
+        <item>Satu daun, dua jam tidur. Untung besar.</item>
+    </string-array>
+    <string-array name="room_furnished">
+        <item>Taruh di mana saja, asal aku tidak perlu bangun.</item>
+        <item>Nah, sekarang baru seperti rumah. Kukagumi sambil rebahan.</item>
+    </string-array>
+    <string-array name="room_hello">
+        <item>Selamat datang. Ambil dahan, silakan duduk.</item>
+        <item>Kamu datang! Harusnya aku beres-beres dulu. Teorinya begitu.</item>
+        <item>Tolong lepas sepatu. Dan jangan bergerak mendadak.</item>
+    </string-array>
+    <string-array name="room_night">
+        <item>Zzz…</item>
+        <item>Sst. Ini jam tersibukku.</item>
+    </string-array>
+    <string-array name="story_best_lines">
+        <item>Di hari terbaikku, aku berguling ke samping. Dua kali.</item>
+        <item>Hari itu kamu sarapan apa?</item>
+        <item>Mulai sekarang kita jadikan hari libur nasional.</item>
+    </string-array>
+    <string-array name="story_focus_lines">
+        <item>Zzz… dari tadi aku menemanimu… zzz</item>
+        <item>Sst… masih fokus… ke bantalku…</item>
+    </string-array>
+    <string-array name="story_habits_good">
+        <item>Kebiasaanku tidur. Aku juga tidak pernah bolos sehari pun.</item>
+        <item>Kamu lebih bisa diandalkan daripada jam bekerku. Aku tidak punya jam beker.</item>
+    </string-array>
+    <string-array name="story_habits_poor">
+        <item>Ada beberapa yang kabur. Besok mereka kembali, pelan-pelan.</item>
+        <item>Bolos juga kebiasaan. Favoritku.</item>
+    </string-array>
+    <string-array name="story_intro_lines">
+        <item>Cari posisi yang nyaman. Aku sudah nyaman sejak berhari-hari lalu.</item>
+        <item>Aku sempat mencatat. Lalu ketiduran di atasnya.</item>
+        <item>Popcorn siap? Punyaku sudah habis.</item>
+    </string-array>
+    <string-array name="template_cleaning">
+        <item>Bersih-bersih mingguan</item>
+        <item>#Dapur</item>
+        <item>Mengelap meja dapur|10|0</item>
+        <item>Memeriksa kulkas|15|0</item>
+        <item>#Kamar mandi</item>
+        <item>Membersihkan wastafel dan cermin|15|0</item>
+        <item>#Ruang tamu</item>
+        <item>Mengelap debu di rak|15|0</item>
+        <item>Menyapu dan mengepel|20|0</item>
+        <item>#Seluruh rumah</item>
+        <item>Mengganti seprai|10|0</item>
+        <item>Membuang sampah|5|0</item>
+    </string-array>
+    <string-array name="template_exam">
+        <item>Minggu ujian</item>
+        <item>#Persiapan</item>
+        <item>Mendaftar topik|20|0</item>
+        <item>Mengumpulkan catatan|30|0</item>
+        <item>#Belajar</item>
+        <item>Mempelajari topik pertama|50|1</item>
+        <item>Mempelajari topik kedua|50|2</item>
+        <item>Mengerjakan soal lama|60|3</item>
+        <item>#Hari terakhir</item>
+        <item>Mengulang bagian yang lemah|45|4</item>
+        <item>Menyiapkan tas|10|4</item>
+        <item>Tidur lebih awal||4</item>
+    </string-array>
+    <string-array name="template_guests">
+        <item>Tamu datang</item>
+        <item>#Sebelumnya</item>
+        <item>Menentukan menu|15|0</item>
+        <item>Menulis daftar belanja|10|0</item>
+        <item>Belanja|60|1</item>
+        <item>#Hari itu</item>
+        <item>Merapikan rumah|45|2</item>
+        <item>Memasak|90|2</item>
+        <item>Menata meja|15|2</item>
+        <item>Memilih musik|10|2</item>
+    </string-array>
+    <string-array name="template_holiday">
+        <item>Koper liburan</item>
+        <item>#Dokumen</item>
+        <item>KTP atau paspor</item>
+        <item>Tiket dan reservasi</item>
+        <item>Kartu asuransi</item>
+        <item>#Pakaian</item>
+        <item>Pakaian dalam dan kaus kaki</item>
+        <item>Kaus</item>
+        <item>Sesuatu yang hangat</item>
+        <item>Sepatu nyaman</item>
+        <item>#Barang kecil</item>
+        <item>Pengisi daya dan kabel</item>
+        <item>Sikat gigi</item>
+        <item>Obat</item>
+        <item>Buku</item>
+        <item>#Sebelum berangkat</item>
+        <item>Menyiram tanaman|10|0</item>
+        <item>Menutup jendela|5|0</item>
+        <item>Membuang sampah|5|0</item>
+    </string-array>
+    <string-array name="template_lazy">
+        <item>Minggu malas ala Mager</item>
+        <item>#Pagi</item>
+        <item>Bangun, atau tidak</item>
+        <item>Sarapan pakai piama|60|0</item>
+        <item>#Siang</item>
+        <item>Nonton serial di sofa|90|0</item>
+        <item>Tidur siang|45|0</item>
+        <item>#Malam</item>
+        <item>Tidak memikirkan hari Senin|30|0</item>
+        <item>Tidur, kamu pantas mendapatkannya||0</item>
+    </string-array>
+    <string-array name="template_talk">
+        <item>Presentasi</item>
+        <item>#Ide</item>
+        <item>Menulis pesan utama dalam satu kalimat|15|0</item>
+        <item>Membuat kerangka|20|0</item>
+        <item>#Pembuatan</item>
+        <item>Membuat slide|90|1</item>
+        <item>Mengumpulkan gambar|30|1</item>
+        <item>#Latihan</item>
+        <item>Mengucapkannya sekali dengan lantang|30|2</item>
+        <item>Memperkirakan pertanyaan|20|2</item>
+        <item>Mencadangkan file|5|2</item>
+    </string-array>
+    <string-array name="usual_sections">
+        <item>Akan dikerjakan</item>
+        <item>Dikerjakan</item>
+        <item>Menunggu</item>
+    </string-array>
+    <string-array name="widget_day_off">
+        <item>Hari ini kamu libur. Taruh ponselmu.</item>
+        <item>Ini hari libur kita. Jangan bergerak.</item>
+    </string-array>
+    <string-array name="widget_done">
+        <item>Semua beres. Sekarang keahlianku: nol.</item>
+        <item>Selesai? Luar biasa. Rebahan sini, ada tempat.</item>
+    </string-array>
+    <string-array name="widget_free">
+        <item>Hari ini kosong. Jenis hari favoritku.</item>
+        <item>Tidak ada yang harus dikerjakan. Kalimat yang indah.</item>
+    </string-array>
+    <string-array name="widget_going">
+        <item>Bagus. Teruskan, aku melihatmu.</item>
+        <item>Aku capek. Gara-gara melihatmu.</item>
+        <item>Satu lagi? Kalau kamu memaksa.</item>
+    </string-array>
+    <string-array name="widget_idle">
+        <item>Kamu langkah pertama, aku tepuk tangan.</item>
+        <item>Daftarnya siap. Kamu hampir. Aku tidak pernah.</item>
+        <item>Menunggu kamu mulai. Santai saja.</item>
+    </string-array>
+    <string-array name="widget_late">
+        <item>Beberapa tugas terlambat. Belajarnya dariku.</item>
+        <item>Yang terlambat menanyakanmu. Kubilang kamu lagi tidur.</item>
+    </string-array>
+    <string-array name="widget_night">
+        <item>Zzz…</item>
+        <item>Besok saja kita bicara. Siang.</item>
+    </string-array>
+</resources>

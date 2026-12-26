@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/ic_shortcut_add"
+        android:shortcutId="add_task"
+        android:shortcutShortLabel="@string/add_task">
+        <intent
+            android:action="com.mea.todoapp.ADD_TASK"
+            android:targetClass="com.mea.todoapp.ui.MainActivity"
+            android:targetPackage="com.mea.todoapp" />
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/ic_shortcut_calendar"
+        android:shortcutId="calendar"
+        android:shortcutShortLabel="@string/calendar">
+        <intent
+            android:action="com.mea.todoapp.OPEN_CALENDAR"
+            android:targetClass="com.mea.todoapp.ui.MainActivity"
+            android:targetPackage="com.mea.todoapp" />
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/ic_shortcut_focus"
+        android:shortcutId="focus"
+        android:shortcutShortLabel="@string/shortcut_focus">
+        <intent
+            android:action="com.mea.todoapp.OPEN_FOCUS"
+            android:targetClass="com.mea.todoapp.ui.MainActivity"
+            android:targetPackage="com.mea.todoapp" />
+    </shortcut>
+</shortcuts>

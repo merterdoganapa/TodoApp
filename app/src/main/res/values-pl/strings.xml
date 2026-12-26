@@ -1,0 +1,1328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accent_amber">Bursztyn</string>
+    <string name="accent_coral">Koral</string>
+    <string name="accent_graphite">Grafit</string>
+    <string name="accent_ocean">Ocean</string>
+    <string name="accent_pine">Sosna</string>
+    <string name="accent_plum">Śliwka</string>
+    <string name="achievements">Osiągnięcia</string>
+    <string name="action_done">Gotowe</string>
+    <string name="action_snooze_10">Za 10 min</string>
+    <string name="action_snooze_60">Za 1 godzinę</string>
+    <string name="activity">Aktywność, ostatnie 6 miesięcy</string>
+    <string name="add">Dodaj</string>
+    <string name="add_notes">Dodaj notatkę</string>
+    <string name="add_section">Dodaj sekcję</string>
+    <string name="add_subtask">Dodaj podzadanie</string>
+    <string name="add_task">Dodaj zadanie</string>
+    <string name="all">Wszystkie</string>
+    <string name="all_badges">Zobacz wszystkie</string>
+    <string name="all_day_time">Przypominaj o zadaniach bez godziny o</string>
+    <string name="all_done">Wszystko zrobione</string>
+    <string name="all_tasks">Wszystkie zadania</string>
+    <string name="ambience">Dźwięk do skupienia</string>
+    <string name="ambience_fire">Kominek</string>
+    <string name="ambience_forest">Las</string>
+    <string name="ambience_none">Cisza</string>
+    <string name="ambience_rain">Deszcz</string>
+    <string name="ambience_snore">Śpiący Drzemek</string>
+    <string name="ambience_waves">Fale</string>
+    <string name="any_date">Dowolna data</string>
+    <string name="appearance">Wygląd</string>
+    <string name="apply">Zastosuj</string>
+    <string name="auto_backup">Automatyczna kopia</string>
+    <string name="auto_backup_every">Jak często</string>
+    <string name="auto_backup_failed">Nie można otworzyć folderu. Wybierz go ponownie w ustawieniach.</string>
+    <string name="auto_backup_failed_title">Automatyczna kopia się nie udała</string>
+    <string name="auto_backup_folder">Folder</string>
+    <string name="auto_backup_last">Ostatnia kopia: %1$s</string>
+    <string name="auto_backup_started">Automatyczna kopia jest włączona. Pierwsza już zapisana.</string>
+    <string name="auto_backup_text">Zapisuje kopię w wybranym folderze, bez ponownego pytania</string>
+    <string name="auto_start_next">Zaczynaj kolejny etap automatycznie</string>
+    <string name="back">Wstecz</string>
+    <string name="backup_failed">Nie udało się zapisać pliku</string>
+    <string name="backup_saved">Plik zapisany</string>
+    <string name="badge_busy_day">Nadgodziny</string>
+    <string name="badge_busy_day_goal">Ukończ 10 zadań jednego dnia</string>
+    <string name="badge_busy_day_remark">Dziesięć w jeden dzień. Niech ktoś to powstrzyma. Nie ja, leżę.</string>
+    <string name="badge_decor_5">Projekt wnętrza</string>
+    <string name="badge_decor_5_goal">Zdobądź 5 rzeczy do domu Drzemka</string>
+    <string name="badge_decor_5_remark">Pełne wyposażenie. Teraz już nigdy nie wyjdę.</string>
+    <string name="badge_early_5">Przed kogutem</string>
+    <string name="badge_early_5_goal">Ukończ 5 zadań przed 8 rano</string>
+    <string name="badge_early_5_remark">O tej porze przewracam się na drugi bok.</string>
+    <string name="badge_favor_days_7">Prawa ręka</string>
+    <string name="badge_favor_days_7_goal">Spełnij wszystkie trzy przysługi w 7 dni</string>
+    <string name="badge_favor_days_7_remark">Kto by pracował, gdyby nie ty? Ja nie.</string>
+    <string name="badge_favors_10">Nie umie odmawiać</string>
+    <string name="badge_favors_10_goal">Wyświadcz Drzemkowi 10 przysług</string>
+    <string name="badge_favors_10_remark">Dziesięć przysług. Już myślę o jedenastej.</string>
+    <string name="badge_first_task">Pierwsze drgnięcie</string>
+    <string name="badge_first_task_goal">Ukończ swoje pierwsze zadanie</string>
+    <string name="badge_first_task_remark">Coś jest zrobione! Zmęczyło mnie samo patrzenie.</string>
+    <string name="badge_focus_1">Bez mrugnięcia</string>
+    <string name="badge_focus_10_hours">Dziesięć godzin wpatrywania</string>
+    <string name="badge_focus_10_hours_goal">Skup się łącznie przez 10 godzin</string>
+    <string name="badge_focus_10_hours_remark">Dziesięć godzin! To jedna moja drzemka.</string>
+    <string name="badge_focus_1_goal">Użyj raz minutnika skupienia</string>
+    <string name="badge_focus_1_remark">Ty masz za sobą rundę skupienia. Ja rundę chrapania.</string>
+    <string name="badge_goal_days_10">Polowanie na cele</string>
+    <string name="badge_goal_days_10_goal">Osiągnij dzienny cel 10 razy</string>
+    <string name="badge_goal_days_10_remark">Dziesięć razy u celu. Ja nadal jestem w drodze.</string>
+    <string name="badge_great">Świetnie</string>
+    <string name="badge_habit_30">Druga natura</string>
+    <string name="badge_habit_30_goal">Wykonaj nawyk 30 razy z rzędu</string>
+    <string name="badge_habit_30_remark">Trzydzieści z rzędu! Ja jestem tak wytrwały tylko we śnie.</string>
+    <string name="badge_habit_7">Zapuszczanie korzeni</string>
+    <string name="badge_habit_7_goal">Wykonaj nawyk 7 razy z rzędu</string>
+    <string name="badge_habit_7_remark">Ani jednej przerwy. Drzewa zazdroszczą.</string>
+    <string name="badge_late_5">Sowia zmiana</string>
+    <string name="badge_late_5_goal">Ukończ 5 zadań po 23:00</string>
+    <string name="badge_late_5_remark">Ty w nocy pracujesz. Ja w nocy śpię. W dzień też.</string>
+    <string name="badge_meals_10">Pełne wyżywienie</string>
+    <string name="badge_meals_10_goal">Nakarm Drzemka 10 razy</string>
+    <string name="badge_meals_10_remark">Dziesięć listków. Będę trawił do wiosny.</string>
+    <string name="badge_outfits_5">Doradztwo stylu</string>
+    <string name="badge_outfits_5_goal">Kup Drzemkowi 5 rzeczy do noszenia</string>
+    <string name="badge_outfits_5_remark">Nigdy nie wyglądałem tak dobrze, nic nie robiąc.</string>
+    <string name="badge_overdue_10">Lepiej późno niż wcale</string>
+    <string name="badge_overdue_10_goal">Ukończ 10 zaległych zadań</string>
+    <string name="badge_overdue_10_remark">Późno, ale zrobione. Oto cała moja filozofia.</string>
+    <string name="badge_plans_5">Zaplanowane lenistwo</string>
+    <string name="badge_plans_5_goal">Zaplanuj dzień 5 razy</string>
+    <string name="badge_plans_5_remark">Pięć planów. Nie ma mnie w żadnym. Idealnie.</string>
+    <string name="badge_pokes_20">Zawodowe szturchanie</string>
+    <string name="badge_pokes_20_goal">Szturchnij Drzemka 20 razy</string>
+    <string name="badge_pokes_20_remark">Dwadzieścia szturchnięć, a ja dalej leżę. Niech będzie remis.</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="badge_rest_1">Oficjalne lenistwo</string>
+    <string name="badge_rest_1_goal">Wykorzystaj przepustkę na dzień wolny</string>
+    <string name="badge_rest_1_remark">Witamy w klubie. Poduszki są po lewej.</string>
+    <string name="badge_stops_5">Przyjaźń listowna</string>
+    <string name="badge_stops_5_goal">Skupiaj się, aż Drzemek dotrze do latarni</string>
+    <string name="badge_stops_5_remark">Ręka mnie boli od tego pisania.</string>
+    <string name="badge_stops_all">Na koniec świata</string>
+    <string name="badge_stops_all_goal">Zabierz Drzemka na daleką wyspę</string>
+    <string name="badge_stops_all_remark">48 kilometrów. Tylko nie mów innym leniwcom.</string>
+    <string name="badge_streak_3">Trzy dni na nogach</string>
+    <string name="badge_streak_30">Co to jest odpoczynek?</string>
+    <string name="badge_streak_30_goal">Kończ zadanie 30 dni z rzędu</string>
+    <string name="badge_streak_30_remark">Miesiąc bez przerwy. Mnie lekarz tego zabronił.</string>
+    <string name="badge_streak_3_goal">Kończ zadanie 3 dni z rzędu</string>
+    <string name="badge_streak_3_remark">Trzy dni bez przerwy? Ja budzę się co trzeci dzień.</string>
+    <string name="badge_streak_7">Pełny tydzień</string>
+    <string name="badge_streak_7_goal">Kończ zadanie 7 dni z rzędu</string>
+    <string name="badge_streak_7_remark">Siedem dni! Nawet w niedzielę? Nawet w niedzielę.</string>
+    <string name="badge_tasks_10">Nowa gałązka</string>
+    <string name="badge_tasks_100">Klub stu</string>
+    <string name="badge_tasks_100_goal">Ukończ 100 zadań</string>
+    <string name="badge_tasks_100_remark">Sto! Moje ręce nie nadążają z brawami.</string>
+    <string name="badge_tasks_10_goal">Ukończ 10 zadań</string>
+    <string name="badge_tasks_10_remark">Dziesięć zadań. To mój plan na dziesięć lat.</string>
+    <string name="badge_tasks_50">Czy to pot?</string>
+    <string name="badge_tasks_500">Zdrada lenistwa</string>
+    <string name="badge_tasks_500_goal">Ukończ 500 zadań</string>
+    <string name="badge_tasks_500_remark">Pięćset. Nie jesteśmy już tym samym gatunkiem.</string>
+    <string name="badge_tasks_50_goal">Ukończ 50 zadań</string>
+    <string name="badge_tasks_50_remark">Pięćdziesiąt. Ja zasnąłem, licząc do trzydziestu.</string>
+    <string name="badge_unlocked">Nowe osiągnięcie!</string>
+    <string name="badges_all">Wszystkie! Nic już nie zostało. Chodź, połóż się.</string>
+    <string name="badges_count">%1$d z %2$d</string>
+    <string name="badges_many">Ponad połowa. Na pewno dobrze się czujesz?</string>
+    <string name="badges_none">Jeszcze żadnej. Bez pośpiechu, mnie też się nie spieszy.</string>
+    <string name="badges_some">Nieźle. Zmęczyło mnie samo liczenie.</string>
+    <string name="best_day">Twój najlepszy dzień</string>
+    <string name="best_streak">Najdłuższa seria</string>
+    <string name="best_time">Twoja najlepsza pora</string>
+    <string name="board_hint">Każda sekcja staje się kolumną. Te są dobre na początek:</string>
+    <string name="break_over_text">Zaczynamy kolejną rundę?</string>
+    <string name="break_over_title">Koniec przerwy</string>
+    <string name="buy">Kup</string>
+    <string name="by_list">Ukończone według list, ostatnie 30 dni</string>
+    <string name="calendar">Kalendarz</string>
+    <string name="calendars_count">%1$d z %2$d</string>
+    <string name="calendars_shown">Widoczne kalendarze</string>
+    <string name="cancel">Anuluj</string>
+    <string name="card_address">Biurko, wciąż w tym samym miejscu</string>
+    <string name="card_balloons">Chciałem się zdrzemnąć na czymś miękkim. Odleciało. Podobno widok jest piękny. Miałem zamknięte oczy.</string>
+    <string name="card_bridge">Połowa mostu. Ślimak mrugnął na mnie światłami. Ta dzisiejsza młodzież.</string>
+    <string name="card_bus">Przyjechał autobus. Podniosłem rękę. Zanim była w górze, autobus poszedł na emeryturę.</string>
+    <string name="card_camp">Próbowałem liczyć gwiazdy. Przy trzeciej zasnąłem. Najlepsza noc w moim życiu.</string>
+    <string name="card_coast">Morze! Cały dzień tam i z powrotem. Kto ma tyle energii?</string>
+    <string name="card_gate">Wyszedłem z domu! Stąd widzę jeszcze swoje łóżko. Co za dzień. Biorę teraz tydzień wolnego.</string>
+    <string name="card_hint">Dotknij kartki, żeby ją odwrócić</string>
+    <string name="card_island">Jestem na miejscu. 48 kilometrów, a każdy metr to twoja praca. Ja tylko leżałem.</string>
+    <string name="card_mountain">Zdobyłem szczyt! No, jeden ze szczytów. Pozostałe wyglądały na męczące.</string>
+    <string name="card_park">Ta ławka i ja rozumiemy się bez słów. Żadne z nas nie ruszyło się od wtorku.</string>
+    <string name="card_pond">Wyprzedziły mnie cztery kaczki. Najmniejsza powiedziała „przepraszam”. Nie jest mi przykro.</string>
+    <string name="card_read">Przeczytaj</string>
+    <string name="card_signature">Drzemek</string>
+    <string name="card_stamp">POCZTA POWOLNA</string>
+    <string name="card_to">Do: najbardziej zajętej osoby, jaką znam</string>
+    <string name="card_turn">Odwróć</string>
+    <string name="card_unread">Masz pocztę</string>
+    <string name="channel_digest">Poranne podsumowanie</string>
+    <string name="channel_focus_done">Koniec minutnika skupienia</string>
+    <string name="channel_focus_running">Minutnik skupienia działa</string>
+    <string name="channel_habits">Przypomnienia o nawykach</string>
+    <string name="channel_tasks">Przypomnienia o zadaniach</string>
+    <string name="chatter_never">Niech śpi</string>
+    <string name="chatter_often">Buzia mu się nie zamyka</string>
+    <string name="chatter_sometimes">Od czasu do czasu</string>
+    <string name="clear">Wyczyść</string>
+    <string name="close">Zamknij</string>
+    <string name="collapse">Zwiń</string>
+    <string name="color_number">Kolor %1$d</string>
+    <string name="complete">Ukończ</string>
+    <string name="complete_task">Ukończ „%1$s”</string>
+    <string name="completed">Ukończone</string>
+    <string name="completed_empty_text">Tu trafiają ukończone zadania.</string>
+    <string name="completed_empty_title">Nic jeszcze nie ukończono</string>
+    <string name="completed_tasks">Ukończone zadania</string>
+    <string name="contains_text">Zawiera tekst</string>
+    <string name="create_backup">Utwórz kopię zapasową</string>
+    <string name="created_on">Utworzono: %1$s</string>
+    <string name="current_streak">Obecna seria</string>
+    <string name="daily">Codziennie</string>
+    <string name="daily_digest">Poranne podsumowanie</string>
+    <string name="daily_digest_text">Jedno powiadomienie o tym, co czeka danego dnia</string>
+    <string name="daily_goal">Dzienny cel (zadania)</string>
+    <string name="data">Twoje dane</string>
+    <string name="data_text">Wszystko jest zapisane tylko na tym urządzeniu. Utwórz kopię zapasową, żeby przenieść się na inny telefon.</string>
+    <string name="date">Data</string>
+    <string name="day_empty_text">Dotknij +, żeby dodać zadanie na ten dzień.</string>
+    <string name="day_empty_title">Nic w planach</string>
+    <string name="day_streak">Dni z rzędu</string>
+    <string name="decor_balloon">Balon</string>
+    <string name="decor_balloon_remark">Do machania ludziom w drodze do pracy.</string>
+    <string name="decor_bunting">Girlanda z chorągiewek</string>
+    <string name="decor_bunting_remark">Nikt nie zapytał, co świętujemy. I dobrze.</string>
+    <string name="decor_clock">Zepsuty zegar</string>
+    <string name="decor_clock_remark">Dwa razy dziennie ma rację. Tyle pracy wystarczy.</string>
+    <string name="decor_cushion">Poduszka</string>
+    <string name="decor_cushion_remark">Fundament mojej kariery.</string>
+    <string name="decor_kite">Latawiec</string>
+    <string name="decor_kite_remark">Wiatr pracuje, a chwalą mnie.</string>
+    <string name="decor_lantern">Lampion</string>
+    <string name="decor_lantern_remark">Gdyby ktoś chciał pracować w nocy. Nie ja.</string>
+    <string name="decor_lights">Światełka</string>
+    <string name="decor_lights_remark">Wieszałem je trzy tygodnie. Nie ma za co.</string>
+    <string name="decor_mug">Kubek</string>
+    <string name="decor_mug_remark">To kawa. Na mnie nie działa.</string>
+    <string name="decor_plant">Roślina w doniczce</string>
+    <string name="decor_plant_remark">Rośnie szybciej niż ja. Nie ścigam się.</string>
+    <string name="decor_radio">Radio</string>
+    <string name="decor_radio_remark">Odbiera jedną stację: deszcz.</string>
+    <string name="decor_shown">Na widoku</string>
+    <string name="decor_snail">Ślimak</string>
+    <string name="decor_snail_remark">Mój asystent. Trochę w gorącej wodzie kąpany, ale jakoś sobie radzimy.</string>
+    <string name="decor_statue">Mój pomnik</string>
+    <string name="decor_statue_remark">Uchwycili mój najlepszy ruch: żaden.</string>
+    <string name="decor_stored">Na strychu</string>
+    <string name="decrease">Zmniejsz</string>
+    <string name="default_reminder">Przypomnienie dla zadań z godziną</string>
+    <string name="delete">Usuń</string>
+    <string name="delete_forever">Usuń na zawsze</string>
+    <string name="delete_habit_text">Historia też zostanie usunięta. Tego nie da się cofnąć.</string>
+    <string name="delete_habit_title">Usunąć „%1$s”?</string>
+    <string name="delete_list_empty_text">Ukończone zadania z tej listy trafią do skrzynki.</string>
+    <string name="delete_list_title">Usunąć „%1$s”?</string>
+    <string name="delete_section_text">Zadania zostaną na liście.</string>
+    <string name="delete_tag_text">Tag zniknie ze wszystkich zadań. Zadania zostaną.</string>
+    <string name="delete_tag_title">Usunąć „%1$s”?</string>
+    <string name="delete_tasks_too">Usuń też zadania</string>
+    <string name="digest_time">Godzina podsumowania</string>
+    <string name="digest_title">Twój dzień</string>
+    <string name="distance_from_home">%1$s od domu</string>
+    <string name="distance_km">%1$s km</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="done_of_total">Zrobione: %1$d z %2$d</string>
+    <string name="duplicate">Duplikuj</string>
+    <string name="duration">Czas trwania</string>
+    <string name="duration_hours">%1$d godz.</string>
+    <string name="duration_hours_minutes">%1$d godz. %2$d min</string>
+    <string name="duration_less">Krócej</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_more">Dłużej</string>
+    <string name="dynamic_color">Kolory tapety</string>
+    <string name="dynamic_color_text">Material You</string>
+    <string name="edit">Edytuj</string>
+    <string name="edit_filter">Edytuj filtr</string>
+    <string name="edit_habit">Edytuj nawyk</string>
+    <string name="edit_list">Edytuj listę</string>
+    <string name="edit_tag">Edytuj tag</string>
+    <string name="empty_trash">Opróżnij</string>
+    <string name="event">Wydarzenie z kalendarza</string>
+    <string name="event_all_day">Cały dzień</string>
+    <string name="event_untitled">Wydarzenie bez nazwy</string>
+    <string name="events_connect">Pokaż mój kalendarz</string>
+    <string name="events_denied">Bez dostępu do kalendarza nie ma czego pokazać. Możesz na niego zezwolić w ustawieniach systemu.</string>
+    <string name="events_offer">Mogą się tu pojawiać także wydarzenia z kalendarza telefonu.</string>
+    <string name="events_offer_mascot">Mogę tu też pokazać kalendarz z telefonu. Ale sam nigdzie nie pójdę.</string>
+    <string name="expand">Rozwiń</string>
+    <string name="export_csv">Eksportuj zadania do CSV</string>
+    <string name="favor_before_noon">Ukończ zadanie przed południem</string>
+    <string name="favor_before_noon_remark">Będę wtedy spał. Reprezentuj mnie.</string>
+    <string name="favor_feed">Daj Drzemkowi listek</string>
+    <string name="favor_feed_remark">Zdecydowanie najważniejszy punkt.</string>
+    <string name="favor_finish_3">Ukończ trzy zadania</string>
+    <string name="favor_finish_3_remark">Poprosiłbym o cztery, ale to niegrzeczne.</string>
+    <string name="favor_focus">Skup się przez 25 minut</string>
+    <string name="favor_focus_remark">Będę cię wspierał z zamkniętymi oczami.</string>
+    <string name="favor_habit">Wykonaj jeden nawyk</string>
+    <string name="favor_habit_remark">Mój jedyny nawyk to spanie. Już wykonany.</string>
+    <string name="favor_important">Ukończ coś ważnego</string>
+    <string name="favor_important_remark">Tobie to, co ważne. Mnie nic.</string>
+    <string name="favor_late">Ukończ zaległe zadanie</string>
+    <string name="favor_late_remark">Późno to moja ulubiona pora dnia.</string>
+    <string name="favor_none">Dziś bez przysług. Proszenie to też praca.</string>
+    <string name="favor_plan">Zaplanuj dzień</string>
+    <string name="favor_plan_remark">Tylko niech mnie w nim nie będzie.</string>
+    <string name="favors">Przysługi dla Drzemka</string>
+    <string name="feed">Nakarm</string>
+    <string name="filters">Filtry</string>
+    <string name="filters_hint">Zapisz wyszukiwanie, którego często używasz, na przykład „wysoki priorytet w tym tygodniu”.</string>
+    <string name="fix">Napraw</string>
+    <string name="flow">Według godzin</string>
+    <string name="flow_earlier">15 minut wcześniej</string>
+    <string name="flow_fit">Znajdź czas</string>
+    <string name="flow_fit_mascot">Niech Drzemek to zrobi</string>
+    <string name="flow_full">Tego dnia nie ma już miejsca</string>
+    <string name="flow_later">15 minut później</string>
+    <string name="flow_list">Lista</string>
+    <string name="flow_load">zaplanowane %1$s · wolne %2$s</string>
+    <string name="focus">Skupienie</string>
+    <string name="focus_choose_task">Wybierz zadanie</string>
+    <string name="focus_length">Skupienie (min)</string>
+    <string name="focus_no_task">Bez zadania</string>
+    <string name="focus_over_text">Czas na przerwę.</string>
+    <string name="focus_over_title">Koniec rundy skupienia</string>
+    <string name="focus_pause">Pauza</string>
+    <string name="focus_reset">Wyzeruj</string>
+    <string name="focus_skip">Pomiń</string>
+    <string name="focus_start">Start</string>
+    <string name="focus_this_week">Skupienie, 7 dni</string>
+    <string name="focus_time">Czas skupienia</string>
+    <string name="focused_today">Skupienie dzisiaj</string>
+    <string name="furniture">Wyposażenie</string>
+    <string name="habit_days">W te dni</string>
+    <string name="habit_name">Nawyk</string>
+    <string name="habit_notification">Pora na dzisiejszy krok.</string>
+    <string name="habit_target">Razy dziennie</string>
+    <string name="habits">Nawyki</string>
+    <string name="habits_empty_text">Zapisuj to, co chcesz robić regularnie, i patrz, jak rośnie seria.</string>
+    <string name="habits_empty_title">Zacznij od małych kroków</string>
+    <string name="has_notes">Z notatką</string>
+    <string name="has_reminder">Z przypomnieniem</string>
+    <string name="heatmap_description">Wykonane dni w ostatnich 15 tygodniach: %1$d</string>
+    <string name="ignore_token">Zostaw jako tekst</string>
+    <string name="inbox">Skrzynka</string>
+    <string name="increase">Zwiększ</string>
+    <string name="journey">Podróż Drzemka</string>
+    <string name="journey_done">Dotarł i nie zamierza wracać.</string>
+    <string name="journey_home">Dom</string>
+    <string name="journey_next">%1$s: jeszcze %2$s</string>
+    <string name="journey_none">Idzie, kiedy się skupiasz. Na razie spakował plecak.</string>
+    <string name="journey_text">Tyle przeszedł podczas twojego skupienia. Cztery metry na minutę: prędkość maksymalna.</string>
+    <string name="language">Język</string>
+    <string name="last_30_days">Ostatnie 30 dni</string>
+    <string name="later">Później</string>
+    <string name="leaves_badge">Każda odznaka</string>
+    <string name="leaves_favor">Każda przysługa</string>
+    <string name="leaves_focus">Każde %1$d minut skupienia</string>
+    <string name="leaves_habit">Nawyk wykonany danego dnia</string>
+    <string name="leaves_task">Każde ukończone zadanie</string>
+    <string name="leaves_title">Skąd się biorą listki?</string>
+    <string name="leaves_won">+ %1$s</string>
+    <string name="less">Mniej</string>
+    <string name="list">Lista</string>
+    <string name="list_empty_text">Dotknij +, żeby dodać pierwsze zadanie.</string>
+    <string name="list_empty_title">Brak otwartych zadań</string>
+    <string name="lists">Listy</string>
+    <string name="lists_hint">Grupuj zadania według projektów lub dziedzin, na przykład praca albo dom.</string>
+    <string name="long_break_length">Długa przerwa (min)</string>
+    <string name="mascot_add_widget">Dodaj widżet</string>
+    <string name="mascot_and_sounds">Maskotka i dźwięki</string>
+    <string name="mascot_chatter">Jak często się odzywa</string>
+    <string name="mascot_deal">Umowa stoi</string>
+    <string name="mascot_intro_1">Cześć, jestem Drzemek, twój trener produktywności. Tak, leniwiec. Nikt inny się nie zgłosił.</string>
+    <string name="mascot_intro_2">Pracą dzielimy się tak: ty robisz zadania, ja drzemki. Jeśli gadam za dużo, możesz mnie uciszyć w ustawieniach.</string>
+    <string name="mascot_name">Drzemek</string>
+    <string name="mascot_nice_to_meet_you">Miło cię poznać</string>
+    <string name="mascot_poke">Szturchnij</string>
+    <string name="mascot_promoted">Praca była twoja, awans jest mój. Od teraz to „%1$s”. Gratuluję sobie.</string>
+    <string name="mascot_quote">„%1$s”</string>
+    <string name="mascot_text">Najmniej produktywny trener produktywności na świecie</string>
+    <string name="mascot_to_home">Umieść Drzemka na ekranie głównym</string>
+    <string name="mascot_to_home_text">Koniec czekania, aż aplikacja się otworzy.</string>
+    <string name="mascot_try">Wypróbuj</string>
+    <string name="mascot_visit">Zerknij</string>
+    <string name="mascot_widget_description">Drzemek ma twój dzień na oku. Drugie oko jest zamknięte.</string>
+    <string name="mascot_widget_preview">Ty robisz pierwszy krok, ja biję brawo.</string>
+    <string name="matrix">Macierz</string>
+    <string name="matrix_empty">Pusto</string>
+    <string name="matrix_hint">Ważne: średni lub wysoki priorytet. Pilne: termin w ciągu dwóch dni.</string>
+    <string name="message_completed">Zadanie ukończone</string>
+    <string name="message_duration">Zmieniono czas trwania</string>
+    <string name="monthly">Co miesiąc</string>
+    <string name="more">Więcej opcji</string>
+    <string name="more_activity">Więcej</string>
+    <string name="move_down">W dół</string>
+    <string name="move_left">W lewo</string>
+    <string name="move_right">W prawo</string>
+    <string name="move_to_inbox">Przenieś do skrzynki</string>
+    <string name="move_to_list">Przenieś na listę</string>
+    <string name="move_to_section">Przenieś do: %1$s</string>
+    <string name="move_to_today">Przenieś na dziś</string>
+    <string name="move_up">W górę</string>
+    <string name="my_lists">Moje listy</string>
+    <string name="name">Nazwa</string>
+    <string name="name_taken">Ta nazwa jest już zajęta</string>
+    <string name="new_filter">Nowy filtr</string>
+    <string name="new_habit">Nowy nawyk</string>
+    <string name="new_list">Nowa lista</string>
+    <string name="new_list_named">Nowa lista: %1$s</string>
+    <string name="new_tag">Nowy tag</string>
+    <string name="next">Dalej</string>
+    <string name="next_month_range">Najbliższe 30 dni</string>
+    <string name="next_seven_days">Najbliższe 7 dni</string>
+    <string name="next_week">Za tydzień</string>
+    <string name="no_date">Bez daty</string>
+    <string name="no_section">Bez sekcji</string>
+    <string name="no_thanks">Nie, dziękuję</string>
+    <string name="none">Brak</string>
+    <string name="notifications_off">Powiadomienia są wyłączone, więc przypomnienia się nie pojawią.</string>
+    <string name="ok">OK</string>
+    <string name="outfit_beanie">Czapka</string>
+    <string name="outfit_beanie_remark">Szlafmyca, którą można nosić w biurze.</string>
+    <string name="outfit_bow_tie">Mucha</string>
+    <string name="outfit_bow_tie_remark">Elegancko na wielkie wydarzenie: kolacja, potem sen.</string>
+    <string name="outfit_cap">Czapka z daszkiem</string>
+    <string name="outfit_cap_remark">Chroni oczy przed słońcem, kiedy są zamknięte.</string>
+    <string name="outfit_crown">Korona</string>
+    <string name="outfit_crown_remark">Ciąży ta korona… więc położę głowę na poduszce.</string>
+    <string name="outfit_flower">Kwiatek</string>
+    <string name="outfit_flower_remark">Nie zerwałem go. Siedziałem w miejscu i sam wyrósł.</string>
+    <string name="outfit_glasses">Okulary</string>
+    <string name="outfit_glasses_remark">Teraz widzę twoją listę zadań. Wcześniej było lepiej.</string>
+    <string name="outfit_headband">Opaska</string>
+    <string name="outfit_headband_remark">Do sportu. Nigdy żadnego nie widziałem.</string>
+    <string name="outfit_headphones">Słuchawki</string>
+    <string name="outfit_headphones_remark">Nic w nich nie gra. Po prostu nikt mnie o nic nie pyta.</string>
+    <string name="outfit_heart_glasses">Okulary serduszka</string>
+    <string name="outfit_heart_glasses_remark">Patrzę przez nie na swoją poduszkę.</string>
+    <string name="outfit_medal">Medal</string>
+    <string name="outfit_medal_remark">Pierwsze miejsce w spaniu. Pozostali nie obudzili się na ceremonię.</string>
+    <string name="outfit_monocle">Monokl</string>
+    <string name="outfit_monocle_remark">Połowa szkła, połowa wysiłku.</string>
+    <string name="outfit_owned">W szafie</string>
+    <string name="outfit_scarf">Szalik</string>
+    <string name="outfit_scarf_remark">W zasadzie to koc, który można nosić na dworze.</string>
+    <string name="outfit_top_hat">Cylinder</string>
+    <string name="outfit_top_hat_remark">Nic nie robię, ale teraz z klasą.</string>
+    <string name="outfit_whistle">Gwizdek</string>
+    <string name="outfit_whistle_remark">Trener musi go mieć. Tylko dmuchanie jest wykańczające.</string>
+    <string name="outfit_worn">Ma na sobie</string>
+    <string name="overdue">Zaległe</string>
+    <string name="part_afternoon">Popołudnie</string>
+    <string name="part_evening">Wieczór</string>
+    <string name="part_morning">Rano</string>
+    <string name="part_night">Noc</string>
+    <string name="percent">%1$d%%</string>
+    <string name="phase_focus">Skupienie</string>
+    <string name="phase_long_break">Długa przerwa</string>
+    <string name="phase_short_break">Krótka przerwa</string>
+    <string name="phone_calendar">Kalendarz telefonu</string>
+    <string name="phone_calendar_text">Pokazuje wydarzenia obok zadań. Są tylko odczytywane, nigdy zmieniane.</string>
+    <string name="pin">Przypnij</string>
+    <string name="pinned">Przypięte</string>
+    <string name="plan_already_done">Już zrobione</string>
+    <string name="plan_day">Zaplanuj dzień</string>
+    <string name="plan_done_none">Brak zadań na dziś</string>
+    <string name="plan_done_title">Twój dzień jest zaplanowany</string>
+    <string name="plan_empty_text">Żadne zadanie nie zalega ani nie czeka na termin.</string>
+    <string name="plan_empty_title">Nie ma czego porządkować</string>
+    <string name="plan_next_turn">Następnym razem: %1$s</string>
+    <string name="plan_other_day">Inny dzień</string>
+    <string name="plan_someday">Kiedyś</string>
+    <string name="plan_start_day">Zaczynamy</string>
+    <string name="plan_to_flow">Wyznacz godziny</string>
+    <string name="previous">Wstecz</string>
+    <string name="priority">Priorytet</string>
+    <string name="priority_high">Wysoki priorytet</string>
+    <string name="priority_low">Niski priorytet</string>
+    <string name="priority_medium">Średni priorytet</string>
+    <string name="priority_none">Bez priorytetu</string>
+    <string name="put_back">Odłóż na miejsce</string>
+    <string name="quadrant_delegate">Pozbądź się</string>
+    <string name="quadrant_delegate_text">Pilne, nieważne</string>
+    <string name="quadrant_do">Zrób teraz</string>
+    <string name="quadrant_do_text">Pilne i ważne</string>
+    <string name="quadrant_drop">Przemyśl to</string>
+    <string name="quadrant_drop_text">Ani jedno, ani drugie</string>
+    <string name="quadrant_schedule">Zaplanuj</string>
+    <string name="quadrant_schedule_text">Ważne, niepilne</string>
+    <string name="quick_add_hint">Czynsz jutro 9:00 #dom !1</string>
+    <string name="rank_branch">Kierownik gałęzi</string>
+    <string name="rank_breaks">Szef przerw</string>
+    <string name="rank_chief">Naczelny śpioch</string>
+    <string name="rank_consultant">Konsultant do spraw drzemek</string>
+    <string name="rank_delays">Dyrektor opóźnień</string>
+    <string name="rank_label">Stanowisko Drzemka</string>
+    <string name="rank_napper">Starszy śpioch</string>
+    <string name="rank_top">Sam szczyt. Cała wspinaczka to twoja zasługa.</string>
+    <string name="rank_trainee">Stażysta na leżaku</string>
+    <string name="rank_vice">Wiceprezes niczego</string>
+    <string name="reminder">Przypomnienie</string>
+    <string name="reminder_on_time">O czasie</string>
+    <string name="reminders">Przypomnienia</string>
+    <string name="reminders_may_be_late">Przypomnienia mogą się spóźniać. Zezwól na dokładne alarmy, żeby przychodziły na czas.</string>
+    <string name="rename">Zmień nazwę</string>
+    <string name="reorder">Przeciągnij, żeby zmienić kolejność</string>
+    <string name="repeat">Powtarzanie</string>
+    <string name="repeat_after_count">Po określonej liczbie razy</string>
+    <string name="repeat_count">Razy</string>
+    <string name="repeat_daily">Codziennie</string>
+    <string name="repeat_ends">Koniec</string>
+    <string name="repeat_from_completion">Licz od dnia ukończenia</string>
+    <string name="repeat_interval">Co</string>
+    <string name="repeat_monthly">Co miesiąc</string>
+    <string name="repeat_never">Nigdy</string>
+    <string name="repeat_on_date">W konkretnym dniu</string>
+    <string name="repeat_on_days">Co tydzień: %1$s</string>
+    <string name="repeat_once">raz</string>
+    <string name="repeat_until">do %1$s</string>
+    <string name="repeat_weekly">Co tydzień</string>
+    <string name="repeat_workdays">W dni robocze</string>
+    <string name="repeat_yearly">Co rok</string>
+    <string name="repeats">Powtarza się</string>
+    <string name="reschedule">Zmień termin</string>
+    <string name="rest_buy">Weź</string>
+    <string name="rest_cancel">Odwołaj wolne</string>
+    <string name="rest_last">Ostatnie wolne: %1$s</string>
+    <string name="rest_none">Brak przepustek</string>
+    <string name="rest_text">Dzień bez niczego nie przerwie serii. Papiery podpiszę.</string>
+    <string name="rest_title">Przepustka na dzień wolny</string>
+    <string name="rest_today">Weź dziś wolne</string>
+    <string name="rest_today_on">Masz dziś wolne. Nigdy nie byłem tak dumny.</string>
+    <string name="restore">Przywróć</string>
+    <string name="restore_backup">Przywróć kopię zapasową</string>
+    <string name="restore_confirm">Zastąp</string>
+    <string name="restore_done">Kopia przywrócona</string>
+    <string name="restore_failed">Nie udało się przywrócić kopii. Obecne dane się nie zmieniły.</string>
+    <string name="restore_unreadable">Ten plik nie jest kopią TodoApp</string>
+    <string name="room">Dom Drzemka</string>
+    <string name="rounds">Rundy przed długą przerwą</string>
+    <string name="rounds_today">Rundy dzisiaj</string>
+    <string name="save">Zapisz</string>
+    <string name="save_as_filter">Zapisz jako filtr</string>
+    <string name="save_as_template">Zapisz jako szablon</string>
+    <string name="search">Szukaj</string>
+    <string name="search_empty_text">Spróbuj mniej słów albo usuń filtr.</string>
+    <string name="search_empty_title">Brak wyników</string>
+    <string name="search_hint">Szukaj zadań</string>
+    <string name="search_start_text">Przeszukiwane są tytuły, notatki, podzadania, tagi i listy.</string>
+    <string name="search_start_title">Znajdź wszystko</string>
+    <string name="section">Sekcja</string>
+    <string name="settings">Ustawienia</string>
+    <string name="share">Udostępnij</string>
+    <string name="short_break_length">Krótka przerwa (min)</string>
+    <string name="shortcut_focus">Zacznij skupienie</string>
+    <string name="show_board">Pokaż jako tablicę</string>
+    <string name="show_completed_today">Pokazuj ukończone zadania w Dziś</string>
+    <string name="show_list">Pokaż jako listę</string>
+    <string name="show_month">Pokaż miesiąc</string>
+    <string name="show_week">Pokaż tydzień</string>
+    <string name="sort">Sortuj</string>
+    <string name="sort_created">Najnowsze na górze</string>
+    <string name="sort_due">Data</string>
+    <string name="sort_manual">Moja kolejność</string>
+    <string name="sort_priority">Priorytet</string>
+    <string name="sort_title">Nazwa</string>
+    <string name="sounds">Dźwięki</string>
+    <string name="sounds_text">Wyłączone, gdy telefon jest wyciszony</string>
+    <string name="start_focus">Uruchom minutnik skupienia</string>
+    <string name="stats">Statystyki</string>
+    <string name="stats_report">Raport tygodnia</string>
+    <string name="stop_balloons">Dolina balonów</string>
+    <string name="stop_bridge">Most</string>
+    <string name="stop_bus">Przystanek autobusowy</string>
+    <string name="stop_camp">Pod gwiazdami</string>
+    <string name="stop_coast">Latarnia morska</string>
+    <string name="stop_gate">Furtka ogrodu</string>
+    <string name="stop_island">Daleka wyspa</string>
+    <string name="stop_mountain">Szczyt</string>
+    <string name="stop_park">Ławka w parku</string>
+    <string name="stop_pond">Staw z kaczkami</string>
+    <string name="story">Historia tygodnia</string>
+    <string name="story_best_day">Twój najlepszy dzień</string>
+    <string name="story_intro">Spójrzmy na twój miniony tydzień.</string>
+    <string name="story_intro_now">Zobaczmy, jak idzie twój tydzień.</string>
+    <string name="story_next">Następna strona</string>
+    <string name="story_open">Opowiadaj</string>
+    <string name="story_same">Dokładnie tyle samo co tydzień wcześniej</string>
+    <string name="story_title">Tytuł tygodnia</string>
+    <string name="story_top_list">Najwięcej było dla</string>
+    <string name="story_walked">W tym czasie Drzemek przeszedł %1$s</string>
+    <string name="streak_alert">Przypomnienie o serii</string>
+    <string name="streak_alert_text">Wieczorem, jeśli nic nie jest zrobione, a seria miałaby się skończyć</string>
+    <string name="streak_at_risk_text">Ukończ jedno zadanie, a potrwa dalej.</string>
+    <string name="subtask">Podzadanie</string>
+    <string name="subtasks">Podzadania</string>
+    <string name="system_default">Jak w systemie</string>
+    <string name="tags">Tagi</string>
+    <string name="tags_hint">Wpisz # podczas dodawania zadania, żeby utworzyć tag.</string>
+    <string name="task_name">Nazwa zadania</string>
+    <string name="tasks">Zadania</string>
+    <string name="template_delete_text">Zadania utworzone z szablonu zostaną.</string>
+    <string name="template_deleted">Szablon usunięty</string>
+    <string name="template_save_text">Zadania są zapisywane z podzadaniami, czasem trwania i sekcjami. Daty dopasują się do dnia, w którym go użyjesz.</string>
+    <string name="template_saved">Szablon zapisany</string>
+    <string name="template_start">Pierwszy dzień</string>
+    <string name="template_target">Dodaj do</string>
+    <string name="template_with_completed">Uwzględnij ukończone zadania</string>
+    <string name="templates">Szablony</string>
+    <string name="templates_empty_text">Otwórz menu listy i wybierz „Zapisz jako szablon”.</string>
+    <string name="templates_empty_title">Nie masz jeszcze własnych</string>
+    <string name="templates_own">Moje szablony</string>
+    <string name="templates_ready">Gotowe do użycia</string>
+    <string name="theme">Motyw</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="theme_light">Jasny</string>
+    <string name="this_week">Ostatnie 7 dni</string>
+    <string name="time">Godzina</string>
+    <string name="time_range">%1$s–%2$s</string>
+    <string name="tip_achievements">Wiesz, że zbierasz odznaki? Ja też mam jedną, za obecność.</string>
+    <string name="tip_backup">Nie chcesz robić tego wszystkiego od nowa. Włącz w ustawieniach automatyczną kopię. Działa, kiedy śpię.</string>
+    <string name="tip_day_off">Pracujesz od wielu dni. Zmęczyło mnie patrzenie. U mnie w domu czeka na ciebie przepustka na dzień wolny.</string>
+    <string name="tip_digest">Włącz poranne podsumowanie, a plan sam do ciebie przyjdzie. Można go czytać bez wstawania. Sprawdziłem.</string>
+    <string name="tip_events">Spotkania mogą stać między zadaniami, prosto z kalendarza telefonu. Czytanie ich to szczyt moich możliwości.</string>
+    <string name="tip_flow">Mogę ułożyć dzisiejsze zadania według godzin. Układanie biorę na siebie, robienie zostawiam tobie.</string>
+    <string name="tip_focus">Włącz minutnik skupienia: ty pracujesz, ja śpię. Świetny z nas zespół.</string>
+    <string name="tip_habits">Robisz coś codziennie? Dodaj to jako nawyk i buduj serię. Moja to spanie: 4380 dni.</string>
+    <string name="tip_plan">Leży tu parę zadań. Pokażę ci je po jednym, a ty mówisz „dziś” albo „jutro”. Mniej męczącego sposobu nie znam.</string>
+    <string name="tip_room">Z każdym ukończonym zadaniem rosną listki. Ty pracujesz, ja się stroję. Uczciwy układ. Wpadnij do mnie.</string>
+    <string name="tip_select_many">Przytrzymaj zadanie, żeby zaznaczyć kilka naraz. Po jednym to stanowczo za dużo ruchu.</string>
+    <string name="tip_stats">Są wykresy tego, ile już zrobiono. Mój to płaska linia. Bardzo kojąca.</string>
+    <string name="tip_swipe">Przesuń zadanie w prawo, żeby je ukończyć, w lewo, żeby je odłożyć. Zgadnij, z czego korzystam ja.</string>
+    <string name="tip_type_dates">Zapomnij o wybieraniu daty. Napisz „dentysta jutro o 9”, a aplikacja zrozumie. Mniej stukania, więcej drzemek.</string>
+    <string name="tip_widget">Jest widżet dla tych, którym nie chce się otwierać aplikacji. Czuję się zrozumiany.</string>
+    <string name="today">Dziś</string>
+    <string name="today_day_off">Masz dziś wolne. To może poczekać.</string>
+    <string name="today_empty_text">Dotknij +, żeby coś zaplanować, albo ciesz się wolnym czasem.</string>
+    <string name="today_empty_title">Nic na dziś</string>
+    <string name="tomorrow">Jutro</string>
+    <string name="trash">Kosz</string>
+    <string name="trash_empty_title">Kosz jest pusty</string>
+    <string name="trash_hint">Usunięte zadania są przechowywane przez 30 dni.</string>
+    <string name="undo">Cofnij</string>
+    <string name="unlocked">Odblokowane</string>
+    <string name="unlocked_on">Odblokowano: %1$s</string>
+    <string name="unpin">Odepnij</string>
+    <string name="upcoming_repeats">Kolejne powtórzenia</string>
+    <string name="version">Wersja %1$s</string>
+    <string name="voice_input">Wpisywanie głosowe</string>
+    <string name="voice_unavailable">Wpisywanie głosowe nie jest dostępne na tym urządzeniu</string>
+    <string name="wardrobe">Garderoba</string>
+    <string name="week_bird">Ranny ptaszek</string>
+    <string name="week_bird_text">Najwięcej zrobiono przed południem.</string>
+    <string name="week_calm">Oaza spokoju</string>
+    <string name="week_calm_text">Bez pośpiechu, bez dramatów, a zrobione.</string>
+    <string name="week_focused">Głębokie nurkowanie</string>
+    <string name="week_focused_text">Ponad pięć godzin prawdziwego skupienia.</string>
+    <string name="week_habits">Siła przyzwyczajenia</string>
+    <string name="week_habits_text">Prawie żaden nawyk nie wypadł.</string>
+    <string name="week_owl">Nocna sowa</string>
+    <string name="week_owl_text">Najwięcej zrobiono, gdy inni śpią.</string>
+    <string name="week_rested">Solidny odpoczynek</string>
+    <string name="week_rested_text">Nic nie zrobiono. Takie tygodnie są dozwolone.</string>
+    <string name="week_rising">Na fali wznoszącej</string>
+    <string name="week_rising_text">Więcej niż tydzień wcześniej.</string>
+    <string name="week_same">Tak samo jak tydzień wcześniej</string>
+    <string name="week_sprinter">Cud jednego dnia</string>
+    <string name="week_sprinter_text">Połowa pracy z tygodnia w jeden dzień.</string>
+    <string name="week_start">Początek tygodnia</string>
+    <string name="week_steady">Jak w zegarku</string>
+    <string name="week_steady_text">Każdego dnia coś zrobiono.</string>
+    <string name="weekend">Weekend</string>
+    <string name="weekly">Co tydzień</string>
+    <string name="widget_description">Dzisiejsze zadania na ekranie głównym</string>
+    <string name="widget_sample_1">Podlać kwiaty</string>
+    <string name="widget_sample_2">Zadzwonić do mamy</string>
+    <string name="widget_sample_3">Pójść na spacer</string>
+    <string name="yearly">Co rok</string>
+    <string name="yesterday">Wczoraj</string>
+    <plurals name="active_days">
+        <item quantity="one">%1$d aktywny dzień</item>
+        <item quantity="few">%1$d aktywne dni</item>
+        <item quantity="many">%1$d aktywnych dni</item>
+        <item quantity="other">%1$d aktywne dni</item>
+    </plurals>
+    <plurals name="add_tasks">
+        <item quantity="one">Dodaj %1$d zadanie</item>
+        <item quantity="few">Dodaj %1$d zadania</item>
+        <item quantity="many">Dodaj %1$d zadań</item>
+        <item quantity="other">Dodaj %1$d zadania</item>
+    </plurals>
+    <plurals name="cards_new">
+        <item quantity="one">%1$d nowa</item>
+        <item quantity="few">%1$d nowe</item>
+        <item quantity="many">%1$d nowych</item>
+        <item quantity="other">%1$d nowe</item>
+    </plurals>
+    <plurals name="daily_goal_text">
+        <item quantity="one">Dzienny cel: %1$d zadanie</item>
+        <item quantity="few">Dzienny cel: %1$d zadania</item>
+        <item quantity="many">Dzienny cel: %1$d zadań</item>
+        <item quantity="other">Dzienny cel: %1$d zadania</item>
+    </plurals>
+    <plurals name="delete_forever_text">
+        <item quantity="one">%1$d zadanie zostanie usunięte. Tego nie da się cofnąć.</item>
+        <item quantity="few">%1$d zadania zostaną usunięte. Tego nie da się cofnąć.</item>
+        <item quantity="many">%1$d zadań zostanie usuniętych. Tego nie da się cofnąć.</item>
+        <item quantity="other">%1$d zadania zostaną usunięte. Tego nie da się cofnąć.</item>
+    </plurals>
+    <plurals name="delete_list_text">
+        <item quantity="one">Ma %1$d otwarte zadanie. Co z nim zrobić?</item>
+        <item quantity="few">Ma %1$d otwarte zadania. Co z nimi zrobić?</item>
+        <item quantity="many">Ma %1$d otwartych zadań. Co z nimi zrobić?</item>
+        <item quantity="other">Ma %1$d otwarte zadania. Co z nimi zrobić?</item>
+    </plurals>
+    <plurals name="digest_overdue">
+        <item quantity="one">%1$d zaległe</item>
+        <item quantity="few">%1$d zaległe</item>
+        <item quantity="many">%1$d zaległych</item>
+        <item quantity="other">%1$d zaległe</item>
+    </plurals>
+    <plurals name="digest_today">
+        <item quantity="one">%1$d zadanie dziś</item>
+        <item quantity="few">%1$d zadania dziś</item>
+        <item quantity="many">%1$d zadań dziś</item>
+        <item quantity="other">%1$d zadania dziś</item>
+    </plurals>
+    <plurals name="done_today">
+        <item quantity="one">%1$d zadanie ukończone dziś</item>
+        <item quantity="few">%1$d zadania ukończone dziś</item>
+        <item quantity="many">%1$d zadań ukończonych dziś</item>
+        <item quantity="other">%1$d zadania ukończone dziś</item>
+    </plurals>
+    <plurals name="flow_left">
+        <item quantity="one">%1$d nie zmieściło się w planie dnia. Uznaję to za znak.</item>
+        <item quantity="few">%1$d nie zmieściły się w planie dnia. Uznaję to za znak.</item>
+        <item quantity="many">%1$d nie zmieściło się w planie dnia. Uznaję to za znak.</item>
+        <item quantity="other">%1$d nie zmieściły się w planie dnia. Uznaję to za znak.</item>
+    </plurals>
+    <plurals name="flow_untimed">
+        <item quantity="one">%1$d zadanie bez godziny</item>
+        <item quantity="few">%1$d zadania bez godziny</item>
+        <item quantity="many">%1$d zadań bez godziny</item>
+        <item quantity="other">%1$d zadania bez godziny</item>
+    </plurals>
+    <plurals name="focus_rounds">
+        <item quantity="one">około %1$d rundy</item>
+        <item quantity="few">około %1$d rund</item>
+        <item quantity="many">około %1$d rund</item>
+        <item quantity="other">około %1$d rund</item>
+    </plurals>
+    <plurals name="journey_focus">
+        <item quantity="one">%1$d minuta skupienia</item>
+        <item quantity="few">%1$d minuty skupienia</item>
+        <item quantity="many">%1$d minut skupienia</item>
+        <item quantity="other">%1$d minuty skupienia</item>
+    </plurals>
+    <plurals name="last_days">
+        <item quantity="one">%1$d dzień</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="many">%1$d dni</item>
+        <item quantity="other">%1$d dni</item>
+    </plurals>
+    <plurals name="leaves">
+        <item quantity="one">%1$d listek</item>
+        <item quantity="few">%1$d listki</item>
+        <item quantity="many">%1$d listków</item>
+        <item quantity="other">%1$d listki</item>
+    </plurals>
+    <plurals name="leaves_missing">
+        <item quantity="one">Brakuje %1$d listka</item>
+        <item quantity="few">Brakuje %1$d listków</item>
+        <item quantity="many">Brakuje %1$d listków</item>
+        <item quantity="other">Brakuje %1$d listków</item>
+    </plurals>
+    <plurals name="mascot_mail">
+        <item quantity="one">Kiedy trwało twoje skupienie, poszedłem na spacer. Mam dla ciebie pocztówkę.</item>
+        <item quantity="few">Kiedy trwało twoje skupienie, poszedłem na spacer. Mam dla ciebie %1$d pocztówki.</item>
+        <item quantity="many">Kiedy trwało twoje skupienie, poszedłem na spacer. Mam dla ciebie %1$d pocztówek.</item>
+        <item quantity="other">Kiedy trwało twoje skupienie, poszedłem na spacer. Mam dla ciebie %1$d pocztówki.</item>
+    </plurals>
+    <plurals name="mascot_many">
+        <item quantity="one">%1$d zadanie na dziś? Zdrzemnąłem się, czytając listę. Przesuń parę na jutro, nikomu nie powiem.</item>
+        <item quantity="few">%1$d zadania na dziś? Zdrzemnąłem się, czytając listę. Przesuń parę na jutro, nikomu nie powiem.</item>
+        <item quantity="many">%1$d zadań na dziś? Zdrzemnąłem się, czytając listę. Przesuń parę na jutro, nikomu nie powiem.</item>
+        <item quantity="other">%1$d zadania na dziś? Zdrzemnąłem się, czytając listę. Przesuń parę na jutro, nikomu nie powiem.</item>
+    </plurals>
+    <plurals name="mascot_overdue">
+        <item quantity="one">%1$d zadanie zalega. Ja bym udał, że nie widzę, ale ty stoisz wyżej ode mnie.</item>
+        <item quantity="few">%1$d zadania zalegają. Ja bym udał, że nie widzę, ale ty stoisz wyżej ode mnie.</item>
+        <item quantity="many">%1$d zadań zalega. Ja bym udał, że nie widzę, ale ty stoisz wyżej ode mnie.</item>
+        <item quantity="other">%1$d zadania zalegają. Ja bym udał, że nie widzę, ale ty stoisz wyżej ode mnie.</item>
+    </plurals>
+    <plurals name="mascot_rested">
+        <item quantity="one">Wczoraj nic nie zrobiono. Przepustkę podpisałem, twoja seria jest bezpieczna.</item>
+        <item quantity="few">%1$d dni bez żadnego zadania. Jestem dumny. Przepustki podpisałem, twoja seria jest bezpieczna.</item>
+        <item quantity="many">%1$d dni bez żadnego zadania. Jestem dumny. Przepustki podpisałem, twoja seria jest bezpieczna.</item>
+        <item quantity="other">%1$d dni bez żadnego zadania. Jestem dumny. Przepustki podpisałem, twoja seria jest bezpieczna.</item>
+    </plurals>
+    <plurals name="mascot_week">
+        <item quantity="one">Twój miniony tydzień: %1$d zadanie. Mój: 112 godzin snu. Cele osiągnięte po obu stronach.</item>
+        <item quantity="few">Twój miniony tydzień: %1$d zadania. Mój: 112 godzin snu. Cele osiągnięte po obu stronach.</item>
+        <item quantity="many">Twój miniony tydzień: %1$d zadań. Mój: 112 godzin snu. Cele osiągnięte po obu stronach.</item>
+        <item quantity="other">Twój miniony tydzień: %1$d zadania. Mój: 112 godzin snu. Cele osiągnięte po obu stronach.</item>
+    </plurals>
+    <plurals name="message_completed">
+        <item quantity="one">%1$d zadanie ukończone</item>
+        <item quantity="few">%1$d zadania ukończone</item>
+        <item quantity="many">%1$d zadań ukończonych</item>
+        <item quantity="other">%1$d zadania ukończone</item>
+    </plurals>
+    <plurals name="message_deleted">
+        <item quantity="one">%1$d zadanie w koszu</item>
+        <item quantity="few">%1$d zadania w koszu</item>
+        <item quantity="many">%1$d zadań w koszu</item>
+        <item quantity="other">%1$d zadania w koszu</item>
+    </plurals>
+    <plurals name="message_moved">
+        <item quantity="one">%1$d zadanie przeniesione</item>
+        <item quantity="few">%1$d zadania przeniesione</item>
+        <item quantity="many">%1$d zadań przeniesionych</item>
+        <item quantity="other">%1$d zadania przeniesione</item>
+    </plurals>
+    <plurals name="message_rescheduled">
+        <item quantity="one">%1$d zadanie z nowym terminem</item>
+        <item quantity="few">%1$d zadania z nowym terminem</item>
+        <item quantity="many">%1$d zadań z nowym terminem</item>
+        <item quantity="other">%1$d zadania z nowym terminem</item>
+    </plurals>
+    <plurals name="message_timed">
+        <item quantity="one">%1$d zadanie ma godzinę</item>
+        <item quantity="few">%1$d zadania mają godzinę</item>
+        <item quantity="many">%1$d zadań ma godzinę</item>
+        <item quantity="other">%1$d zadania mają godzinę</item>
+    </plurals>
+    <plurals name="plan_done_text">
+        <item quantity="one">%1$d zadanie na dziś</item>
+        <item quantity="few">%1$d zadania na dziś</item>
+        <item quantity="many">%1$d zadań na dziś</item>
+        <item quantity="other">%1$d zadania na dziś</item>
+    </plurals>
+    <plurals name="rank_next">
+        <item quantity="one">Jeszcze %1$d listek od ciebie i dostanę awans</item>
+        <item quantity="few">Jeszcze %1$d listki od ciebie i dostanę awans</item>
+        <item quantity="many">Jeszcze %1$d listków od ciebie i dostanę awans</item>
+        <item quantity="other">Jeszcze %1$d listki od ciebie i dostanę awans</item>
+    </plurals>
+    <plurals name="reminder_days">
+        <item quantity="one">%1$d dzień wcześniej</item>
+        <item quantity="few">%1$d dni wcześniej</item>
+        <item quantity="many">%1$d dni wcześniej</item>
+        <item quantity="other">%1$d dni wcześniej</item>
+    </plurals>
+    <plurals name="reminder_hours">
+        <item quantity="one">%1$d godzinę wcześniej</item>
+        <item quantity="few">%1$d godziny wcześniej</item>
+        <item quantity="many">%1$d godzin wcześniej</item>
+        <item quantity="other">%1$d godziny wcześniej</item>
+    </plurals>
+    <plurals name="reminder_minutes">
+        <item quantity="one">%1$d minutę wcześniej</item>
+        <item quantity="few">%1$d minuty wcześniej</item>
+        <item quantity="many">%1$d minut wcześniej</item>
+        <item quantity="other">%1$d minuty wcześniej</item>
+    </plurals>
+    <plurals name="repeat_days">
+        <item quantity="one">Codziennie</item>
+        <item quantity="few">Co %1$d dni</item>
+        <item quantity="many">Co %1$d dni</item>
+        <item quantity="other">Co %1$d dni</item>
+    </plurals>
+    <plurals name="repeat_months">
+        <item quantity="one">Co miesiąc</item>
+        <item quantity="few">Co %1$d miesiące</item>
+        <item quantity="many">Co %1$d miesięcy</item>
+        <item quantity="other">Co %1$d miesiące</item>
+    </plurals>
+    <plurals name="repeat_times">
+        <item quantity="one">raz</item>
+        <item quantity="few">%1$d razy</item>
+        <item quantity="many">%1$d razy</item>
+        <item quantity="other">%1$d razy</item>
+    </plurals>
+    <plurals name="repeat_weeks">
+        <item quantity="one">Co tydzień</item>
+        <item quantity="few">Co %1$d tygodnie</item>
+        <item quantity="many">Co %1$d tygodni</item>
+        <item quantity="other">Co %1$d tygodnie</item>
+    </plurals>
+    <plurals name="repeat_years">
+        <item quantity="one">Co rok</item>
+        <item quantity="few">Co %1$d lata</item>
+        <item quantity="many">Co %1$d lat</item>
+        <item quantity="other">Co %1$d lata</item>
+    </plurals>
+    <plurals name="rest_left">
+        <item quantity="one">Została %1$d przepustka</item>
+        <item quantity="few">Zostały %1$d przepustki</item>
+        <item quantity="many">Zostało %1$d przepustek</item>
+        <item quantity="other">Zostały %1$d przepustki</item>
+    </plurals>
+    <plurals name="restore_text">
+        <item quantity="one">Kopia (%1$s) zawiera %2$d zadanie. Zastąpi wszystko, co jest teraz w aplikacji.</item>
+        <item quantity="few">Kopia (%1$s) zawiera %2$d zadania. Zastąpi wszystko, co jest teraz w aplikacji.</item>
+        <item quantity="many">Kopia (%1$s) zawiera %2$d zadań. Zastąpi wszystko, co jest teraz w aplikacji.</item>
+        <item quantity="other">Kopia (%1$s) zawiera %2$d zadania. Zastąpi wszystko, co jest teraz w aplikacji.</item>
+    </plurals>
+    <plurals name="story_habits">
+        <item quantity="one">wykonane z %1$d zaplanowanego</item>
+        <item quantity="few">wykonane z %1$d zaplanowanych</item>
+        <item quantity="many">wykonane z %1$d zaplanowanych</item>
+        <item quantity="other">wykonane z %1$d zaplanowanych</item>
+    </plurals>
+    <plurals name="story_less">
+        <item quantity="one">O %1$d mniej niż tydzień wcześniej</item>
+        <item quantity="few">O %1$d mniej niż tydzień wcześniej</item>
+        <item quantity="many">O %1$d mniej niż tydzień wcześniej</item>
+        <item quantity="other">O %1$d mniej niż tydzień wcześniej</item>
+    </plurals>
+    <plurals name="story_more">
+        <item quantity="one">O %1$d więcej niż tydzień wcześniej</item>
+        <item quantity="few">O %1$d więcej niż tydzień wcześniej</item>
+        <item quantity="many">O %1$d więcej niż tydzień wcześniej</item>
+        <item quantity="other">O %1$d więcej niż tydzień wcześniej</item>
+    </plurals>
+    <plurals name="story_that_day">
+        <item quantity="one">%1$d zadanie ukończone</item>
+        <item quantity="few">%1$d zadania ukończone</item>
+        <item quantity="many">%1$d zadań ukończonych</item>
+        <item quantity="other">%1$d zadania ukończone</item>
+    </plurals>
+    <plurals name="streak_at_risk">
+        <item quantity="one">Twoja seria (%1$d dzień) kończy się dziś</item>
+        <item quantity="few">Twoja seria (%1$d dni) kończy się dziś</item>
+        <item quantity="many">Twoja seria (%1$d dni) kończy się dziś</item>
+        <item quantity="other">Twoja seria (%1$d dni) kończy się dziś</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d dzień z rzędu</item>
+        <item quantity="few">%1$d dni z rzędu</item>
+        <item quantity="many">%1$d dni z rzędu</item>
+        <item quantity="other">%1$d dni z rzędu</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%1$d zadanie</item>
+        <item quantity="few">%1$d zadania</item>
+        <item quantity="many">%1$d zadań</item>
+        <item quantity="other">%1$d zadania</item>
+    </plurals>
+    <plurals name="tasks_left">
+        <item quantity="one">Zostało %1$d</item>
+        <item quantity="few">Zostały %1$d</item>
+        <item quantity="many">Zostało %1$d</item>
+        <item quantity="other">Zostały %1$d</item>
+    </plurals>
+    <plurals name="template_used">
+        <item quantity="one">Dodano %1$d zadanie</item>
+        <item quantity="few">Dodano %1$d zadania</item>
+        <item quantity="many">Dodano %1$d zadań</item>
+        <item quantity="other">Dodano %1$d zadania</item>
+    </plurals>
+    <plurals name="week_less">
+        <item quantity="one">O %1$d zadanie mniej niż tydzień wcześniej</item>
+        <item quantity="few">O %1$d zadania mniej niż tydzień wcześniej</item>
+        <item quantity="many">O %1$d zadań mniej niż tydzień wcześniej</item>
+        <item quantity="other">O %1$d zadania mniej niż tydzień wcześniej</item>
+    </plurals>
+    <plurals name="week_more">
+        <item quantity="one">O %1$d zadanie więcej niż tydzień wcześniej</item>
+        <item quantity="few">O %1$d zadania więcej niż tydzień wcześniej</item>
+        <item quantity="many">O %1$d zadań więcej niż tydzień wcześniej</item>
+        <item quantity="other">O %1$d zadania więcej niż tydzień wcześniej</item>
+    </plurals>
+    <string-array name="board_done_empty">
+        <item>Upuszczaj tu ukończone zadania. Ja byłem wykończony, zanim zacząłem.</item>
+        <item>Ukończone zadania trafiają tutaj.</item>
+    </string-array>
+    <string-array name="board_empty">
+        <item>Pusto. Mój ulubiony rodzaj kolumny.</item>
+        <item>Przytrzymaj kartę i przeciągnij ją tutaj.</item>
+    </string-array>
+    <string-array name="favor_done">
+        <item>Udało się! Jestem ci coś winien. Do jutra zapomnę.</item>
+        <item>Przysługa wyświadczona. Podziękowałbym na stojąco, ale tak dobrze mi się siedzi.</item>
+    </string-array>
+    <string-array name="favors_all_done">
+        <item>Wszystkie trzy? Nie sądziłem, że weźmiesz mnie na poważnie.</item>
+        <item>Trzy z trzech. Nie mam już żadnych życzeń. Na dziś.</item>
+    </string-array>
+    <string-array name="flow_nap">
+        <item>Wolne: %1$s. Drzemka pasowałaby tu idealnie.</item>
+        <item>Nic do roboty: %1$s. Nie ruszaj tego.</item>
+        <item>Zarezerwowałem ten czas: %1$s. Na leżenie.</item>
+    </string-array>
+    <string-array name="flow_placed">
+        <item>Wszystko na swoim miejscu. Zostawiłem przerwy, to mój znak firmowy.</item>
+        <item>Twój dzień jest pełny, mój pusty. Idealna równowaga.</item>
+        <item>Przesunąłem wszystko oprócz siebie.</item>
+    </string-array>
+    <string-array name="mascot_all_done">
+        <item>Lista jest pusta! Teraz moja specjalność: nicnierobienie.</item>
+        <item>Wszystko zrobione! Chodź, zrobiłem ci miejsce na gałęzi.</item>
+        <item>Nie ma nic do zrobienia. Czekałem na to całe życie.</item>
+    </string-array>
+    <string-array name="mascot_before_focus">
+        <item>Zacznij, kiedy chcesz. Mnie się nie spieszy, nigdy się nie spieszyło.</item>
+        <item>Jeszcze jedna runda? Ja biorę poduszkę.</item>
+    </string-array>
+    <string-array name="mascot_break">
+        <item>Przerwa! Nareszcie coś, na czym się znam.</item>
+        <item>Koniec rundy. Przerwą zarządzam ja: połóż się.</item>
+    </string-array>
+    <string-array name="mascot_break_over">
+        <item>Mówią, że koniec przerwy. Protestowałem, ale nikt nie słuchał.</item>
+        <item>Wracamy do pracy. Znaczy, ty. Ja zostaję tutaj.</item>
+    </string-array>
+    <string-array name="mascot_day_off">
+        <item>Masz dziś wolne. Co tu robisz?</item>
+        <item>Dziś żadne z nas nie pracuje. Co za zespół.</item>
+    </string-array>
+    <string-array name="mascot_digest">
+        <item>Przeczytałem twoją listę i od razu wróciłem do łóżka.</item>
+        <item>Zaczynaj, ja nadzoruję z poduszki.</item>
+        <item>Wygląda na wykonalne. To znaczy dla ciebie.</item>
+    </string-array>
+    <string-array name="mascot_done">
+        <item>Już zrobione? Ja jeszcze czytałem tytuł.</item>
+        <item>O jedno mniej. Biłbym brawo, ale mam zajęte ręce, bo wiszę.</item>
+        <item>Im więcej kończysz, tym bardziej się męczę. Tak trzymaj.</item>
+        <item>W tym tempie nic dla mnie nie zostanie. Cudownie.</item>
+        <item>Coś się właśnie stało, ale dla mnie za szybko.</item>
+        <item>Ja rozłożyłbym to na tydzień.</item>
+    </string-array>
+    <string-array name="mascot_due">
+        <item>Ja też zapomniałem. Spokojnie.</item>
+        <item>Mówią, że już czas. Ja się nie mieszam.</item>
+        <item>Zrób to teraz, a nikt nie zauważy, jaki ze mnie leń.</item>
+    </string-array>
+    <string-array name="mascot_during_break">
+        <item>O tę część możesz pytać mnie o wszystko.</item>
+        <item>Nie rób nic. Nie, jeszcze mniej.</item>
+    </string-array>
+    <string-array name="mascot_during_focus">
+        <item>Ty się skup, ja pośpię za nas oboje.</item>
+        <item>Ciii. Jedno z nas pracuje.</item>
+    </string-array>
+    <string-array name="mascot_evening">
+        <item>Już wieczór. Dokończ, co zostało, i chodź nic nie robić ze mną.</item>
+        <item>Najlepsza część dnia: prawie się skończył.</item>
+        <item>Nic dziś nie zrobiłem. A ty?</item>
+    </string-array>
+    <string-array name="mascot_first">
+        <item>Pierwsze dziś zrobione. Ja bym tu zrobił przerwę.</item>
+        <item>Jedno już za tobą? Ja nie otworzyłem jeszcze drugiego oka.</item>
+    </string-array>
+    <string-array name="mascot_focus_over">
+        <item>Ty ciężko pracujesz, ja mocno śpię. Należy nam się przerwa.</item>
+        <item>To była runda. Znajdź coś do leżenia.</item>
+    </string-array>
+    <string-array name="mascot_goal">
+        <item>Dzienny cel osiągnięty! Ja swój też osiągnąłem. Wynosił zero.</item>
+        <item>Jesteś u celu. Śledziłem to na mapie.</item>
+    </string-array>
+    <string-array name="mascot_habit_due">
+        <item>Dzisiejszy krok czeka na ciebie. Mój może poczekać do jutra.</item>
+        <item>Jeden mały krok. Ja w połowie potrzebowałbym przerwy.</item>
+    </string-array>
+    <string-array name="mascot_habits_done">
+        <item>Wszystkie nawyki wykonane. Ja mam tylko jeden, spanie, i nigdy go nie opuszczam.</item>
+        <item>Wszystkie nawyki odhaczone. Położę się na twoją cześć.</item>
+    </string-array>
+    <string-array name="mascot_idle">
+        <item>Śpisz? Bo ja spałem.</item>
+        <item>Od minuty ani drgniesz. Znakomita technika.</item>
+        <item>Patrzenie w ekran to też praca. Moja, na pełny etat.</item>
+    </string-array>
+    <string-array name="mascot_long_gone">
+        <item>Nie było cię parę dni. Bijesz mnie w lenistwie. Jestem dumny.</item>
+        <item>Jesteś z powrotem! Niczego nie dotykałem. Zgodnie z obietnicą.</item>
+    </string-array>
+    <string-array name="mascot_morning">
+        <item>Dzień dobry! Ja jeszcze nie wstałem, ale ty zaczynaj. Dogonię cię. Nie dogonię.</item>
+        <item>Wcześnie dziś. Ja wstaję na śniadanie, czyli około południa.</item>
+        <item>Nowy dzień, nowa lista. Ja jeszcze kończę wczorajszy sen.</item>
+    </string-array>
+    <string-array name="mascot_night">
+        <item>Zadania o tej porze? Do łóżka. To opinia eksperta.</item>
+        <item>Jest późno. Zostaw to na jutro, w tej sprawie możesz mi ufać.</item>
+        <item>Mam nocną zmianę. Okazuje się, że można ją przespać.</item>
+    </string-array>
+    <string-array name="mascot_noon">
+        <item>Najlepsza pora na drzemkę. Ty pracuj, ja pośpię za nas oboje.</item>
+        <item>Co dziś robimy? Mówiąc „my”, mam na myśli ciebie.</item>
+        <item>Co za szybkie wejście. Aż się zmęczyłem.</item>
+    </string-array>
+    <string-array name="mascot_paused">
+        <item>Koniec na teraz? Dobry pomysł. Właśnie miałem to zaproponować.</item>
+    </string-array>
+    <string-array name="mascot_poked">
+        <item>Hm? Nie spałem, dawałem oczom odpocząć.</item>
+        <item>Jeszcze pięć minut…</item>
+        <item>Nie szturchaj, pracuję. We śnie.</item>
+        <item>Zadania są na dole. Ja jestem tylko ozdobą.</item>
+        <item>Dopisz do listy: zostawić leniwca w spokoju.</item>
+        <item>Łaskocze. Zaśmieję się jutro.</item>
+    </string-array>
+    <string-array name="mascot_postponed">
+        <item>Odkładasz? Teraz mówisz moim językiem.</item>
+        <item>Jutro… Mój ulubiony dzień.</item>
+        <item>Mógłbym prowadzić zajęcia z odkładania. Ale jutro.</item>
+    </string-array>
+    <string-array name="mascot_round_ahead">
+        <item>Koniec przerwy. Ty wstań, ja cię dogonię.</item>
+        <item>Czas na kolejną rundę? U mnie czas na poduszkę.</item>
+    </string-array>
+    <string-array name="mascot_small_talk">
+        <item>Śpię piętnaście godzin na dobę. Przez resztę odpoczywam.</item>
+        <item>Robię cztery metry na minutę. Pięć, jeśli to pilne.</item>
+        <item>Listek trawię przez miesiąc. Ten e-mail może poczekać do popołudnia.</item>
+        <item>Na mojej liście jest jedna rzecz: obudzić się. Zajmę się tym w przyszłym tygodniu.</item>
+        <item>Przerwa na wodę? Poszedłbym z tobą, ale to tak daleko.</item>
+    </string-array>
+    <string-array name="mascot_streak">
+        <item>Nic dziś nie ukończono. Jestem dumny. Twoja seria nie.</item>
+        <item>Wystarczy jedno zadanie. Wybierz małe, nikomu nie powiem.</item>
+    </string-array>
+    <string-array name="mascot_trashed">
+        <item>Usunięcie to też sposób na załatwienie sprawy. Zapisuję.</item>
+        <item>Pozbyć się bez robienia! Masz talent.</item>
+    </string-array>
+    <string-array name="mascot_weekend">
+        <item>Weekend! Dla mnie codziennie, ale twój jest więcej wart.</item>
+        <item>Bardzo szanuję ludzi, którzy pracują w weekendy. Nie zamierzam próbować.</item>
+    </string-array>
+    <string-array name="plan_comment_fine">
+        <item>Rozsądnie. Dla mnie to pół roku, ale rozsądnie.</item>
+        <item>Dobry plan. Mnie w nim nie ma, więc jest jeszcze lepszy.</item>
+    </string-array>
+    <string-array name="plan_comment_many">
+        <item>Samo czytanie tej listy mnie wykończyło. Przesuń parę na jutro, nikomu nie powiem.</item>
+        <item>To wszystko w jeden dzień? Kiedyś planowałem obrócić głowę. Wciąż nad tym pracuję.</item>
+    </string-array>
+    <string-array name="plan_comment_none">
+        <item>Pusty dzień. Nareszcie mówimy tym samym językiem.</item>
+        <item>Zupełnie nic? Posuń się, dołączam.</item>
+    </string-array>
+    <string-array name="plan_said_done">
+        <item>Już zrobione? Kiedy spałem?</item>
+        <item>Praca za moimi plecami. Nieładnie.</item>
+    </string-array>
+    <string-array name="plan_said_later">
+        <item>Później? Jestem taki dumny.</item>
+        <item>Zajmie się tym jutrzejsza wersja ciebie. Podobno jest świetna.</item>
+        <item>Moja szkoła.</item>
+    </string-array>
+    <string-array name="plan_said_someday">
+        <item>„Kiedyś” to mój ulubiony dzień.</item>
+        <item>Wisi na najwyższej gałęzi. Przez tydzień go nie zobaczysz.</item>
+    </string-array>
+    <string-array name="plan_said_today">
+        <item>Dziś? Co za odwaga.</item>
+        <item>Dziś to dziś. Popatrzę.</item>
+        <item>Zapisane na dziś. Powodzenia.</item>
+    </string-array>
+    <string-array name="plan_said_trash">
+        <item>O jedną rzecz mniej. Najlepszy ruch dnia.</item>
+        <item>Usunięcie to też rozwiązanie. Moje ulubione.</item>
+    </string-array>
+    <string-array name="plan_start">
+        <item>Po kolei. Bez pośpiechu, ja nigdy się nie spieszę.</item>
+        <item>Ty decydujesz, ja kiwam głową.</item>
+        <item>Znajdźmy im miejsce, żebym mógł wrócić do spania.</item>
+    </string-array>
+    <string-array name="report_less">
+        <item>Spokojny tydzień. Nareszcie masz coś ze mnie.</item>
+        <item>Wolniej niż w zeszłym. Nazywam to dojrzałością.</item>
+    </string-array>
+    <string-array name="report_more">
+        <item>Przyspieszasz. Oświadczam, że to nie moja wina.</item>
+        <item>Więcej niż w zeszłym tygodniu? Nie patrz na mnie, celowo daję zły przykład.</item>
+    </string-array>
+    <string-array name="report_same">
+        <item>Dokładnie tyle samo. U mnie też: zero i zero.</item>
+        <item>Stabilnie jak gałąź. Dobra robota.</item>
+    </string-array>
+    <string-array name="room_bought">
+        <item>Wyglądam na zajętego? Dobrze, o to chodzi.</item>
+        <item>Ty zarabiasz, ja noszę. System działa.</item>
+        <item>Obróciłbym się, żeby pokazać, ale to dziesięć minut.</item>
+    </string-array>
+    <string-array name="room_fed">
+        <item>Pyszne. Do zobaczenia za miesiąc, tyle to trawię.</item>
+        <item>Mmm. Smakuje jak cudza praca.</item>
+        <item>Jeden listek, dwie godziny snu. Dobry interes.</item>
+    </string-array>
+    <string-array name="room_furnished">
+        <item>Postaw gdziekolwiek, byle bez wstawania.</item>
+        <item>Teraz wygląda jak dom. Popodziwiam na leżąco.</item>
+    </string-array>
+    <string-array name="room_hello">
+        <item>Witaj. Przysuń sobie gałąź.</item>
+        <item>Jesteś! Posprzątałbym. Teoretycznie.</item>
+        <item>Zdejmij buty, proszę. I żadnych gwałtownych ruchów.</item>
+    </string-array>
+    <string-array name="room_night">
+        <item>Zzz…</item>
+        <item>Ciii. To moja najbardziej pracowita godzina.</item>
+    </string-array>
+    <string-array name="story_best_lines">
+        <item>W swój najlepszy dzień przewróciłem się na bok. Dwa razy.</item>
+        <item>Co było tego dnia na śniadanie?</item>
+        <item>Odtąd nazywajmy to świętem.</item>
+    </string-array>
+    <string-array name="story_focus_lines">
+        <item>Zzz… cały czas byłem z tobą… zzz</item>
+        <item>Ciii… nadal skupiony… na poduszce…</item>
+    </string-array>
+    <string-array name="story_habits_good">
+        <item>Mój nawyk to spanie. Też nie opuściłem ani dnia.</item>
+        <item>Można na tobie polegać bardziej niż na moim budziku. Nie mam budzika.</item>
+    </string-array>
+    <string-array name="story_habits_poor">
+        <item>Kilka uciekło. Jutro wrócą, powoli.</item>
+        <item>Opuszczanie to też nawyk. Mój ulubiony.</item>
+    </string-array>
+    <string-array name="story_intro_lines">
+        <item>Rozsiądź się wygodnie. Ja siedzę tak od paru dni.</item>
+        <item>Robiłem notatki. Potem się na nich zdrzemnąłem.</item>
+        <item>Popcorn gotowy? Swój już zjadłem.</item>
+    </string-array>
+    <string-array name="template_cleaning">
+        <item>Cotygodniowe sprzątanie</item>
+        <item>#Kuchnia</item>
+        <item>Przetrzeć blat|10|0</item>
+        <item>Przejrzeć lodówkę|15|0</item>
+        <item>#Łazienka</item>
+        <item>Umyć umywalkę i lustro|15|0</item>
+        <item>#Salon</item>
+        <item>Zetrzeć kurz z półek|15|0</item>
+        <item>Odkurzyć|20|0</item>
+        <item>#Wszędzie</item>
+        <item>Zmienić pościel|10|0</item>
+        <item>Wynieść śmieci|5|0</item>
+    </string-array>
+    <string-array name="template_exam">
+        <item>Tydzień egzaminów</item>
+        <item>#Przygotowanie</item>
+        <item>Spisać tematy|20|0</item>
+        <item>Zebrać notatki|30|0</item>
+        <item>#Nauka</item>
+        <item>Nauczyć się pierwszego tematu|50|1</item>
+        <item>Nauczyć się drugiego tematu|50|2</item>
+        <item>Rozwiązać stare egzaminy|60|3</item>
+        <item>#Ostatni dzień</item>
+        <item>Uzupełnić braki|45|4</item>
+        <item>Spakować torbę|10|4</item>
+        <item>Pójść wcześnie spać||4</item>
+    </string-array>
+    <string-array name="template_guests">
+        <item>Przychodzą goście</item>
+        <item>#Wcześniej</item>
+        <item>Ustalić menu|15|0</item>
+        <item>Napisać listę zakupów|10|0</item>
+        <item>Zrobić zakupy|60|1</item>
+        <item>#W dniu wizyty</item>
+        <item>Posprzątać|45|2</item>
+        <item>Ugotować|90|2</item>
+        <item>Nakryć do stołu|15|2</item>
+        <item>Wybrać muzykę|10|2</item>
+    </string-array>
+    <string-array name="template_holiday">
+        <item>Pakowanie na wakacje</item>
+        <item>#Dokumenty</item>
+        <item>Dowód lub paszport</item>
+        <item>Bilety i rezerwacje</item>
+        <item>Karta ubezpieczenia</item>
+        <item>#Ubrania</item>
+        <item>Bielizna i skarpetki</item>
+        <item>Koszulki</item>
+        <item>Coś ciepłego</item>
+        <item>Wygodne buty</item>
+        <item>#Drobiazgi</item>
+        <item>Ładowarka i kabel</item>
+        <item>Szczoteczka do zębów</item>
+        <item>Leki</item>
+        <item>Książka</item>
+        <item>#Przed wyjściem</item>
+        <item>Podlać kwiaty|10|0</item>
+        <item>Zamknąć okna|5|0</item>
+        <item>Wynieść śmieci|5|0</item>
+    </string-array>
+    <string-array name="template_lazy">
+        <item>Leniwa niedziela Drzemka</item>
+        <item>#Rano</item>
+        <item>Obudzić się, albo i nie</item>
+        <item>Śniadanie w piżamie|60|0</item>
+        <item>#Po południu</item>
+        <item>Obejrzeć serial na kanapie|90|0</item>
+        <item>Zdrzemnąć się|45|0</item>
+        <item>#Wieczorem</item>
+        <item>Nie myśleć o poniedziałku|30|0</item>
+        <item>Do łóżka, zasłużony odpoczynek||0</item>
+    </string-array>
+    <string-array name="template_talk">
+        <item>Prezentacja</item>
+        <item>#Pomysł</item>
+        <item>Zapisać główną myśl w jednym zdaniu|15|0</item>
+        <item>Naszkicować części|20|0</item>
+        <item>#Tworzenie</item>
+        <item>Zrobić slajdy|90|1</item>
+        <item>Zebrać obrazki|30|1</item>
+        <item>#Próba</item>
+        <item>Powiedzieć raz na głos|30|2</item>
+        <item>Przewidzieć pytania|20|2</item>
+        <item>Zrobić kopię pliku|5|2</item>
+    </string-array>
+    <string-array name="usual_sections">
+        <item>Do zrobienia</item>
+        <item>W trakcie</item>
+        <item>Czeka</item>
+    </string-array>
+    <string-array name="widget_day_off">
+        <item>Masz dziś wolne. Odłóż telefon.</item>
+        <item>To nasz dzień wolny. Nie ruszaj się.</item>
+    </string-array>
+    <string-array name="widget_done">
+        <item>Wszystko zrobione. Teraz moja specjalność: nic.</item>
+        <item>Gotowe? Niesamowite. Kładź się, jest miejsce.</item>
+    </string-array>
+    <string-array name="widget_free">
+        <item>Dziś nic. Mój ulubiony rodzaj dnia.</item>
+        <item>Nic do zrobienia. Jakie piękne zdanie.</item>
+    </string-array>
+    <string-array name="widget_going">
+        <item>Dobrze idzie. Działaj dalej, ja patrzę.</item>
+        <item>Zmęczyłem się. To od patrzenia na ciebie.</item>
+        <item>Jeszcze jedno? Skoro nalegasz.</item>
+    </string-array>
+    <string-array name="widget_idle">
+        <item>Ty robisz pierwszy krok, ja biję brawo.</item>
+        <item>Lista jest gotowa. Ty prawie. Ja nigdy.</item>
+        <item>Czekam, aż zaczniesz. Bez pośpiechu.</item>
+    </string-array>
+    <string-array name="widget_late">
+        <item>Niektóre zadania się spóźniają. To ja je tego nauczyłem.</item>
+        <item>Te spóźnione pytały o ciebie. Mówiłem, że śpisz.</item>
+    </string-array>
+    <string-array name="widget_night">
+        <item>Zzz…</item>
+        <item>Pogadamy jutro. Po południu.</item>
+    </string-array>
+</resources>

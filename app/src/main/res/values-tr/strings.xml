@@ -1,0 +1,1230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accent_amber">Kehribar</string>
+    <string name="accent_coral">Mercan</string>
+    <string name="accent_graphite">Grafit</string>
+    <string name="accent_ocean">Okyanus</string>
+    <string name="accent_pine">Çam</string>
+    <string name="accent_plum">Erik</string>
+    <string name="achievements">Başarımlar</string>
+    <string name="action_done">Tamamla</string>
+    <string name="action_snooze_10">10 dk ertele</string>
+    <string name="action_snooze_60">1 saat ertele</string>
+    <string name="activity">Etkinlik, son 6 ay</string>
+    <string name="add">Ekle</string>
+    <string name="add_notes">Not ekle</string>
+    <string name="add_section">Bölüm ekle</string>
+    <string name="add_subtask">Alt görev ekle</string>
+    <string name="add_task">Görev ekle</string>
+    <string name="all">Tümü</string>
+    <string name="all_badges">Tümünü gör</string>
+    <string name="all_day_time">Saatsiz görevleri hatırlatma saati</string>
+    <string name="all_done">Hepsi tamam</string>
+    <string name="all_tasks">Tüm görevler</string>
+    <string name="ambience">Odak sesi</string>
+    <string name="ambience_fire">Şömine</string>
+    <string name="ambience_forest">Orman</string>
+    <string name="ambience_none">Sessiz</string>
+    <string name="ambience_rain">Yağmur</string>
+    <string name="ambience_snore">Miskin uykuda</string>
+    <string name="ambience_waves">Dalgalar</string>
+    <string name="any_date">Herhangi bir tarih</string>
+    <string name="appearance">Görünüm</string>
+    <string name="apply">Uygula</string>
+    <string name="auto_backup">Otomatik yedek</string>
+    <string name="auto_backup_every">Ne sıklıkla</string>
+    <string name="auto_backup_failed">Klasöre ulaşılamıyor. Ayarlar’dan yeniden seç.</string>
+    <string name="auto_backup_failed_title">Otomatik yedek alınamadı</string>
+    <string name="auto_backup_folder">Klasör</string>
+    <string name="auto_backup_last">Son yedek: %1$s</string>
+    <string name="auto_backup_started">Otomatik yedek açık. İlki kaydedildi.</string>
+    <string name="auto_backup_text">Seçtiğin klasöre kendiliğinden bir kopya kaydeder</string>
+    <string name="auto_start_next">Sonraki aşamayı otomatik başlat</string>
+    <string name="back">Geri</string>
+    <string name="backup_failed">Dosya kaydedilemedi</string>
+    <string name="backup_saved">Dosya kaydedildi</string>
+    <string name="badge_busy_day">Fazla mesai</string>
+    <string name="badge_busy_day_goal">Bir günde 10 görev bitir</string>
+    <string name="badge_busy_day_remark">Bir günde on iş. Biri seni durdursun. Ben değil, uzanıyorum.</string>
+    <string name="badge_decor_5">İç mimar</string>
+    <string name="badge_decor_5_goal">Miskin’in yerine 5 eşya al</string>
+    <string name="badge_decor_5_remark">Ev dayalı döşeli oldu. Artık hiç çıkmam.</string>
+    <string name="badge_early_5">Horozdan önce</string>
+    <string name="badge_early_5_goal">Sabah 8’den önce 5 görev bitir</string>
+    <string name="badge_early_5_remark">O saatte ben öbür tarafıma dönüyorum.</string>
+    <string name="badge_favor_days_7">Sağ kol</string>
+    <string name="badge_favor_days_7_goal">7 gün üç ricayı da yerine getir</string>
+    <string name="badge_favor_days_7_remark">Sen olmasan kim çalışacaktı? Ben değil.</string>
+    <string name="badge_favors_10">Hatır sayan</string>
+    <string name="badge_favors_10_goal">Miskin’in 10 ricasını yerine getir</string>
+    <string name="badge_favors_10_remark">On ricamı kırmadın. On birinciyi düşünüyorum.</string>
+    <string name="badge_first_task">İlk kıpırtı</string>
+    <string name="badge_first_task_goal">İlk görevini bitir</string>
+    <string name="badge_first_task_remark">Bir şey yaptın! İzlerken yoruldum.</string>
+    <string name="badge_focus_1">Gözünü kırpmadın</string>
+    <string name="badge_focus_10_hours">On saatlik dikkat</string>
+    <string name="badge_focus_10_hours_goal">Toplam 10 saat odaklan</string>
+    <string name="badge_focus_10_hours_remark">On saat! Benim bir şekerlemem kadar.</string>
+    <string name="badge_focus_1_goal">Odak sayacını bir kez kullan</string>
+    <string name="badge_focus_1_remark">Sen bir tur odaklandın, ben bir tur horladım.</string>
+    <string name="badge_goal_days_10">Hedef avcısı</string>
+    <string name="badge_goal_days_10_goal">Günlük hedefine 10 gün ulaş</string>
+    <string name="badge_goal_days_10_remark">On kez hedefe vardın. Ben hâlâ yoldayım.</string>
+    <string name="badge_great">Süper</string>
+    <string name="badge_habit_30">Artık huyun bu</string>
+    <string name="badge_habit_30_goal">Bir alışkanlığı 30 kez üst üste yap</string>
+    <string name="badge_habit_30_remark">Otuz kez üst üste! Ben bu istikrarı bir tek uykuda gösteriyorum.</string>
+    <string name="badge_habit_7">Kök saldın</string>
+    <string name="badge_habit_7_goal">Bir alışkanlığı 7 kez üst üste yap</string>
+    <string name="badge_habit_7_remark">Hiç aksatmadın. Ağaçlar seni kıskanıyor.</string>
+    <string name="badge_late_5">Baykuş vardiyası</string>
+    <string name="badge_late_5_goal">Gece 11’den sonra 5 görev bitir</string>
+    <string name="badge_late_5_remark">Sen gece çalışıyorsun. Ben gece uyuyorum. Gündüz de.</string>
+    <string name="badge_meals_10">Tam pansiyon</string>
+    <string name="badge_meals_10_goal">Miskin’e 10 kez yaprak ver</string>
+    <string name="badge_meals_10_remark">On yaprak yedim. Bahara kadar sindiririm.</string>
+    <string name="badge_outfits_5">Stil danışmanı</string>
+    <string name="badge_outfits_5_goal">Miskin’e 5 parça giysi al</string>
+    <string name="badge_outfits_5_remark">Hiçbir şey yapmamak için hiç bu kadar şık olmamıştım.</string>
+    <string name="badge_overdue_10">Geç olsun, güç olmasın</string>
+    <string name="badge_overdue_10_goal">Geciken 10 görevi bitir</string>
+    <string name="badge_overdue_10_remark">Geç ama bitti. Hayat felsefem bu.</string>
+    <string name="badge_plans_5">Planlı tembellik</string>
+    <string name="badge_plans_5_goal">5 ayrı gün gününü planla</string>
+    <string name="badge_plans_5_remark">Beş plan yaptın, hiçbirinde ben yokum. Kusursuz.</string>
+    <string name="badge_pokes_20">Dürtme uzmanı</string>
+    <string name="badge_pokes_20_goal">Miskin’i 20 kez dürt</string>
+    <string name="badge_pokes_20_remark">Yirmi kez dürttün, hâlâ kalkmadım. Berabere.</string>
+    <string name="badge_progress">%1$d / %2$d</string>
+    <string name="badge_rest_1">Resmî tembel</string>
+    <string name="badge_rest_1_goal">Bir tembellik izni kullan</string>
+    <string name="badge_rest_1_remark">Aramıza hoş geldin. Yastıklar solda.</string>
+    <string name="badge_stops_5">Mektup arkadaşı</string>
+    <string name="badge_stops_5_goal">Miskin deniz fenerine varana dek odaklan</string>
+    <string name="badge_stops_5_remark">Yazmaktan patim ağrıdı.</string>
+    <string name="badge_stops_all">Dünyanın ucuna</string>
+    <string name="badge_stops_all_goal">Miskin’i uzak adaya ulaştır</string>
+    <string name="badge_stops_all_remark">48 kilometre. Lütfen öteki tembel hayvanlara söyleme.</string>
+    <string name="badge_streak_3">Üç gün uyanık</string>
+    <string name="badge_streak_30">Dinlenmek nedir bilmez</string>
+    <string name="badge_streak_30_goal">30 gün üst üste görev bitir</string>
+    <string name="badge_streak_30_remark">Bir ay ara vermedin. Doktorum bunu bana yasakladı.</string>
+    <string name="badge_streak_3_goal">3 gün üst üste görev bitir</string>
+    <string name="badge_streak_3_remark">Üç gün aralıksız mı? Ben üç günde bir uyanırım.</string>
+    <string name="badge_streak_7">Haftalık mesai</string>
+    <string name="badge_streak_7_goal">7 gün üst üste görev bitir</string>
+    <string name="badge_streak_7_remark">Yedi gün! Pazar bile mi? Pazar bile.</string>
+    <string name="badge_tasks_10">Dal değiştirdin</string>
+    <string name="badge_tasks_100">Yüzler kulübü</string>
+    <string name="badge_tasks_100_goal">100 görev bitir</string>
+    <string name="badge_tasks_100_remark">Yüz iş! Kollarım alkışa yetişemedi.</string>
+    <string name="badge_tasks_10_goal">10 görev bitir</string>
+    <string name="badge_tasks_10_remark">On iş. Benim on yıllık planım bu.</string>
+    <string name="badge_tasks_50">Terledin mi sen?</string>
+    <string name="badge_tasks_500">Tembelliğe ihanet</string>
+    <string name="badge_tasks_500_goal">500 görev bitir</string>
+    <string name="badge_tasks_500_remark">Beş yüz. Artık aynı türden değiliz.</string>
+    <string name="badge_tasks_50_goal">50 görev bitir</string>
+    <string name="badge_tasks_50_remark">Elli iş. Ben otuza kadar sayıp uyudum.</string>
+    <string name="badge_unlocked">Başarım açıldı!</string>
+    <string name="badges_all">Hepsi tamam! Yapacak bir şey kalmadı. Gel, uzan.</string>
+    <string name="badges_count">%1$d / %2$d</string>
+    <string name="badges_many">Yarıyı geçtin. İyi olduğuna emin misin?</string>
+    <string name="badges_none">Henüz yok. Acele etme, benim de acelem yok.</string>
+    <string name="badges_some">Fena değil. Ben sayarken yoruldum.</string>
+    <string name="best_day">En verimli günün</string>
+    <string name="best_streak">En uzun seri</string>
+    <string name="best_time">En verimli vaktin</string>
+    <string name="board_hint">Her bölüm bir sütun olur. Şunlarla başlayabilirsin:</string>
+    <string name="break_over_text">Yeni tura hazır mısın?</string>
+    <string name="break_over_title">Mola bitti</string>
+    <string name="buy">Al</string>
+    <string name="by_list">Listelere göre tamamlanan, son 30 gün</string>
+    <string name="calendar">Takvim</string>
+    <string name="calendars_count">%2$d takvimden %1$d tanesi</string>
+    <string name="calendars_shown">Gösterilecek takvimler</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="card_address">Adres: masa başı, yine</string>
+    <string name="card_balloons">Yumuşak bir şeyin üstünde kestirecektim, havalandı. Manzara güzelmiş. Gözlerim kapalıydı.</string>
+    <string name="card_bridge">Köprünün ortasındayım. Bir salyangoz bana selektör yaptı. Şimdiki gençler…</string>
+    <string name="card_bus">Otobüs geldi, kolumu kaldırdım. Kolum havaya kalkana kadar otobüs emekli oldu.</string>
+    <string name="card_camp">Yıldızları saymaya çalıştım. Üçte uyuyakalmışım. Hayatımın en güzel gecesi.</string>
+    <string name="card_coast">Deniz! Bütün gün gidip geliyor. Bu enerji kimde var?</string>
+    <string name="card_gate">Evden çıktım! Yatağım buradan hâlâ görünüyor. Ne gündü ama. Şimdi bir hafta izinliyim.</string>
+    <string name="card_hint">Çevirmek için karta dokun</string>
+    <string name="card_island">Vardım. 48 kilometre; her metresi senin emeğin. Ben sadece yatma kısmını yaptım.</string>
+    <string name="card_mountain">Zirveye çıktım! Yani bir zirveye. Ötekiler yorucu görünüyordu.</string>
+    <string name="card_park">Bu bankla çok iyi anlaşıyoruz. İkimiz de salıdan beri kıpırdamadık.</string>
+    <string name="card_pond">Beni dört ördek solladı. En küçüğü “pardon” dedi. Hiç alınmadım.</string>
+    <string name="card_read">Oku</string>
+    <string name="card_signature">Miskin</string>
+    <string name="card_stamp">AĞIR POSTA</string>
+    <string name="card_to">Kime: çalışkan dostum</string>
+    <string name="card_turn">Çevir</string>
+    <string name="card_unread">Mektubun var</string>
+    <string name="channel_digest">Sabah özeti</string>
+    <string name="channel_focus_done">Odak süresi bitti</string>
+    <string name="channel_focus_running">Odak sayacı çalışıyor</string>
+    <string name="channel_habits">Alışkanlık hatırlatıcıları</string>
+    <string name="channel_tasks">Görev hatırlatıcıları</string>
+    <string name="chatter_never">Hiç, uyusun</string>
+    <string name="chatter_often">Çenesi düşük</string>
+    <string name="chatter_sometimes">Ara sıra</string>
+    <string name="clear">Temizle</string>
+    <string name="close">Kapat</string>
+    <string name="collapse">Daralt</string>
+    <string name="color_number">Renk %1$d</string>
+    <string name="complete">Tamamla</string>
+    <string name="complete_task">“%1$s” görevini tamamla</string>
+    <string name="completed">Tamamlanan</string>
+    <string name="completed_empty_text">Bitirdiğin görevler burada saklanır.</string>
+    <string name="completed_empty_title">Henüz tamamlanan görev yok</string>
+    <string name="completed_tasks">Tamamlanan görevler</string>
+    <string name="contains_text">İçinde geçen metin</string>
+    <string name="create_backup">Yedek oluştur</string>
+    <string name="created_on">Oluşturulma: %1$s</string>
+    <string name="current_streak">Güncel seri</string>
+    <string name="daily">Günlük</string>
+    <string name="daily_digest">Sabah özeti</string>
+    <string name="daily_digest_text">O gün yapılacakları tek bildirimde gösterir</string>
+    <string name="daily_goal">Günlük hedef (görev)</string>
+    <string name="data">Verilerin</string>
+    <string name="data_text">Her şey yalnızca bu cihazda saklanır. Başka telefona geçmek için yedek oluştur.</string>
+    <string name="date">Tarih</string>
+    <string name="day_empty_text">Bu güne görev eklemek için + düğmesine dokun.</string>
+    <string name="day_empty_title">Plan yok</string>
+    <string name="day_streak">Günlük seri</string>
+    <string name="decor_balloon">Balon</string>
+    <string name="decor_balloon_remark">İşe gidenlere yukarıdan el sallamak için.</string>
+    <string name="decor_bunting">Flama</string>
+    <string name="decor_bunting_remark">Neyi kutladığımızı kimse sormadı. Güzel.</string>
+    <string name="decor_clock">Durmuş saat</string>
+    <string name="decor_clock_remark">Günde iki kez doğruyu gösteriyor. Fazlasına gerek yok.</string>
+    <string name="decor_cushion">Minder</string>
+    <string name="decor_cushion_remark">Kariyerimin temeli bu minder.</string>
+    <string name="decor_kite">Uçurtma</string>
+    <string name="decor_kite_remark">Rüzgâr çalışıyor, alkışı ben alıyorum.</string>
+    <string name="decor_lantern">Fener</string>
+    <string name="decor_lantern_remark">Gece çalışmak isteyen olur diye. Ben değil tabii.</string>
+    <string name="decor_lights">Işık dizisi</string>
+    <string name="decor_lights_remark">Asması üç hafta sürdü. Rica ederim.</string>
+    <string name="decor_mug">Kupa</string>
+    <string name="decor_mug_remark">İçinde kahve var. Bana etki etmiyor.</string>
+    <string name="decor_plant">Saksı</string>
+    <string name="decor_plant_remark">Benden hızlı büyüyor. Rekabete girmiyorum.</string>
+    <string name="decor_radio">Radyo</string>
+    <string name="decor_radio_remark">Tek kanal çekiyor: yağmur sesi.</string>
+    <string name="decor_shown">Yerinde</string>
+    <string name="decor_snail">Salyangoz</string>
+    <string name="decor_snail_remark">Asistanım. Biraz aceleci ama idare ediyoruz.</string>
+    <string name="decor_statue">Heykelim</string>
+    <string name="decor_statue_remark">En iyi hareketimi yakalamışlar: hareketsizlik.</string>
+    <string name="decor_stored">Tavan arasında</string>
+    <string name="decrease">Azalt</string>
+    <string name="default_reminder">Saatli görevlerde hatırlatıcı</string>
+    <string name="delete">Sil</string>
+    <string name="delete_forever">Kalıcı olarak sil</string>
+    <string name="delete_habit_text">Geçmişi de silinir. Bu işlem geri alınamaz.</string>
+    <string name="delete_habit_title">“%1$s” silinsin mi?</string>
+    <string name="delete_list_empty_text">İçindeki tamamlanmış görevler gelen kutusuna taşınır.</string>
+    <string name="delete_list_title">“%1$s” silinsin mi?</string>
+    <string name="delete_section_text">İçindeki görevler listede kalır.</string>
+    <string name="delete_tag_text">Etiket tüm görevlerden kaldırılır. Görevler silinmez.</string>
+    <string name="delete_tag_title">“%1$s” silinsin mi?</string>
+    <string name="delete_tasks_too">Görevleri de sil</string>
+    <string name="digest_time">Özet saati</string>
+    <string name="digest_title">Bugünün planı</string>
+    <string name="distance_from_home">Eve uzaklık: %1$s</string>
+    <string name="distance_km">%1$s km</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="done_of_total">%1$d / %2$d tamamlandı</string>
+    <string name="duplicate">Kopyala</string>
+    <string name="duration">Süre</string>
+    <string name="duration_hours">%1$d sa</string>
+    <string name="duration_hours_minutes">%1$d sa %2$d dk</string>
+    <string name="duration_less">Azalt</string>
+    <string name="duration_minutes">%1$d dk</string>
+    <string name="duration_more">Artır</string>
+    <string name="dynamic_color">Duvar kâğıdı renklerini kullan</string>
+    <string name="dynamic_color_text">Material You</string>
+    <string name="edit">Düzenle</string>
+    <string name="edit_filter">Filtreyi düzenle</string>
+    <string name="edit_habit">Alışkanlığı düzenle</string>
+    <string name="edit_list">Listeyi düzenle</string>
+    <string name="edit_tag">Etiketi düzenle</string>
+    <string name="empty_trash">Boşalt</string>
+    <string name="event">Takvim etkinliği</string>
+    <string name="event_all_day">Tüm gün</string>
+    <string name="event_untitled">Adsız etkinlik</string>
+    <string name="events_connect">Takvimimi göster</string>
+    <string name="events_denied">Takvime erişim olmadan etkinlikler gösterilemez. İzni sistem ayarlarından verebilirsin.</string>
+    <string name="events_offer">Telefonundaki takvimin etkinlikleri de burada görünebilir.</string>
+    <string name="events_offer_mascot">Telefonundaki takvimi de buraya koyabilirim. Toplantılara katılmam ama.</string>
+    <string name="expand">Genişlet</string>
+    <string name="export_csv">Görevleri CSV olarak dışa aktar</string>
+    <string name="favor_before_noon">Öğleden önce bir iş bitir</string>
+    <string name="favor_before_noon_remark">Ben o saatte uyuyorum, beni sen temsil et.</string>
+    <string name="favor_feed">Miskin’e yaprak ver</string>
+    <string name="favor_feed_remark">Listenin en önemli maddesi bu.</string>
+    <string name="favor_finish_3">Üç iş bitir</string>
+    <string name="favor_finish_3_remark">Dördüncüyü istemeye yüzüm yok.</string>
+    <string name="favor_focus">25 dakika odaklan</string>
+    <string name="favor_focus_remark">Ben de gözlerim kapalı destek olurum.</string>
+    <string name="favor_habit">Bir alışkanlığı tamamla</string>
+    <string name="favor_habit_remark">Benim tek alışkanlığım uyku. Onu tamamladım.</string>
+    <string name="favor_important">Önemli bir iş bitir</string>
+    <string name="favor_important_remark">Önemlisi sende dursun. Bende hiçbiri durmasın.</string>
+    <string name="favor_late">Gecikmiş bir iş bitir</string>
+    <string name="favor_late_remark">Geç gelen işi severim, kendimden bilirim.</string>
+    <string name="favor_none">Bugün rica yok. İstemek de iş sonuçta.</string>
+    <string name="favor_plan">Gününü planla</string>
+    <string name="favor_plan_remark">Planda bana iş çıkmasın yeter.</string>
+    <string name="favors">Miskin’in ricaları</string>
+    <string name="feed">Yaprak ver</string>
+    <string name="filters">Filtreler</string>
+    <string name="filters_hint">Sık kullandığın aramayı kaydet; örneğin “bu hafta, yüksek öncelik”.</string>
+    <string name="fix">Düzelt</string>
+    <string name="flow">Akış</string>
+    <string name="flow_earlier">15 dakika erkene al</string>
+    <string name="flow_fit">Yerleştir</string>
+    <string name="flow_fit_mascot">Miskin yerleştirsin</string>
+    <string name="flow_full">Bu günde boş yer kalmadı</string>
+    <string name="flow_later">15 dakika sonraya al</string>
+    <string name="flow_list">Liste</string>
+    <string name="flow_load">%1$s iş · %2$s boş</string>
+    <string name="focus">Odak</string>
+    <string name="focus_choose_task">Görev seç</string>
+    <string name="focus_length">Odak (dk)</string>
+    <string name="focus_no_task">Görev yok</string>
+    <string name="focus_over_text">Şimdi mola zamanı.</string>
+    <string name="focus_over_title">Odak turu bitti</string>
+    <string name="focus_pause">Duraklat</string>
+    <string name="focus_reset">Sıfırla</string>
+    <string name="focus_skip">Atla</string>
+    <string name="focus_start">Başlat</string>
+    <string name="focus_this_week">Odak, 7 gün</string>
+    <string name="focus_time">Odak süresi</string>
+    <string name="focused_today">Bugün odaklanılan</string>
+    <string name="furniture">Eşyalar</string>
+    <string name="habit_days">Şu günlerde</string>
+    <string name="habit_name">Alışkanlık</string>
+    <string name="habit_notification">Bugünün adımını atma zamanı.</string>
+    <string name="habit_target">Günde kaç kez</string>
+    <string name="habits">Alışkanlık</string>
+    <string name="habits_empty_text">Düzenli yapmak istediklerini takip et, serinin uzamasını izle.</string>
+    <string name="habits_empty_title">Küçük bir adımla başla</string>
+    <string name="has_notes">Notu var</string>
+    <string name="has_reminder">Hatırlatıcısı var</string>
+    <string name="heatmap_description">Son 15 haftada %1$d gün tamamlandı</string>
+    <string name="ignore_token">Metin olarak bırak</string>
+    <string name="inbox">Gelen kutusu</string>
+    <string name="increase">Artır</string>
+    <string name="journey">Miskin’in yolculuğu</string>
+    <string name="journey_done">Vardı. Dönmeye de niyeti yok.</string>
+    <string name="journey_home">Ev</string>
+    <string name="journey_next">%1$s: %2$s kaldı</string>
+    <string name="journey_none">Sen odaklandıkça yürür. Şimdilik çantasını topladı.</string>
+    <string name="journey_text">Sen odaklanırken bu kadar yürüdü. Dakikada dört metre: azami hızı bu.</string>
+    <string name="language">Dil</string>
+    <string name="last_30_days">Son 30 gün</string>
+    <string name="later">Daha sonra</string>
+    <string name="leaves_badge">Her başarım</string>
+    <string name="leaves_favor">Her rica</string>
+    <string name="leaves_focus">Her %1$d dakika odak</string>
+    <string name="leaves_habit">Bir günlük alışkanlık</string>
+    <string name="leaves_task">Biten her görev</string>
+    <string name="leaves_title">Yaprak nereden gelir?</string>
+    <string name="leaves_won">+ %1$s</string>
+    <string name="less">Az</string>
+    <string name="list">Liste</string>
+    <string name="list_empty_text">İlk görevi eklemek için + düğmesine dokun.</string>
+    <string name="list_empty_title">Açık görev yok</string>
+    <string name="lists">Listeler</string>
+    <string name="lists_hint">Görevleri iş, ev gibi alanlara ya da projelere ayır.</string>
+    <string name="long_break_length">Uzun mola (dk)</string>
+    <string name="mascot_add_widget">Widget ekle</string>
+    <string name="mascot_and_sounds">Maskot ve sesler</string>
+    <string name="mascot_chatter">Ne sıklıkta lafa karışsın</string>
+    <string name="mascot_deal">Anlaştık</string>
+    <string name="mascot_intro_1">Selam, ben Miskin. Verimlilik koçunum. Evet, tembel hayvanım. Başka başvuran olmamış.</string>
+    <string name="mascot_intro_2">İş bölümü şöyle: görevleri sen yaparsın, uykuyu ben uyurum. Çok konuşursam Ayarlar’dan susturabilirsin.</string>
+    <string name="mascot_name">Miskin</string>
+    <string name="mascot_nice_to_meet_you">Memnun oldum</string>
+    <string name="mascot_poke">Dürt</string>
+    <string name="mascot_promoted">Sen çalıştın, ben terfi ettim. Bundan sonra unvanım “%1$s”. Beni tebrik edebilirsin.</string>
+    <string name="mascot_quote">“%1$s”</string>
+    <string name="mascot_text">Dünyanın en az çalışan verimlilik koçu</string>
+    <string name="mascot_to_home">Miskin’i ana ekrana koy</string>
+    <string name="mascot_to_home_text">Uygulamayı açmanı beklemesine gerek kalmaz.</string>
+    <string name="mascot_try">Dene</string>
+    <string name="mascot_visit">Bir bak</string>
+    <string name="mascot_widget_description">Miskin bir gözüyle gününü izler. Öbür gözü kapalı.</string>
+    <string name="mascot_widget_preview">İlk adım senden, alkış benden.</string>
+    <string name="matrix">Matris</string>
+    <string name="matrix_empty">Boş</string>
+    <string name="matrix_hint">Önemli: orta veya yüksek öncelik. Acil: iki gün içinde.</string>
+    <string name="message_completed">Görev tamamlandı</string>
+    <string name="message_duration">Süre değişti</string>
+    <string name="monthly">Aylık</string>
+    <string name="more">Diğer seçenekler</string>
+    <string name="more_activity">Çok</string>
+    <string name="move_down">Aşağı taşı</string>
+    <string name="move_left">Sola taşı</string>
+    <string name="move_right">Sağa taşı</string>
+    <string name="move_to_inbox">Gelen kutusuna taşı</string>
+    <string name="move_to_list">Listeye taşı</string>
+    <string name="move_to_section">%1$s bölümüne taşı</string>
+    <string name="move_to_today">Bugüne taşı</string>
+    <string name="move_up">Yukarı taşı</string>
+    <string name="my_lists">Listelerim</string>
+    <string name="name">Ad</string>
+    <string name="name_taken">Bu ad zaten kullanılıyor</string>
+    <string name="new_filter">Yeni filtre</string>
+    <string name="new_habit">Yeni alışkanlık</string>
+    <string name="new_list">Yeni liste</string>
+    <string name="new_list_named">Yeni liste: %1$s</string>
+    <string name="new_tag">Yeni etiket</string>
+    <string name="next">Sonraki</string>
+    <string name="next_month_range">Bir ay içinde</string>
+    <string name="next_seven_days">7 gün içinde</string>
+    <string name="next_week">Haftaya</string>
+    <string name="no_date">Tarihsiz</string>
+    <string name="no_section">Bölümsüz</string>
+    <string name="no_thanks">Hayır, teşekkürler</string>
+    <string name="none">Yok</string>
+    <string name="notifications_off">Bildirimler kapalı, hatırlatıcılar gösterilemiyor.</string>
+    <string name="ok">Tamam</string>
+    <string name="outfit_beanie">Bere</string>
+    <string name="outfit_beanie_remark">Ofiste de takılabilen uyku başlığı.</string>
+    <string name="outfit_bow_tie">Papyon</string>
+    <string name="outfit_bow_tie_remark">Özel bir davet için: önce yemek, sonra uyku.</string>
+    <string name="outfit_cap">Kep</string>
+    <string name="outfit_cap_remark">Kapalı gözlerime güneş gelmesin diye.</string>
+    <string name="outfit_crown">Taç</string>
+    <string name="outfit_crown_remark">Bu baş çok ağırlaştı, bir yastığa koymam lazım.</string>
+    <string name="outfit_flower">Çiçek</string>
+    <string name="outfit_flower_remark">Koparmadım. Kıpırdamadan durdum, kendisi çıktı.</string>
+    <string name="outfit_glasses">Gözlük</string>
+    <string name="outfit_glasses_remark">Artık listeni net görüyorum. Keşke görmeseydim.</string>
+    <string name="outfit_headband">Saç bandı</string>
+    <string name="outfit_headband_remark">Spor için. Hiç yapmadım ama hazırım.</string>
+    <string name="outfit_headphones">Kulaklık</string>
+    <string name="outfit_headphones_remark">Müzik çalmıyor. Kimse iş söylemesin diye takıyorum.</string>
+    <string name="outfit_heart_glasses">Kalpli gözlük</string>
+    <string name="outfit_heart_glasses_remark">Yastığıma hep bu gözle bakıyorum.</string>
+    <string name="outfit_medal">Madalya</string>
+    <string name="outfit_medal_remark">Uyku birinciliği. Diğerleri törene uyanamadı.</string>
+    <string name="outfit_monocle">Tek gözlük</string>
+    <string name="outfit_monocle_remark">Yarım gözlük, yarım zahmet.</string>
+    <string name="outfit_owned">Dolapta</string>
+    <string name="outfit_scarf">Atkı</string>
+    <string name="outfit_scarf_remark">Dışarıda giyilebilen battaniye. Çok mantıklı.</string>
+    <string name="outfit_top_hat">Silindir şapka</string>
+    <string name="outfit_top_hat_remark">Yine hiçbir şey yapmıyorum ama artık şık yapıyorum.</string>
+    <string name="outfit_whistle">Düdük</string>
+    <string name="outfit_whistle_remark">Koçluk aksesuarı. Çalmak çok yorucu, asılı dursun.</string>
+    <string name="outfit_worn">Üstünde</string>
+    <string name="overdue">Gecikmiş</string>
+    <string name="part_afternoon">Öğleden sonra</string>
+    <string name="part_evening">Akşam</string>
+    <string name="part_morning">Sabah</string>
+    <string name="part_night">Gece</string>
+    <string name="percent">%%%1$d</string>
+    <string name="phase_focus">Odaklan</string>
+    <string name="phase_long_break">Uzun mola</string>
+    <string name="phase_short_break">Kısa mola</string>
+    <string name="phone_calendar">Telefon takvimi</string>
+    <string name="phone_calendar_text">Etkinliklerini işlerinin yanında gösterir. Yalnızca okur, hiçbir şeyi değiştirmez.</string>
+    <string name="pin">Sabitle</string>
+    <string name="pinned">Sabitlenmiş</string>
+    <string name="plan_already_done">Zaten bitti</string>
+    <string name="plan_day">Günü planla</string>
+    <string name="plan_done_none">Bugün için görev yok</string>
+    <string name="plan_done_title">Günün planı hazır</string>
+    <string name="plan_empty_text">Geciken ya da gün bekleyen görev yok.</string>
+    <string name="plan_empty_title">Dağıtılacak iş yok</string>
+    <string name="plan_next_turn">Sonraki: %1$s</string>
+    <string name="plan_other_day">Başka gün</string>
+    <string name="plan_someday">Bir gün</string>
+    <string name="plan_start_day">Başlayalım</string>
+    <string name="plan_to_flow">Saatlere yerleştir</string>
+    <string name="previous">Önceki</string>
+    <string name="priority">Öncelik</string>
+    <string name="priority_high">Yüksek öncelik</string>
+    <string name="priority_low">Düşük öncelik</string>
+    <string name="priority_medium">Orta öncelik</string>
+    <string name="priority_none">Önceliksiz</string>
+    <string name="put_back">Geri koy</string>
+    <string name="quadrant_delegate">Hızlıca hallet</string>
+    <string name="quadrant_delegate_text">Acil, önemli değil</string>
+    <string name="quadrant_do">Hemen yap</string>
+    <string name="quadrant_do_text">Acil ve önemli</string>
+    <string name="quadrant_drop">Gözden geçir</string>
+    <string name="quadrant_drop_text">Acil de önemli de değil</string>
+    <string name="quadrant_schedule">Planla</string>
+    <string name="quadrant_schedule_text">Önemli, acil değil</string>
+    <string name="quick_add_hint">Yarın 9:00 kirayı öde #ev !1</string>
+    <string name="rank_branch">Dal sorumlusu</string>
+    <string name="rank_breaks">Mola müdürü</string>
+    <string name="rank_chief">Yönetim Kurulu Baş Esneyeni</string>
+    <string name="rank_consultant">Şekerleme danışmanı</string>
+    <string name="rank_delays">Erteleme direktörü</string>
+    <string name="rank_label">Miskin’in unvanı</string>
+    <string name="rank_napper">Kıdemli uykucu</string>
+    <string name="rank_top">Zirve burası. Tırmanan sen, oturan ben.</string>
+    <string name="rank_trainee">Stajyer tembel</string>
+    <string name="rank_vice">Hiçbir şey genel müdür yardımcısı</string>
+    <string name="reminder">Hatırlatıcı</string>
+    <string name="reminder_on_time">Tam zamanında</string>
+    <string name="reminders">Hatırlatıcılar</string>
+    <string name="reminders_may_be_late">Hatırlatıcılar gecikebilir. Zamanında gelmeleri için tam alarmlara izin ver.</string>
+    <string name="rename">Yeniden adlandır</string>
+    <string name="reorder">Sıralamak için sürükle</string>
+    <string name="repeat">Tekrar</string>
+    <string name="repeat_after_count">Belirli sayıdan sonra</string>
+    <string name="repeat_count">Kaç kez</string>
+    <string name="repeat_daily">Her gün</string>
+    <string name="repeat_ends">Bitiş</string>
+    <string name="repeat_from_completion">Tamamlandığı günden itibaren say</string>
+    <string name="repeat_interval">Aralık</string>
+    <string name="repeat_monthly">Her ay</string>
+    <string name="repeat_never">Hiçbir zaman</string>
+    <string name="repeat_on_date">Bir tarihte</string>
+    <string name="repeat_on_days">Her %1$s</string>
+    <string name="repeat_once">1 kez</string>
+    <string name="repeat_until">%1$s tarihine kadar</string>
+    <string name="repeat_weekly">Her hafta</string>
+    <string name="repeat_workdays">Hafta içi her gün</string>
+    <string name="repeat_yearly">Her yıl</string>
+    <string name="repeats">Tekrarlanıyor</string>
+    <string name="reschedule">Ertele</string>
+    <string name="rest_buy">İzin al</string>
+    <string name="rest_cancel">İzni iptal et</string>
+    <string name="rest_last">Son izin günün: %1$s</string>
+    <string name="rest_none">Hiç iznin kalmadı</string>
+    <string name="rest_text">Boş geçen bir gün serini bozmaz. Evrakı ben imzalarım.</string>
+    <string name="rest_title">Tembellik izni</string>
+    <string name="rest_today">Bugün izinliyim</string>
+    <string name="rest_today_on">Bugün izinlisin. Seninle gurur duyuyorum.</string>
+    <string name="restore">Geri yükle</string>
+    <string name="restore_backup">Yedeği geri yükle</string>
+    <string name="restore_confirm">Değiştir</string>
+    <string name="restore_done">Yedek geri yüklendi</string>
+    <string name="restore_failed">Yedek geri yüklenemedi. Mevcut verilerin değişmedi.</string>
+    <string name="restore_unreadable">Bu dosya bir TodoApp yedeği değil</string>
+    <string name="room">Miskin’in yeri</string>
+    <string name="rounds">Uzun moladan önceki tur</string>
+    <string name="rounds_today">Bugünkü tur</string>
+    <string name="save">Kaydet</string>
+    <string name="save_as_filter">Filtre olarak kaydet</string>
+    <string name="save_as_template">Şablon olarak kaydet</string>
+    <string name="search">Ara</string>
+    <string name="search_empty_text">Daha az kelime dene ya da bir filtreyi kaldır.</string>
+    <string name="search_empty_title">Sonuç yok</string>
+    <string name="search_hint">Görevlerde ara</string>
+    <string name="search_start_text">Başlık, not, alt görev, etiket ve listelerin hepsinde aranır.</string>
+    <string name="search_start_title">Ne arıyorsun?</string>
+    <string name="section">Bölüm</string>
+    <string name="settings">Ayarlar</string>
+    <string name="share">Paylaş</string>
+    <string name="short_break_length">Kısa mola (dk)</string>
+    <string name="shortcut_focus">Odaklan</string>
+    <string name="show_board">Pano olarak göster</string>
+    <string name="show_completed_today">Bugün ekranında tamamlananları göster</string>
+    <string name="show_list">Liste olarak göster</string>
+    <string name="show_month">Ayı göster</string>
+    <string name="show_week">Haftayı göster</string>
+    <string name="sort">Sırala</string>
+    <string name="sort_created">En yeni önce</string>
+    <string name="sort_due">Tarih</string>
+    <string name="sort_manual">Kendi sıram</string>
+    <string name="sort_priority">Öncelik</string>
+    <string name="sort_title">Ad</string>
+    <string name="sounds">Sesler</string>
+    <string name="sounds_text">Telefon sessizdeyken çalmaz</string>
+    <string name="start_focus">Odak sayacını başlat</string>
+    <string name="stats">İstatistik</string>
+    <string name="stats_report">Haftalık rapor</string>
+    <string name="stop_balloons">Balonlar vadisi</string>
+    <string name="stop_bridge">Köprü</string>
+    <string name="stop_bus">Otobüs durağı</string>
+    <string name="stop_camp">Yıldızların altı</string>
+    <string name="stop_coast">Deniz feneri</string>
+    <string name="stop_gate">Bahçe kapısı</string>
+    <string name="stop_island">Uzak ada</string>
+    <string name="stop_mountain">Zirve</string>
+    <string name="stop_park">Park bankı</string>
+    <string name="stop_pond">Ördekli göl</string>
+    <string name="story">Haftanın hikâyesi</string>
+    <string name="story_best_day">En iyi günün</string>
+    <string name="story_intro">Geçen haftana birlikte bakalım.</string>
+    <string name="story_intro_now">Bu haftana, şu ana kadarına bakalım.</string>
+    <string name="story_next">Sonraki sayfa</string>
+    <string name="story_open">Anlat bakalım</string>
+    <string name="story_same">Önceki haftayla tıpatıp aynı</string>
+    <string name="story_title">Haftanın unvanı</string>
+    <string name="story_top_list">En çok emek verdiğin</string>
+    <string name="story_walked">Miskin bu sürede %1$s yürüdü</string>
+    <string name="streak_alert">Seri uyarısı</string>
+    <string name="streak_alert_text">Akşam olmuş, hiçbir iş bitmemiş ve serin bozulacaksa</string>
+    <string name="streak_at_risk_text">Tek bir iş bitirirsen devam eder.</string>
+    <string name="subtask">Alt görev</string>
+    <string name="subtasks">Alt görevler</string>
+    <string name="system_default">Sistem varsayılanı</string>
+    <string name="tags">Etiketler</string>
+    <string name="tags_hint">Görev eklerken # yazarak oluşturabilirsin.</string>
+    <string name="task_name">Görev adı</string>
+    <string name="tasks">Görevler</string>
+    <string name="template_delete_text">Bu şablonla oluşturduğun görevler kalır.</string>
+    <string name="template_deleted">Şablon silindi</string>
+    <string name="template_save_text">Görevler alt görevleri, süreleri ve bölümleriyle saklanır. Tarihler, şablonu kullandığın güne göre kayar.</string>
+    <string name="template_saved">Şablon kaydedildi</string>
+    <string name="template_start">İlk gün</string>
+    <string name="template_target">Nereye eklensin</string>
+    <string name="template_with_completed">Biten görevleri de ekle</string>
+    <string name="templates">Şablonlar</string>
+    <string name="templates_empty_text">Bir listenin menüsünden “Şablon olarak kaydet”i seç.</string>
+    <string name="templates_empty_title">Henüz kendi şablonun yok</string>
+    <string name="templates_own">Şablonlarım</string>
+    <string name="templates_ready">Hazır şablonlar</string>
+    <string name="theme">Tema</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_light">Açık</string>
+    <string name="this_week">Son 7 gün</string>
+    <string name="time">Saat</string>
+    <string name="time_range">%1$s–%2$s</string>
+    <string name="tip_achievements">Başarım topluyorsun, haberin var mı? Bende de bir tane var: katılım belgesi.</string>
+    <string name="tip_backup">Bunca işi bir daha yapmak istemezsin. Ayarlar’dan otomatik yedeği aç, ben uyurken çalışır.</string>
+    <string name="tip_day_off">Günlerdir çalışıyorsun, izlerken yoruldum. Yerimde sana bir izin kâğıdı var.</string>
+    <string name="tip_digest">Sabah özetini aç, günün planı ayağına gelsin. Yataktan kalkmadan okunuyor, denedim.</string>
+    <string name="tip_events">Telefon takvimindeki toplantılar da işlerinin arasında durabilir. Benim toplantıyla tek ilişkim uzaktan bakmak.</string>
+    <string name="tip_flow">Bugünün işlerini saat saat dizebilirim. Dizmesi benden, yapması senden.</string>
+    <string name="tip_focus">Odak sayacını başlat: sen çalış, ben uyuyayım. İyi ekip oluruz.</string>
+    <string name="tip_habits">Her gün yaptığın bir şey var mı? Alışkanlık olarak ekle, seri yap. Benimki uyku: 4.380 gün.</string>
+    <string name="tip_plan">Ortada kalmış işler var. Ben tek tek göstereyim, sen “bugün” ya da “yarın” de. Bildiğim en az yorucu yöntem.</string>
+    <string name="tip_room">Bitirdiğin her iş yaprak kazandırıyor. Sen çalışıyorsun, ben giyiniyorum. Bence adil. Yerime bir uğra.</string>
+    <string name="tip_select_many">Bir göreve uzun bas, birkaçını birden seç. Tek tek uğraşmak bana göre değil.</string>
+    <string name="tip_stats">Ne kadar çalıştığını gösteren grafikler var. Benimki dümdüz, çok huzurlu.</string>
+    <string name="tip_swipe">Görevi sağa kaydır, biter. Sola kaydır, ertelenir. Hangisini kullandığımı tahmin et.</string>
+    <string name="tip_type_dates">Tarih seçmekle uğraşma. “Yarın 9’da dişçi” yaz, uygulama anlar. Az dokunuş, çok uyku.</string>
+    <string name="tip_widget">Uygulamayı açmaya üşenenler için ana ekran widget’ı var. Üstüme alındım.</string>
+    <string name="today">Bugün</string>
+    <string name="today_day_off">Bugün izinlisin, bunlar bekler.</string>
+    <string name="today_empty_text">Plan eklemek için + düğmesine dokun ya da boş vaktin tadını çıkar.</string>
+    <string name="today_empty_title">Bugün yapılacak bir şey yok</string>
+    <string name="tomorrow">Yarın</string>
+    <string name="trash">Çöp kutusu</string>
+    <string name="trash_empty_title">Çöp kutusu boş</string>
+    <string name="trash_hint">Silinen görevler 30 gün saklanır.</string>
+    <string name="undo">Geri al</string>
+    <string name="unlocked">Açıldı</string>
+    <string name="unlocked_on">Açılma: %1$s</string>
+    <string name="unpin">Sabitlemeyi kaldır</string>
+    <string name="upcoming_repeats">Yaklaşan tekrarlar</string>
+    <string name="version">Sürüm %1$s</string>
+    <string name="voice_input">Sesle ekle</string>
+    <string name="voice_unavailable">Bu cihazda sesle giriş kullanılamıyor</string>
+    <string name="wardrobe">Dolap</string>
+    <string name="week_bird">Sabah insanı</string>
+    <string name="week_bird_text">İşler en çok öğleden önce bitti.</string>
+    <string name="week_calm">Sakin güç</string>
+    <string name="week_calm_text">Telaş yok, gürültü yok, işler yürüdü.</string>
+    <string name="week_focused">Derin dalgıç</string>
+    <string name="week_focused_text">Beş saatten fazla gerçek odak.</string>
+    <string name="week_habits">Alışkanlık ustası</string>
+    <string name="week_habits_text">Neredeyse hiçbir alışkanlık aksamadı.</string>
+    <string name="week_owl">Gece kuşu</string>
+    <string name="week_owl_text">İşler en çok herkes uyurken bitti.</string>
+    <string name="week_rested">Tam dinlenmiş</string>
+    <string name="week_rested_text">Hiçbir iş bitmedi. Böyle haftalar da olur.</string>
+    <string name="week_rising">Yükselişte</string>
+    <string name="week_rising_text">Bir önceki haftadan daha fazlası.</string>
+    <string name="week_same">Önceki haftayla aynı</string>
+    <string name="week_sprinter">Tek günde şampiyon</string>
+    <string name="week_sprinter_text">Haftanın yarısı tek bir güne sığdı.</string>
+    <string name="week_start">Haftanın ilk günü</string>
+    <string name="week_steady">Saat gibi</string>
+    <string name="week_steady_text">Her gün en az bir iş bitti.</string>
+    <string name="weekend">Hafta sonu</string>
+    <string name="weekly">Haftalık</string>
+    <string name="widget_description">Bugünün görevleri ana ekranında</string>
+    <string name="widget_sample_1">Çiçekleri sula</string>
+    <string name="widget_sample_2">Annemi ara</string>
+    <string name="widget_sample_3">Yürüyüşe çık</string>
+    <string name="yearly">Yıllık</string>
+    <string name="yesterday">Dün</string>
+    <plurals name="active_days">
+        <item quantity="one">%1$d aktif gün</item>
+        <item quantity="other">%1$d aktif gün</item>
+    </plurals>
+    <plurals name="add_tasks">
+        <item quantity="one">%1$d görev ekle</item>
+        <item quantity="other">%1$d görev ekle</item>
+    </plurals>
+    <plurals name="cards_new">
+        <item quantity="one">%1$d yeni</item>
+        <item quantity="other">%1$d yeni</item>
+    </plurals>
+    <plurals name="daily_goal_text">
+        <item quantity="one">Günlük hedef: %1$d görev</item>
+        <item quantity="other">Günlük hedef: %1$d görev</item>
+    </plurals>
+    <plurals name="delete_forever_text">
+        <item quantity="one">%1$d görev silinecek. Bu işlem geri alınamaz.</item>
+        <item quantity="other">%1$d görev silinecek. Bu işlem geri alınamaz.</item>
+    </plurals>
+    <plurals name="delete_list_text">
+        <item quantity="one">İçinde %1$d açık görev var. Bunlar ne olsun?</item>
+        <item quantity="other">İçinde %1$d açık görev var. Bunlar ne olsun?</item>
+    </plurals>
+    <plurals name="digest_overdue">
+        <item quantity="one">%1$d gecikmiş</item>
+        <item quantity="other">%1$d gecikmiş</item>
+    </plurals>
+    <plurals name="digest_today">
+        <item quantity="one">Bugün %1$d görev</item>
+        <item quantity="other">Bugün %1$d görev</item>
+    </plurals>
+    <plurals name="done_today">
+        <item quantity="one">Bugün %1$d görev bitti</item>
+        <item quantity="other">Bugün %1$d görev bitti</item>
+    </plurals>
+    <plurals name="flow_left">
+        <item quantity="one">%1$d iş güne sığmadı. Ben buna işaret derim.</item>
+        <item quantity="other">%1$d iş güne sığmadı. Ben buna işaret derim.</item>
+    </plurals>
+    <plurals name="flow_untimed">
+        <item quantity="one">%1$d görevin saati yok</item>
+        <item quantity="other">%1$d görevin saati yok</item>
+    </plurals>
+    <plurals name="focus_rounds">
+        <item quantity="one">yaklaşık %1$d tur</item>
+        <item quantity="other">yaklaşık %1$d tur</item>
+    </plurals>
+    <plurals name="journey_focus">
+        <item quantity="one">%1$d dk odak</item>
+        <item quantity="other">%1$d dk odak</item>
+    </plurals>
+    <plurals name="last_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="leaves">
+        <item quantity="one">%1$d yaprak</item>
+        <item quantity="other">%1$d yaprak</item>
+    </plurals>
+    <plurals name="leaves_missing">
+        <item quantity="one">%1$d yaprak daha lazım</item>
+        <item quantity="other">%1$d yaprak daha lazım</item>
+    </plurals>
+    <plurals name="mascot_mail">
+        <item quantity="one">Sen odaklanırken biraz yürüdüm. Sana %1$d kartpostal attım.</item>
+        <item quantity="other">Sen odaklanırken biraz yürüdüm. Sana %1$d kartpostal attım.</item>
+    </plurals>
+    <plurals name="mascot_many">
+        <item quantity="one">Bugüne %1$d görev mi? Listeyi okurken uyuyakaldım. Birkaçını yarına at, kimseye söylemem.</item>
+        <item quantity="other">Bugüne %1$d görev mi? Listeyi okurken uyuyakaldım. Birkaçını yarına at, kimseye söylemem.</item>
+    </plurals>
+    <plurals name="mascot_overdue">
+        <item quantity="one">Geciken %1$d görev var. Ben olsam görmezden gelirdim ama sen benden iyisin.</item>
+        <item quantity="other">Geciken %1$d görev var. Ben olsam görmezden gelirdim ama sen benden iyisin.</item>
+    </plurals>
+    <plurals name="mascot_rested">
+        <item quantity="one">Dün hiçbir şey yapmadın. İzin kâğıdını ben imzaladım, serin bozulmadı.</item>
+        <item quantity="other">%1$d gün hiçbir şey yapmadın. Gurur duydum. İzinleri ben imzaladım, serin bozulmadı.</item>
+    </plurals>
+    <plurals name="mascot_week">
+        <item quantity="one">Geçen hafta %1$d iş bitirdin. Ben 112 saat uyudum. İkimiz de hedefi tutturduk.</item>
+        <item quantity="other">Geçen hafta %1$d iş bitirdin. Ben 112 saat uyudum. İkimiz de hedefi tutturduk.</item>
+    </plurals>
+    <plurals name="message_completed">
+        <item quantity="one">%1$d görev tamamlandı</item>
+        <item quantity="other">%1$d görev tamamlandı</item>
+    </plurals>
+    <plurals name="message_deleted">
+        <item quantity="one">%1$d görev çöp kutusuna taşındı</item>
+        <item quantity="other">%1$d görev çöp kutusuna taşındı</item>
+    </plurals>
+    <plurals name="message_moved">
+        <item quantity="one">%1$d görev taşındı</item>
+        <item quantity="other">%1$d görev taşındı</item>
+    </plurals>
+    <plurals name="message_rescheduled">
+        <item quantity="one">%1$d görevin tarihi değişti</item>
+        <item quantity="other">%1$d görevin tarihi değişti</item>
+    </plurals>
+    <plurals name="message_timed">
+        <item quantity="one">%1$d görev saatine yerleşti</item>
+        <item quantity="other">%1$d görev saatine yerleşti</item>
+    </plurals>
+    <plurals name="plan_done_text">
+        <item quantity="one">Bugün %1$d görevin var</item>
+        <item quantity="other">Bugün %1$d görevin var</item>
+    </plurals>
+    <plurals name="rank_next">
+        <item quantity="one">Sen %1$d yaprak daha kazan, ben terfi edeyim</item>
+        <item quantity="other">Sen %1$d yaprak daha kazan, ben terfi edeyim</item>
+    </plurals>
+    <plurals name="reminder_days">
+        <item quantity="one">%1$d gün önce</item>
+        <item quantity="other">%1$d gün önce</item>
+    </plurals>
+    <plurals name="reminder_hours">
+        <item quantity="one">%1$d saat önce</item>
+        <item quantity="other">%1$d saat önce</item>
+    </plurals>
+    <plurals name="reminder_minutes">
+        <item quantity="one">%1$d dakika önce</item>
+        <item quantity="other">%1$d dakika önce</item>
+    </plurals>
+    <plurals name="repeat_days">
+        <item quantity="one">Her gün</item>
+        <item quantity="other">%1$d günde bir</item>
+    </plurals>
+    <plurals name="repeat_months">
+        <item quantity="one">Her ay</item>
+        <item quantity="other">%1$d ayda bir</item>
+    </plurals>
+    <plurals name="repeat_times">
+        <item quantity="one">%1$d kez</item>
+        <item quantity="other">%1$d kez</item>
+    </plurals>
+    <plurals name="repeat_weeks">
+        <item quantity="one">Her hafta</item>
+        <item quantity="other">%1$d haftada bir</item>
+    </plurals>
+    <plurals name="repeat_years">
+        <item quantity="one">Her yıl</item>
+        <item quantity="other">%1$d yılda bir</item>
+    </plurals>
+    <plurals name="rest_left">
+        <item quantity="one">%1$d iznin var</item>
+        <item quantity="other">%1$d iznin var</item>
+    </plurals>
+    <plurals name="restore_text">
+        <item quantity="one">Yedek tarihi: %1$s, %2$d görev içeriyor. Şu anda uygulamada olan her şeyin yerini alır.</item>
+        <item quantity="other">Yedek tarihi: %1$s, %2$d görev içeriyor. Şu anda uygulamada olan her şeyin yerini alır.</item>
+    </plurals>
+    <plurals name="story_habits">
+        <item quantity="one">alışkanlık tamam, plan %1$d idi</item>
+        <item quantity="other">alışkanlık tamam, plan %1$d idi</item>
+    </plurals>
+    <plurals name="story_less">
+        <item quantity="one">Önceki haftadan %1$d eksik</item>
+        <item quantity="other">Önceki haftadan %1$d eksik</item>
+    </plurals>
+    <plurals name="story_more">
+        <item quantity="one">Önceki haftadan %1$d fazla</item>
+        <item quantity="other">Önceki haftadan %1$d fazla</item>
+    </plurals>
+    <plurals name="story_that_day">
+        <item quantity="one">%1$d iş bitirdin</item>
+        <item quantity="other">%1$d iş bitirdin</item>
+    </plurals>
+    <plurals name="streak_at_risk">
+        <item quantity="one">%1$d günlük serin bugün bitiyor</item>
+        <item quantity="other">%1$d günlük serin bugün bitiyor</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d günlük seri</item>
+        <item quantity="other">%1$d günlük seri</item>
+    </plurals>
+    <plurals name="tasks_count">
+        <item quantity="one">%1$d görev</item>
+        <item quantity="other">%1$d görev</item>
+    </plurals>
+    <plurals name="tasks_left">
+        <item quantity="one">%1$d görev kaldı</item>
+        <item quantity="other">%1$d görev kaldı</item>
+    </plurals>
+    <plurals name="template_used">
+        <item quantity="one">%1$d görev eklendi</item>
+        <item quantity="other">%1$d görev eklendi</item>
+    </plurals>
+    <plurals name="week_less">
+        <item quantity="one">Önceki haftadan %1$d iş az</item>
+        <item quantity="other">Önceki haftadan %1$d iş az</item>
+    </plurals>
+    <plurals name="week_more">
+        <item quantity="one">Önceki haftadan %1$d iş fazla</item>
+        <item quantity="other">Önceki haftadan %1$d iş fazla</item>
+    </plurals>
+    <string-array name="board_done_empty">
+        <item>Bitenler buraya. Ben başlamadan bittim.</item>
+        <item>Biten görevler burada durur.</item>
+    </string-array>
+    <string-array name="board_empty">
+        <item>Boş. En sevdiğim sütun.</item>
+        <item>Bir kartı basılı tutup buraya sürükle.</item>
+    </string-array>
+    <string-array name="favor_done">
+        <item>Ricamı kırmadın. Borcum olsun, yarına unuturum.</item>
+        <item>Ayağa kalkıp teşekkür ederdim ama çok güzel oturuyorum.</item>
+    </string-array>
+    <string-array name="favors_all_done">
+        <item>Üçü de mi? Ciddiye alacağını düşünmemiştim.</item>
+        <item>Üçte üç. İsteyecek bir şeyim kalmadı. Bugünlük.</item>
+    </string-array>
+    <string-array name="flow_nap">
+        <item>%1$s boş. Buraya bir şekerleme sığar.</item>
+        <item>%1$s boyunca iş yok. Sakın elleme.</item>
+        <item>Bu %1$s bana ayrıldı. Uzanacağım.</item>
+    </string-array>
+    <string-array name="flow_placed">
+        <item>Hepsini dizdim. Aralara mola koydum, imzam gibi düşün.</item>
+        <item>Senin günün dolu, benimki boş. Tam denge.</item>
+        <item>Her şeyi yerinden oynattım. Kendim hariç.</item>
+    </string-array>
+    <string-array name="mascot_all_done">
+        <item>Liste boş! Şimdi sıra benim uzmanlık alanımda: hiçbir şey yapmamak.</item>
+        <item>Hepsi bitti! Gel, dalda sana da yer açtım.</item>
+        <item>Yapacak iş kalmadı. Hayatım boyunca bu anı bekledim.</item>
+    </string-array>
+    <string-array name="mascot_before_focus">
+        <item>Hazır olduğunda başla. Acelem yok, hiç olmadı.</item>
+        <item>Bir tur daha mı? Yastığı ben alırım.</item>
+    </string-array>
+    <string-array name="mascot_break">
+        <item>Mola! Nihayet benim uzmanlık alanım.</item>
+        <item>Tur bitti. Molayı ben yönetiyorum: uzan.</item>
+    </string-array>
+    <string-array name="mascot_break_over">
+        <item>Mola bitti diyorlar. İtiraz ettim ama dinlemediler.</item>
+        <item>Haydi iş başına. Sen yani. Ben buradayım.</item>
+    </string-array>
+    <string-array name="mascot_day_off">
+        <item>Bugün izinlisin. Ne işin var burada?</item>
+        <item>Bugün ikimiz de çalışmıyoruz. Ne güzel ekip.</item>
+    </string-array>
+    <string-array name="mascot_digest">
+        <item>Listeni okudum ve hemen geri yattım.</item>
+        <item>Sen başla, ben yastıktan denetlerim.</item>
+        <item>Yapılır gibi duruyor. Sen yaparsın yani.</item>
+    </string-array>
+    <string-array name="mascot_done">
+        <item>Bitti mi? Ben daha başlığını okuyordum.</item>
+        <item>Bir iş daha gitti. Alkışlardım ama kollarım dalda.</item>
+        <item>Sen bitirdikçe ben yoruluyorum. Devam et.</item>
+        <item>Bu hızla bana iş kalmayacak. Harika.</item>
+        <item>Az önce bir şey oldu ama çok hızlıydı, göremedim.</item>
+        <item>Ben bunu bir haftaya yayardım.</item>
+    </string-array>
+    <string-array name="mascot_due">
+        <item>Ben de unutmuştum, merak etme.</item>
+        <item>Zamanı geldi diyorlar. Ben karışmıyorum.</item>
+        <item>Sen hemen yap, benim tembelliğim göze batmasın.</item>
+    </string-array>
+    <string-array name="mascot_during_break">
+        <item>Bu kısımda bana danışabilirsin.</item>
+        <item>Hiçbir şey yapma. Yok, daha az.</item>
+    </string-array>
+    <string-array name="mascot_during_focus">
+        <item>Sen odaklan, ben ikimizin yerine uyurum.</item>
+        <item>Şşş. Birimiz çalışıyor.</item>
+    </string-array>
+    <string-array name="mascot_evening">
+        <item>Akşam oldu. Kalanı bitir, sonra gel birlikte hiçbir şey yapmayalım.</item>
+        <item>Günün en güzel yanı: bitmesine az kaldı.</item>
+        <item>Ben bugün hiçbir şey yapmadım. Sende durum nasıl?</item>
+    </string-array>
+    <string-array name="mascot_first">
+        <item>Günün ilk işi tamam. Ben olsam burada mola verirdim.</item>
+        <item>Biri bitti bile mi? Ben daha ikinci gözümü açmadım.</item>
+    </string-array>
+    <string-array name="mascot_focus_over">
+        <item>Sen çok çalıştın, ben çok uyudum. Mola ikimizin de hakkı.</item>
+        <item>Tur bitti. Uzanacak bir yer bul.</item>
+    </string-array>
+    <string-array name="mascot_goal">
+        <item>Günlük hedef tamam! Ben de hedefimi tutturdum: sıfır.</item>
+        <item>Hedefe vardın. Ben yolu haritadan takip ettim.</item>
+    </string-array>
+    <string-array name="mascot_habit_due">
+        <item>Bugünün adımı seni bekliyor. Benimki yarını bekler.</item>
+        <item>Küçük bir adım. Ben olsam yarısında mola verirdim.</item>
+    </string-array>
+    <string-array name="mascot_habits_done">
+        <item>Alışkanlıkların tamam. Benim tek alışkanlığım uyku, onu hiç aksatmam.</item>
+        <item>Bütün alışkanlıklar bitti. Şerefine uzanıyorum.</item>
+    </string-array>
+    <string-array name="mascot_idle">
+        <item>Uyudun mu? Çünkü ben uyumuştum.</item>
+        <item>Bir dakikadır kımıldamıyorsun. Tekniğin çok iyi.</item>
+        <item>Ekrana bakmak da iştir. Benim tam zamanlı işim.</item>
+    </string-array>
+    <string-array name="mascot_long_gone">
+        <item>Günlerdir yoktun. Tembellikte beni geçtin, gurur duydum.</item>
+        <item>Döndün! Sen yokken hiçbir işe elimi sürmedim. Söz verdiğim gibi.</item>
+    </string-array>
+    <string-array name="mascot_morning">
+        <item>Günaydın! Ben daha kalkmadım ama sen başla, yetişirim. Yani yetişmem.</item>
+        <item>Erkencisin. Ben kahvaltıya kalkarım, o da öğlene doğru.</item>
+        <item>Yeni gün, yeni liste. Ben dünkü uykumu bitiriyorum.</item>
+    </string-array>
+    <string-array name="mascot_night">
+        <item>Bu saatte görev mi? Yat uyu. Bunu sana bir uzman söylüyor.</item>
+        <item>Geç oldu. Yarına bırak, bu konuda bana güvenebilirsin.</item>
+        <item>Gece vardiyasındayım. Uyuyarak da oluyormuş.</item>
+    </string-array>
+    <string-array name="mascot_noon">
+        <item>Tam şekerleme saati. Sen çalış, ben ikimizin yerine uyurum.</item>
+        <item>Bugün neler yapıyoruz? “Biz” derken seni kastediyorum.</item>
+        <item>O kadar hızlı geldin ki ben yoruldum.</item>
+    </string-array>
+    <string-array name="mascot_paused">
+        <item>Durdun mu? İyi fikir, ben de tam onu önerecektim.</item>
+    </string-array>
+    <string-array name="mascot_poked">
+        <item>Hı? Uyumuyordum, gözlerimi dinlendiriyordum.</item>
+        <item>Beş dakika daha…</item>
+        <item>Dürtme, çalışıyorum. Rüyamda.</item>
+        <item>Görevler aşağıda. Ben süsüm.</item>
+        <item>Bunu listene ekle: Miskin’i rahat bırak.</item>
+        <item>Gıdıklandım. Yarın gülerim.</item>
+    </string-array>
+    <string-array name="mascot_postponed">
+        <item>Erteledin mi? İşte şimdi benim dilimden konuşuyorsun.</item>
+        <item>Yarın… En sevdiğim gün.</item>
+        <item>Erteleme üzerine ders verebilirim. Ama yarın.</item>
+    </string-array>
+    <string-array name="mascot_round_ahead">
+        <item>Mola bitti. Sen kalk, ben arkadan gelirim.</item>
+        <item>Yeni tura hazır mısın? Ben yastığa hazırım.</item>
+    </string-array>
+    <string-array name="mascot_small_talk">
+        <item>Günde on beş saat uyurum. Kalanında da dinlenirim.</item>
+        <item>Dakikada dört metre giderim. Acelem varsa beş.</item>
+        <item>Bir yaprağı bir ayda sindiririm. O e-posta öğleden sonrayı bekler.</item>
+        <item>Listemde tek madde var: uyan. Haftaya bakacağım.</item>
+        <item>Su içme molası? Ben de gelirdim ama mutfak çok uzak.</item>
+    </string-array>
+    <string-array name="mascot_streak">
+        <item>Bugün hiç iş bitirmedin. Ben gururluyum, serin değil.</item>
+        <item>Tek iş yeter. Küçüğünü seç, kimseye söylemem.</item>
+    </string-array>
+    <string-array name="mascot_trashed">
+        <item>Silmek de bir çözüm. Not aldım.</item>
+        <item>Yapmadan kurtulmak! Sende ışık var.</item>
+    </string-array>
+    <string-array name="mascot_weekend">
+        <item>Hafta sonu! Bana her gün öyle ama seninki daha kıymetli.</item>
+        <item>Hafta sonu çalışana saygım sonsuz. Denemeyi düşünmüyorum.</item>
+    </string-array>
+    <string-array name="plan_comment_fine">
+        <item>Makul. Benim altı ayıma denk ama makul.</item>
+        <item>Güzel plan. İçinde ben yokum, daha da güzel.</item>
+    </string-array>
+    <string-array name="plan_comment_many">
+        <item>Bu listeyi okurken yoruldum. Birkaçını yarına at, kimseye söylemem.</item>
+        <item>Hepsi bir günde mi? Ben başımı çevirmeyi planlamıştım, hâlâ üzerindeyim.</item>
+    </string-array>
+    <string-array name="plan_comment_none">
+        <item>Bugün bomboş. Sonunda aynı dili konuşuyoruz.</item>
+        <item>Hiç mi iş yok? Kay biraz, yanına geliyorum.</item>
+    </string-array>
+    <string-array name="plan_said_done">
+        <item>Bitmiş mi? Ben uyurken mi?</item>
+        <item>Haberim yokken çalışmışsın. Ayıp.</item>
+    </string-array>
+    <string-array name="plan_said_later">
+        <item>Sonraya mı? Gurur duydum.</item>
+        <item>Onu yarınki sen halleder. Çalışkan biriymiş.</item>
+        <item>İşte benim öğrencim.</item>
+    </string-array>
+    <string-array name="plan_said_someday">
+        <item>“Bir gün” en sevdiğim gündür.</item>
+        <item>En üst dala astım. Bir hafta gözüne görünmez.</item>
+    </string-array>
+    <string-array name="plan_said_today">
+        <item>Bugün mü? Cesurca.</item>
+        <item>Tamam, bugün. Ben izlerim.</item>
+        <item>Bugüne yazdım. Sana kolay gelsin.</item>
+    </string-array>
+    <string-array name="plan_said_trash">
+        <item>Bir iş eksildi. Günün en verimli hareketi.</item>
+        <item>Silmek de bir çözümdür. En sevdiğim.</item>
+    </string-array>
+    <string-array name="plan_start">
+        <item>Tek tek bakalım. Acele yok, bende hiç olmadı.</item>
+        <item>Sen karar ver, ben başımı sallarım.</item>
+        <item>Şu işlere bir yer bulalım da uykuma döneyim.</item>
+    </string-array>
+    <string-array name="report_less">
+        <item>Sakin bir hafta. Sonunda bana benziyorsun.</item>
+        <item>Biraz yavaşlamışsın. Ben buna olgunluk derim.</item>
+    </string-array>
+    <string-array name="report_more">
+        <item>Hızlanıyorsun. Benimle ilgisi olmadığını belirtmek isterim.</item>
+        <item>Geçen haftadan iyi mi? Bakma bana, ben bilerek kötü örnek oluyorum.</item>
+    </string-array>
+    <string-array name="report_same">
+        <item>Birebir aynı. Benimki de aynı: sıfır ve sıfır.</item>
+        <item>Dal gibi sağlam, hiç kıpırdamadı. Tebrikler.</item>
+    </string-array>
+    <string-array name="room_bought">
+        <item>Çalışkan mı duruyorum? Amaç buydu.</item>
+        <item>Sen kazandın, ben giydim. Sistem işliyor.</item>
+        <item>Dönüp göstereyim derdim ama on dakika sürer.</item>
+    </string-array>
+    <string-array name="room_fed">
+        <item>Nefis. Bir ay sindiririm artık.</item>
+        <item>Mmm. Başkasının emeği hep daha lezzetli.</item>
+        <item>Bir yaprak, iki saat uyku. İyi pazarlık.</item>
+    </string-array>
+    <string-array name="room_furnished">
+        <item>Nereye koyarsan koy, yeter ki ben kalkmayayım.</item>
+        <item>Şimdi ev gibi oldu. Uzanıp seyredeceğim.</item>
+    </string-array>
+    <string-array name="room_hello">
+        <item>Hoş geldin. Bir dal çek, otur.</item>
+        <item>Geleceğini bilsem toplardım. Teoride.</item>
+        <item>Ani hareket yapma, yeni uyandım.</item>
+    </string-array>
+    <string-array name="room_night">
+        <item>Zzz…</item>
+        <item>Şşş. En yoğun saatim.</item>
+    </string-array>
+    <string-array name="story_best_lines">
+        <item>Benim en iyi günümde yatakta döndüm. İki kere.</item>
+        <item>O gün kahvaltıda ne yemiştin?</item>
+        <item>O günü resmî tatil ilan edelim.</item>
+    </string-array>
+    <string-array name="story_focus_lines">
+        <item>Zzz… hep yanındaydım… zzz</item>
+        <item>Şşt… hâlâ odaklıyım… yastığıma…</item>
+    </string-array>
+    <string-array name="story_habits_good">
+        <item>Benim alışkanlığım uyumak. Ben de hiç aksatmadım.</item>
+        <item>Çalar saatimden daha güvenilirsin. Çalar saatim yok.</item>
+    </string-array>
+    <string-array name="story_habits_poor">
+        <item>Birkaçı kaçmış. Yarın geri gelirler, yavaş yavaş.</item>
+        <item>Atlamak da bir alışkanlık. En sevdiğim.</item>
+    </string-array>
+    <string-array name="story_intro_lines">
+        <item>Rahatına bak. Ben günlerdir rahatım.</item>
+        <item>Not aldım. Sonra notların üstünde uyudum.</item>
+        <item>Mısırlar hazır mı? Ben benimkini bitirdim.</item>
+    </string-array>
+    <string-array name="template_cleaning">
+        <item>Haftalık temizlik</item>
+        <item>#Mutfak</item>
+        <item>Tezgâhı sil|10|0</item>
+        <item>Buzdolabına göz at|15|0</item>
+        <item>#Banyo</item>
+        <item>Lavaboyu ve aynayı temizle|15|0</item>
+        <item>#Salon</item>
+        <item>Rafların tozunu al|15|0</item>
+        <item>Süpür|20|0</item>
+        <item>#Her yer</item>
+        <item>Nevresimleri değiştir|10|0</item>
+        <item>Çöpü çıkar|5|0</item>
+    </string-array>
+    <string-array name="template_exam">
+        <item>Sınav haftası</item>
+        <item>#Hazırlık</item>
+        <item>Konuları listele|20|0</item>
+        <item>Notlarını topla|30|0</item>
+        <item>#Çalışma</item>
+        <item>İlk konuya çalış|50|1</item>
+        <item>İkinci konuya çalış|50|2</item>
+        <item>Çıkmış soruları çöz|60|3</item>
+        <item>#Son gün</item>
+        <item>Eksikleri tekrar et|45|4</item>
+        <item>Çantanı hazırla|10|4</item>
+        <item>Erken yat||4</item>
+    </string-array>
+    <string-array name="template_guests">
+        <item>Misafir geliyor</item>
+        <item>#Öncesi</item>
+        <item>Menüye karar ver|15|0</item>
+        <item>Alışveriş listesini yaz|10|0</item>
+        <item>Alışverişe çık|60|1</item>
+        <item>#O gün</item>
+        <item>Evi topla|45|2</item>
+        <item>Yemeği yap|90|2</item>
+        <item>Sofrayı kur|15|2</item>
+        <item>Müzik seç|10|2</item>
+    </string-array>
+    <string-array name="template_holiday">
+        <item>Tatil çantası</item>
+        <item>#Evraklar</item>
+        <item>Kimlik ya da pasaport</item>
+        <item>Biletler ve rezervasyonlar</item>
+        <item>Sigorta kartı</item>
+        <item>#Giysiler</item>
+        <item>İç çamaşırı ve çorap</item>
+        <item>Tişörtler</item>
+        <item>Kalın bir şey</item>
+        <item>Rahat ayakkabı</item>
+        <item>#Ufak tefek</item>
+        <item>Şarj aleti ve kablo</item>
+        <item>Diş fırçası</item>
+        <item>İlaçlar</item>
+        <item>Bir kitap</item>
+        <item>#Çıkmadan önce</item>
+        <item>Çiçekleri sula|10|0</item>
+        <item>Pencereleri kapat|5|0</item>
+        <item>Çöpü at|5|0</item>
+    </string-array>
+    <string-array name="template_lazy">
+        <item>Miskin’in tembel pazarı</item>
+        <item>#Sabah</item>
+        <item>Uyan ya da uyanma</item>
+        <item>Pijamayla kahvaltı et|60|0</item>
+        <item>#Öğleden sonra</item>
+        <item>Kanepede dizi izle|90|0</item>
+        <item>Kestir|45|0</item>
+        <item>#Akşam</item>
+        <item>Pazartesiyi düşünme|30|0</item>
+        <item>Yat, hak ettin||0</item>
+    </string-array>
+    <string-array name="template_talk">
+        <item>Sunum hazırlığı</item>
+        <item>#Fikir</item>
+        <item>Ana mesajı bir cümleyle yaz|15|0</item>
+        <item>Bölümleri çıkar|20|0</item>
+        <item>#Hazırlama</item>
+        <item>Slaytları yap|90|1</item>
+        <item>Görselleri topla|30|1</item>
+        <item>#Prova</item>
+        <item>Bir kez sesli anlat|30|2</item>
+        <item>Gelecek soruları tahmin et|20|2</item>
+        <item>Dosyayı yedekle|5|2</item>
+    </string-array>
+    <string-array name="usual_sections">
+        <item>Yapılacak</item>
+        <item>Yapılıyor</item>
+        <item>Beklemede</item>
+    </string-array>
+    <string-array name="widget_day_off">
+        <item>Bugün izinlisin. Telefonu bırak.</item>
+        <item>İzin günündeyiz. Kıpırdama.</item>
+    </string-array>
+    <string-array name="widget_done">
+        <item>Hepsi bitti. Sıra uzmanlık alanımda: hiçbir şey.</item>
+        <item>Bitti mi? İnanılmaz. Uzan, yer var.</item>
+    </string-array>
+    <string-array name="widget_free">
+        <item>Bugün boş. En sevdiğim gün türü.</item>
+        <item>Yapacak iş yok. Ne güzel cümle.</item>
+    </string-array>
+    <string-array name="widget_going">
+        <item>Gidişat güzel. Sen devam et, ben izliyorum.</item>
+        <item>Yoruldum. Seni izlemek yoruyor.</item>
+        <item>Bir iş daha mı? Sen bilirsin.</item>
+    </string-array>
+    <string-array name="widget_idle">
+        <item>İlk adım senden, alkış benden.</item>
+        <item>Liste hazır. Sen değilsin. Ben hiç değilim.</item>
+        <item>Başlamanı bekliyorum. Acelem yok.</item>
+    </string-array>
+    <string-array name="widget_late">
+        <item>Bazı işler gecikmiş. Benden öğrenmişler.</item>
+        <item>Gecikenler seni sordu. Uyuyor dedim.</item>
+    </string-array>
+    <string-array name="widget_night">
+        <item>Zzz…</item>
+        <item>Yarın konuşuruz. Öğleden sonra.</item>
+    </string-array>
+</resources>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="gray">#FF808080</color>
+    <color name="brand">#007A50</color>
+    <color name="splash_background">#EFF5EF</color>
+    <!-- The widget's preview in the launcher, which cannot use the app's own theme. -->
+    <color name="preview_mascot">#BFE8D2</color>
+    <color name="preview_card">#FFFFFF</color>
+    <color name="preview_text">#1A1C1B</color>
+    <color name="preview_accent">@color/brand</color>
 </resources>
